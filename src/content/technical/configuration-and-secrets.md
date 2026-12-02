@@ -3,7 +3,7 @@ title: Configuration and secrets
 order: 3
 audience: Technical administrator
 summary: Where configuration lives, every setting by name and purpose (never values), and how to change or rotate one.
-updated: 2026-11-15
+updated: 2026-12-01
 related: technical/hosting-and-deployment, continuity/integrations, continuity/account-recovery
 ---
 
@@ -35,7 +35,7 @@ This guide is published on the internet. Settings are listed here **by name only
 | `GMAIL_CLIENT_ID`, `GMAIL_CLIENT_SECRET`, `GMAIL_REFRESH_TOKEN`, `GMAIL_USER` | Reading Zelle emails from the church Gmail |
 | `ZELLE_SYNC_ENABLED` | Turns the Zelle email reader on |
 | `MAILER_GMAIL_*` | Sending emails (e.g. meeting minutes, statements) |
-| `GALLERY_DRIVE_*`, `REACT_APP_GALLERY_FOLDER_ID` | Photo gallery from Google Drive (also the fallback for the ledger export) |
+| `GALLERY_DRIVE_*`, `REACT_APP_GALLERY_FOLDER_ID` | Photo gallery from Google Drive (also the fallback for the ledger export). The server serves **only** the folder in `REACT_APP_GALLERY_FOLDER_ID` (or `GALLERY_FOLDER_ID`, if set), so the frontend and backend values must match. |
 | `LEDGER_SHEETS_*` | The Google Sheets ledger backup (enabled flag, environment, folder, spreadsheet, schedule defaults, Google credentials) |
 | `TWILIO_ACCOUNT_SID`, `TWILIO_AUTH_TOKEN`, `TWILIO_PHONE_NUMBER`, `TWILIO_DRY_RUN` | SMS and voicemail. `TWILIO_DRY_RUN=true` sends nothing |
 | `YOUTUBE_API_KEY`, `YOUTUBE_CHANNEL_ID`, `YOUTUBE_SPIRITUAL_CHANNEL_ID`, `OVERRIDE_YOUTUBE_LIVE_FLAG` | Live-stream banner |

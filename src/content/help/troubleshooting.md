@@ -3,7 +3,7 @@ title: Troubleshooting guide
 order: 2
 audience: Treasurer, administrators, technical administrator
 summary: Symptom-by-symptom diagnosis, from “one number looks wrong” to “the whole site is down”, with copyable steps.
-updated: 2026-11-11
+updated: 2026-12-01
 related: help/faq, technical/logs-and-monitoring, help/incident-history
 ---
 
@@ -64,6 +64,7 @@ See [Sunday Deposit Check](#/dashboard/sunday-deposit-check?h=when-a-sunday-does
 | Square Review empty | Square webhook or token | Square Developer → Webhooks; **Sync from Square** |
 | SMS not sending | Twilio balance, number or credentials | Twilio console |
 | Photo gallery empty | Google Drive token | `GALLERY_DRIVE_*` |
+| Gallery says “This folder is not the church photo gallery” | The frontend and backend gallery folder IDs differ | `REACT_APP_GALLERY_FOLDER_ID` in both deploy workflows |
 | Ledger backup failing | Google token or export disabled | Ledger Backup → Last Run; `LEDGER_SHEETS_*` |
 | Live-stream banner missing | YouTube key, or the stream isn’t live | `YOUTUBE_*` |
 | Sign-in fails for everyone | Firebase outage, SMS quota, or domain not authorized | Firebase console → Authentication |

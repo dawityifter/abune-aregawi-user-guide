@@ -3,7 +3,7 @@ title: Roles — who can do what
 order: 4
 audience: Everyone
 summary: The twelve roles in the application, what each one is for, and how they combine.
-updated: 2026-11-23
+updated: 2026-12-01
 related: administration/roles-and-permissions, getting-started/finding-your-way, continuity/ownership-matrix
 ---
 
@@ -22,7 +22,7 @@ New members automatically get the **Member** role when they register. Only an **
 | **AP Team (Expenses)** | Expense side: record and edit expenses; reads member records and every financial transaction | Finance volunteer for bills |
 | **Budget Committee** | Read-only finance for planning: payments, expenses, bank, pledges, loans, employees, vendors and reports. No member list or Zelle/Square matching. Budget approval is planned, not yet built | Budget committee members |
 | **Auditor/Reviewer** | **View-only** access to the books, member records and activity logs | Internal auditor |
-| **Church Leadership** | **View-only** oversight of members, finances, departments, merchandise and activity logs; sends SMS to the congregation and publishes announcements and events | Board members, priest |
+| **Church Leadership** | **View-only** oversight of members, finances, departments, merchandise and activity logs; sends SMS to the congregation, publishes announcements and events, and adds gallery photos | Board members, priest |
 | **Secretary** | Member records and households, member reports, SMS, voicemail and volunteers, departments, announcements and events, activity logs; sees a member's giving, not the church's books | Church secretary |
 | **🤝 Relationship Department** | Welcoming new members; adding and editing member records; announcements and events | Relationship department |
 | **Member** | Own profile, household, dues and giving; give online | Every registered member |
@@ -34,7 +34,7 @@ Church Leadership can open the **Admin Panel** and the **Treasurer Dashboard** a
 
 > **View-only access.** You can view and monitor all activity, but you can't add, change or delete records. If something needs changing, contact the responsible role: the Treasurer for finances, the Secretary for member records, or the Administrator for roles and settings.
 
-Edit buttons are hidden from Church Leadership on Manage Members, Departments, Merchandise and the Gallery, and throughout the Treasurer Dashboard:
+Edit buttons are hidden from Church Leadership on Manage Members, Departments and Merchandise, and throughout the Treasurer Dashboard:
 
 - **Payments:** the details panel has no **Edit** button.
 - **Loans:** sees the loans list, but no **Record Loan** or **Repayment** buttons.
@@ -53,7 +53,7 @@ If they try a change anyway, the server refuses it with the same message.
 - **Treasurer Dashboard:** every tab except **Backups**, including **Loans**, **Employees**, **Vendors** and the **Zelle** and **Square** review lists.
 - **Admin Panel:** **Manage Members** (read-only), **Fundraising** (read-only) and **Activity Logs**.
 
-Unlike Church Leadership, Auditor has **no exceptions**: it cannot send SMS, publish announcements or events, promote dependents or archive voicemails. Someone who holds Auditor and another staff role, such as Treasurer, keeps that role's rights; for a real check of the books, give Auditor to someone who does not also record the money.
+Unlike Church Leadership, Auditor has **no exceptions**: it cannot send SMS, publish announcements or events, upload gallery photos, promote dependents or archive voicemails. Someone who holds Auditor and another staff role, such as Treasurer, keeps that role's rights; for a real check of the books, give Auditor to someone who does not also record the money.
 
 Church Leadership **can still**:
 
@@ -62,6 +62,7 @@ Church Leadership **can still**:
 - **Promote a dependent** to their own member account.
 - **Archive voicemails.**
 - **Publish public announcements and parish events**: add, edit and cancel them, and set the TV rotation, on the **Outreach** page. There it also sees the **Pending Welcomes** and **Already Welcomed** lists, but cannot mark anyone welcomed.
+- **Upload photos** to the **Photo Gallery**.
 - Do everything a **Member** can for themselves: their own profile, giving, pledges and household.
 - Manage meetings, tasks and members in a **department they lead or belong to**, with the rights of their role in that department.
 

@@ -3,7 +3,7 @@ title: Other parts of the website
 order: 8
 audience: Admin, Secretary
 summary: Public pages and features beyond membership and finance — calendar, live stream, gallery, bylaws, leadership page, survey, chat assistant.
-updated: 2026-11-11
+updated: 2026-12-01
 related: continuity/integrations, administration/outreach-and-announcements
 ---
 
@@ -12,7 +12,7 @@ related: continuity/integrations, administration/outreach-and-announcements
 | **Home page** | `/` | Next service, today’s liturgical day, fasting seasons, announcements, newcomer information | Built-in calendar data; announcements |
 | **Calendar** | `/calendar` | Orthodox (Ethiopian) calendar with feasts and fasts, and the service schedule | Built-in data in the application |
 | **Live stream** | Home page banner | Shows the church’s **YouTube** live stream when it is live | YouTube channel settings on the server |
-| **Photo Gallery** | `/gallery` (signed-in) | Photos from church events, read from a **Google Drive** folder | Google Drive access token on the server |
+| **Photo Gallery** | `/gallery` (signed-in) | Photos from church events, read from the church's **Google Drive** gallery folder. All photos in the folder are shown. **Upload** (one photo at a time) is shown to Administrator, Secretary, Relationship and Church Leadership. Only the configured gallery folder can be viewed or uploaded to. | Google Drive access token and the gallery folder ID on the server |
 | **Church Leadership** | `/board-members` | The current board | — |
 | **Church Bylaw** | `/church-bylaw` | The bylaws in English and Tigrigna | Built into the application |
 | **Survey** | `/survey` | The Church Services Survey | — |
