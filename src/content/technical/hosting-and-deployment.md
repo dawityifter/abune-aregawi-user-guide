@@ -3,7 +3,7 @@ title: Hosting and deployment
 order: 2
 audience: Technical administrator
 summary: How a change reaches production, what each GitHub Actions workflow does, how to redeploy, and how to roll back.
-updated: 2026-11-11
+updated: 2026-12-01
 related: technical/configuration-and-secrets, technical/database-and-migrations, continuity/backup-and-recovery
 ---
 
@@ -47,7 +47,7 @@ Both workflows can be run by hand: **Actions → (workflow) → Run workflow**, 
 - Provider: Oracle Cloud Infrastructure, always-free compute VM.
 - Application folder: `/var/www/repo` (the backend runs from `backend/`).
 - Process manager: **pm2**, process name `abune-aregawi-backend`.
-- Web server: **nginx**, which holds the HTTPS certificate for `api.abunearegawi.church` and forwards to `127.0.0.1:10000`.
+- Web server: **nginx**, which holds the HTTPS certificate for `api.abunearegawi.church` and forwards to `127.0.0.1:10000`. Its `client_max_body_size` must be at least `21m`, because gallery photos can be up to 20 MB; a smaller limit refuses larger photos before they reach the app.
 - Logs: see [Logs and monitoring](#/technical/logs-and-monitoring).
 
 :::confirm Server details to record privately

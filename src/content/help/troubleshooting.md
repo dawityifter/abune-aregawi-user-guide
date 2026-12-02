@@ -63,7 +63,11 @@ See [Sunday Deposit Check](#/dashboard/sunday-deposit-check?h=when-a-sunday-does
 | Online gifts taken but not recorded | Webhook deliveries failing | Stripe → Webhooks → failed events → resend after fixing |
 | Square Review empty | Square webhook or token | Square Developer → Webhooks; **Sync from Square** |
 | SMS not sending | Twilio balance, number or credentials | Twilio console |
-| Photo gallery empty | Google Drive token | `GALLERY_DRIVE_*` |
+| Members see “No albums yet” but photos were uploaded | The album is still a draft, or its photos are not published | Manage gallery → the album → **Publish album**, and **Publish** the photos ([Managing the photo gallery](#/administration/photo-gallery)) |
+| Gallery uploads fail with “Photo storage is not set up on the server yet” | `R2_*` settings missing on the server | `R2_*` secrets, then redeploy |
+| Large photos fail to upload while small ones work | nginx `client_max_body_size` below 21 MB | nginx configuration on the server |
+| HEIC photos can't be chosen or are refused | HEIC isn't supported yet | Export as JPEG first ([Managing the photo gallery](#/administration/photo-gallery?h=adding-photos)) |
+| Old Drive photo gallery empty | Google Drive token | `GALLERY_DRIVE_*` |
 | Gallery says “This folder is not the church photo gallery” | The frontend and backend gallery folder IDs differ | `REACT_APP_GALLERY_FOLDER_ID` in both deploy workflows |
 | Ledger backup failing | Google token or export disabled | Ledger Backup → Last Run; `LEDGER_SHEETS_*` |
 | Live-stream banner missing | YouTube key, or the stream isn’t live | `YOUTUBE_*` |

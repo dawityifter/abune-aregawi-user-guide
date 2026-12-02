@@ -38,6 +38,7 @@ This guide is published on the internet. Settings are listed here **by name only
 | `GALLERY_DRIVE_*`, `REACT_APP_GALLERY_FOLDER_ID` | Photo gallery from Google Drive (also the fallback for the ledger export). The server serves **only** the folder in `REACT_APP_GALLERY_FOLDER_ID` (or `GALLERY_FOLDER_ID`, if set), so the frontend and backend values must match. |
 | `R2_ACCOUNT_ID`, `R2_ACCESS_KEY_ID`, `R2_SECRET_ACCESS_KEY`, `R2_BUCKET` | The new photo gallery's storage (Cloudflare R2). Use an API token limited to the one bucket, with Object Read & Write; separate buckets and tokens for development and production. Server only — never a `REACT_APP_*` value. |
 | `GALLERY_V2_ENABLED` | `true` serves the new photo gallery (albums and photos in the database, files in R2); anything else keeps the Google Drive gallery. |
+| `GALLERY_UPLOAD_RATE_LIMIT_MAX` | Optional. Photo uploads allowed per person per hour (default 300). |
 | `LEDGER_SHEETS_*` | The Google Sheets ledger backup (enabled flag, environment, folder, spreadsheet, schedule defaults, Google credentials) |
 | `TWILIO_ACCOUNT_SID`, `TWILIO_AUTH_TOKEN`, `TWILIO_PHONE_NUMBER`, `TWILIO_DRY_RUN` | SMS and voicemail. `TWILIO_DRY_RUN=true` sends nothing |
 | `YOUTUBE_API_KEY`, `YOUTUBE_CHANNEL_ID`, `YOUTUBE_SPIRITUAL_CHANNEL_ID`, `OVERRIDE_YOUTUBE_LIVE_FLAG` | Live-stream banner |

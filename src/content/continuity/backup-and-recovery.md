@@ -3,7 +3,7 @@ title: Backup and disaster recovery
 order: 4
 audience: Church leadership, technical administrator
 summary: The nightly database dump and its encrypted copy in the church’s Google Drive, what they do not cover, the recommended routine, and how to recover from data loss or an outage.
-updated: 2026-11-11
+updated: 2026-12-01
 status: needs-confirmation
 related: reports/ledger-backup, technical/database-and-migrations, continuity/taking-over
 ---
@@ -72,6 +72,7 @@ Before a data correction or a risky deploy, sign in to the server as the user wh
 - **A failure is silent.** Nobody is told if a night’s dump or upload fails.
 - **Losing the passphrase makes the Drive copy useless.** Keep it with the church’s records, and check that two people know where.
 - **A full restore has not been tested.** The Drive copy has been decrypted and opened, but not yet restored into a database. A backup that has never been restored isn’t proven.
+- **Gallery photos are not in it.** The dump holds the albums and photo details, but the photo files themselves are in Cloudflare R2. R2 keeps them durably, and deleted photos stay in `trash/` for 30 days, but nothing yet copies them anywhere else. Until a copy is set up, keep the old Google Drive gallery folder as the archive of the photos it held.
 :::
 
 ## Recommended backup routine

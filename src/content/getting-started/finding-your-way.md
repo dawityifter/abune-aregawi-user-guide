@@ -3,7 +3,7 @@ title: Finding your way around
 order: 3
 audience: Everyone
 summary: The Dashboard, the top menu, the phone menu at the bottom, the Treasurer and Admin dashboards, and switching language.
-updated: 2026-11-23
+updated: 2026-12-01
 related: getting-started/roles-and-permissions, dashboard/financial-overview, administration/roles-and-permissions
 ---
 
@@ -47,7 +47,7 @@ Below that, on a computer, are two lists of links. On a phone there are four qui
 | **Give** | `/donate` | Online giving by card, bank account, Apple Pay or Google Pay |
 | **Children & Dependents** | `/dependents` | Your spouse and children (heads of household only) |
 | **My Service** | `/departments` | Departments and ministries you belong to |
-| **Photo Gallery** | `/gallery` | Photos from church events |
+| **Photo Gallery** | `/gallery` | Albums of church events. Admin, Secretary, Relationship and Church Leadership also see **Manage gallery** ([Managing the photo gallery](#/administration/photo-gallery)) |
 | **Church Leadership** | `/board-members` | The current board |
 | **Church Bylaw** | `/church-bylaw` | The bylaws, in English and Tigrigna |
 

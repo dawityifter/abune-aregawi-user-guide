@@ -3,7 +3,7 @@ title: Screenshot checklist
 order: 3
 audience: Technical administrator, guide maintainers
 summary: Which application screenshots are in the guide, how each was captured, and how to capture them safely with invented data.
-updated: 2026-11-24
+updated: 2026-12-01
 related: about/maintaining-this-guide, about/completeness-checklist
 ---
 
@@ -21,6 +21,12 @@ Never take a screenshot from the live application or from any copy of real churc
 Member-facing screens (joining, the Dashboard, Profile, Dues, Give, family, calendar, phone layouts) are captured by `scripts/capture-member.mjs`. It signs in with the application’s built-in demo sign-in, serves the profile of an **invented** household head (or an invented new visitor for the join screens), and saves every screen **twice**: `public/images/<name>.png` in English and `public/images/ti/<name>.png` with the application switched to **Tigrigna**. It also measures where the numbered markers go on each screen. Run it against the local demo environment only; it refuses the real site.
 
 The demo environment files (seed script, synthetic CSVs, settings) are not in this repository. Ask the technical administrator, or rebuild them by following the steps above.
+
+## Not yet captured
+
+| Screens | Why |
+|---|---|
+| The photo gallery: album list, an album, the full-screen viewer, **Manage gallery**, the album manager with the upload area | New on 2026-12-01. Capture with the demo sign-in once the demo backend has the gallery tables (`create-gallery` migration, applied by hand) and a development R2 bucket, using only invented photos. |
 
 ## Needs recapturing
 
