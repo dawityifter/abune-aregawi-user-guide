@@ -3,7 +3,7 @@ title: Finding your way around
 order: 3
 audience: Everyone
 summary: The Dashboard, the top menu, the phone menu at the bottom, the Treasurer and Admin dashboards, and switching language.
-updated: 2026-12-01
+updated: 2026-12-02
 related: getting-started/roles-and-permissions, dashboard/financial-overview, administration/roles-and-permissions
 ---
 
@@ -56,7 +56,7 @@ Below that, on a computer, are two lists of links. On a phone there are four qui
 | Link | Who sees it | Opens |
 |---|---|---|
 | **Communications** | Admin, Church Leadership, Secretary | SMS sending page (`/sms`) |
-| **Relationship Department** | Admin, Relationship, Church Leadership, Secretary (announcements and events only) | Outreach dashboard (`/outreach`) |
+| **Relationship Department** | Admin, Relationship, Secretary, Church Leadership | Outreach dashboard (`/outreach`) |
 | **Treasurer** | Every finance role, plus Church Leadership (view) | Treasurer Dashboard (`/treasurer`) |
 | **Admin Panel** | Admin, Church Leadership, Treasurer, Bookkeeper, Budget Committee, Auditor, AR Team, AP Team, Secretary, Relationship | Admin Dashboard (`/admin`) |
 

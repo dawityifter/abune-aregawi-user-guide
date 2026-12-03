@@ -3,7 +3,7 @@ title: Outreach, welcomes and announcements
 order: 4
 audience: Relationship Department, Admin
 summary: Welcoming newly registered members, public announcements, parish events, and the Church TV view.
-updated: 2026-11-24
+updated: 2026-12-02
 related: administration/sms-communications, members/managing-members
 ---
 
@@ -19,7 +19,7 @@ ti: images/ti/outreach/pending.png
 :::
 
 :::admin
-**Admin** and **Relationship**. **Church Leadership** can also open it: it publishes announcements and events like Relationship, and sees the welcome lists but cannot mark anyone welcomed. The **Secretary** opens it for **Announcements** and **Events** only; it does not see the welcome lists.
+**Admin**, **Relationship** and the **Secretary**: all three welcome new members and publish announcements and events. **Church Leadership** can also open it: it publishes announcements and events, and sees the welcome lists but cannot mark anyone welcomed.
 :::
 
 ## Welcoming new members

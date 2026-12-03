@@ -3,7 +3,7 @@ title: Roles — who can do what
 order: 4
 audience: Everyone
 summary: The twelve roles in the application, what each one is for, and how they combine.
-updated: 2026-12-01
+updated: 2026-12-02
 related: administration/roles-and-permissions, getting-started/finding-your-way, continuity/ownership-matrix
 ---
 
@@ -23,7 +23,7 @@ New members automatically get the **Member** role when they register. Only an **
 | **Budget Committee** | Read-only finance for planning: payments, expenses, bank, pledges, loans, employees, vendors and reports. No member list or Zelle/Square matching. Budget approval is planned, not yet built | Budget committee members |
 | **Auditor/Reviewer** | **View-only** access to the books, member records and activity logs | Internal auditor |
 | **Church Leadership** | **View-only** oversight of members, finances, departments, merchandise and activity logs; sends SMS to the congregation, publishes announcements and events, and manages the photo gallery | Board members, priest |
-| **Secretary** | Member records and households, member reports, SMS, voicemail and volunteers, departments, announcements and events, the photo gallery, activity logs; sees a member's giving, not the church's books | Church secretary |
+| **Secretary** | Member records and households, member reports, welcoming new members, SMS, voicemail and volunteers, departments, announcements and events, the photo gallery, activity logs; sees a member's giving, not the church's books | Church secretary |
 | **🤝 Relationship Department** | Welcoming new members; adding and editing member records; announcements and events; the photo gallery | Relationship department |
 | **Member** | Own profile, household, dues and giving; give online | Every registered member |
 | **Guest** | Public pages only | Not signed in |
