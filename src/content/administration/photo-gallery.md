@@ -2,8 +2,8 @@
 title: Managing the photo gallery
 order: 9
 audience: Admin, Secretary, Relationship Department, Church Leadership
-summary: What members see, creating albums, adding photos, publishing, categories and featuring, captions and order, deleting and restoring, and where the photos are kept.
-updated: 2026-12-02
+summary: What members see, creating albums, adding photos, publishing, categories, featuring and the hero photo, the slideshow for the church screen, captions and order, deleting and restoring, and where the photos are kept.
+updated: 2026-12-03
 related: administration/other-modules, getting-started/roles-and-permissions, continuity/integrations
 ---
 
@@ -20,7 +20,7 @@ Until the technical administrator switches the new gallery on (`GALLERY_V2_ENABL
 :::screenshot images/gallery/landing.jpg | The gallery's front page: the hero photo, the heading in both languages and the woven band
 :::
 
-- **A hero photo** across the page, under the heading “Our Community, Our Faith, Our Memories”: the newest **featured** photo, or, if none is featured, the cover of the newest album. **From …** beneath it opens that photo in its album. The woven band runs under it.
+- **A hero photo** across the page, under the heading “Our Community, Our Faith, Our Memories”: the photo a manager chose with **Use as gallery hero**; otherwise the newest **featured** photo; otherwise the cover of the newest album. **From …** beneath it opens that photo in its album. The woven band runs under it.
 - **Featured** albums, when at least two are featured: the first large beside two smaller ones; on a phone, a row to swipe through.
 - **Filters**: a chip for each category that has albums, a **Year** list when albums span more than one year, and **Search albums**. **Clear filters** appears when nothing matches.
 - **The albums**, under a heading for each year, newest first: cover, category, title in both languages, date and number of photos.
@@ -109,9 +109,26 @@ The album is still a draft. Open it and click **Publish album**. A manager in th
 
 - **Category**: in the album's details (or when creating it), choose one of the church's ten: Divine Liturgy & Worship, Timket, Meskel, Easter & Christmas, Baptisms & Weddings, Church Celebrations, Community Fellowship, Youth & Children, Outreach & Volunteering, Church Milestones. Members can then filter by it. Click **Save details**.
 - **Feature on the gallery home page** (in the album's details, then **Save details**): the album appears in **Featured**, larger, at the top of the gallery.
-- **Feature** on a photo (or tick several and **Feature selected**): the photo gets a row of its own in its album, and the newest featured photo becomes the gallery's **hero** photo. **Unfeature** undoes it. A featured photo still has to be published, in a published album, for members to see it.
+- **Feature** on a photo (or tick several and **Feature selected**): the photo gets a row of its own in its album. **Unfeature** undoes it. A featured photo still has to be published, in a published album, for members to see it.
+- **Use as gallery hero** on a photo makes it the large photo at the top of the gallery, and marks it **Gallery hero**; there is one for the whole gallery. **Stop using as hero** goes back to the automatic choice (the newest featured photo). The chosen photo has to be published, in a published album; while it is not, the automatic choice shows.
 
-Feature sparingly: the hero is the most-seen photo in the gallery.
+The hero is the most-seen photo in the gallery: choose one with room above people's heads, since a wide screen shows a shorter strip of it.
+
+## Slideshow on the church screen
+
+Any signed-in member can play the gallery as a full-screen slideshow: **Play slideshow** on the gallery's front page, or **Play this album** on an album.
+
+:::steps
+1. Choose **All albums** or tick the albums to show.
+2. Choose **Seconds per photo**, the **Order** (**In album order** or **Shuffle**), what happens **At the end** (**Play once** or **Loop**, which starts again without stopping), and whether to **Show captions**.
+3. Click **Start slideshow**. The screen goes full screen and is kept from going to sleep.
+:::
+
+While it plays: **Space** pauses, **←** and **→** move, **Esc** leaves. **Play once** ends with “The slideshow has finished.” and **Play again**. The choices are remembered on that computer for next time. Only published photos in published albums are shown.
+
+:::admin Signing in on the church screen
+Use a **separate account with only the Member role** for the church screen, and tick **Keep me signed in on this computer** when signing in. Staff accounts are signed out after two hours without activity, which would stop a long loop, and a staff account should not be left signed in on a public screen. A looping slideshow fetches fresh photo links every few hours, so it can run for days.
+:::
 
 ## Captions, cover and order
 
