@@ -3,7 +3,7 @@ title: Managing the photo gallery
 order: 9
 audience: Admin, Secretary, Relationship Department, Church Leadership
 summary: Creating albums, adding photos, publishing them for members, captions and order, deleting and restoring, and where the photos are kept.
-updated: 2026-12-01
+updated: 2026-12-02
 related: administration/other-modules, getting-started/roles-and-permissions, continuity/integrations
 ---
 
@@ -66,7 +66,7 @@ The album is still a draft. Open it and click **Publish album**. A manager in th
 
 ## Captions, cover and order
 
-- **Caption** and **Caption (Tigrigna)** are saved when you click away from the field.
+- **Caption** and **Caption (Tigrigna)**: after you change either, **Save** and **Cancel** appear on that photo. **Save** (or Enter) saves both and shows **Saved**; **Cancel** puts back the saved text. Captions are not saved until you click **Save**.
 - **Use as cover** picks the photo shown on the album’s card. Without one, the first published photo is used.
 - **Move earlier** and **Move later** (the arrows on each photo) change the order; on a computer you can also drag one photo onto another.
 - **Save details** saves the album’s title, date and description.
