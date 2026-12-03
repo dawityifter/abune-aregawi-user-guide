@@ -3,7 +3,7 @@ title: Screenshot checklist
 order: 3
 audience: Technical administrator, guide maintainers
 summary: Which application screenshots are in the guide, how each was captured, and how to capture them safely with invented data.
-updated: 2026-12-01
+updated: 2026-12-02
 related: about/maintaining-this-guide, about/completeness-checklist
 ---
 
@@ -22,11 +22,9 @@ Member-facing screens (joining, the Dashboard, Profile, Dues, Give, family, cale
 
 The demo environment files (seed script, synthetic CSVs, settings) are not in this repository. Ask the technical administrator, or rebuild them by following the steps above.
 
-## Not yet captured
+## The photo gallery screens
 
-| Screens | Why |
-|---|---|
-| The photo gallery: album list, an album, the full-screen viewer, **Manage gallery**, the album manager with the upload area | New on 2026-12-01. Capture with the demo sign-in once the demo backend has the gallery tables (`create-gallery` migration, applied by hand) and a development R2 bucket, using only invented photos. |
+The gallery screens (`images/gallery/*`, `images/mobile/gallery*.jpg`, captured 2026-12-02; JPEG rather than PNG because they are mostly photograph) are the one exception to invented data: the demo gallery shows **five of the parish's own photos of a feast-day gathering**, used with the technical administrator's permission, because made-up pictures cannot show what a photo gallery looks like. They carry no location data. Album titles, captions and the signed-in person are invented, and the app ran in the demo environment as above, with the photos in the development storage bucket. If anyone pictured asks, replace them.
 
 ## Needs recapturing
 

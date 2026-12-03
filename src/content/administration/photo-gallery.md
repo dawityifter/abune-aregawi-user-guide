@@ -17,6 +17,9 @@ Until the technical administrator switches the new gallery on (`GALLERY_V2_ENABL
 
 **The gallery's front page**, from the top:
 
+:::screenshot images/gallery/landing.jpg | The gallery's front page: the hero photo, the heading in both languages and the woven band
+:::
+
 - **A hero photo** across the page, under the heading “Our Community, Our Faith, Our Memories”: the newest **featured** photo, or, if none is featured, the cover of the newest album. **From …** beneath it opens that photo in its album. The woven band runs under it.
 - **Featured** albums, when at least two are featured: the first large beside two smaller ones; on a phone, a row to swipe through.
 - **Filters**: a chip for each category that has albums, a **Year** list when albums span more than one year, and **Search albums**. **Clear filters** appears when nothing matches.
@@ -25,9 +28,24 @@ Until the technical administrator switches the new gallery on (`GALLERY_V2_ENABL
 
 Sections with nothing to show are left out, so the page reads well with one album or many.
 
+:::screenshot images/gallery/landing-albums.jpg | Featured albums, then the category chips, Year and Search albums above the albums
+:::
+
+:::screenshot images/mobile/gallery.jpg | The front page on a phone
+:::
+
 **An album** opens with its cover across the page, then its category and number of photos, the title (with the other language beneath when both exist), the date and the description. The photos follow in rows that fill the page, each whole and at its own shape; a **featured** photo gets a row of its own with its caption. More photos load as the reader scrolls, or with **Load more photos**.
 
+:::screenshot images/gallery/album.jpg | An album: its cover, then category and count, the title in both languages, the date and the description
+:::
+
+:::screenshot images/gallery/album-photos.jpg | A featured photo in a row of its own with its caption, then the other photos in rows that fill the page
+:::
+
 **The viewer**: tapping a photo opens it full screen with its caption and the album's name and date.
+
+:::screenshot images/gallery/viewer.jpg | The viewer: counter, zoom out and in, full screen and close at the top; arrows at the sides; the album and date beneath
+:::
 
 - Move with the side arrows, the arrow keys or a swipe; close with **Close**, Escape, the browser's Back button or (on a phone) a swipe down.
 - Zoom with a double click or double tap, the **+** and **−** keys, the zoom buttons or a pinch, then drag to look around.
@@ -47,6 +65,9 @@ Titles, descriptions and captions show in Tigrigna when the reader has chosen Ti
 
 While viewing an album, the same roles also see **Manage this album**, which goes straight to it.
 
+:::screenshot images/gallery/manage-albums.png | Manage gallery: every album with its category, date, how many photos are published, and Featured and Published badges
+:::
+
 ## Creating an album
 
 :::steps
@@ -65,6 +86,9 @@ Drag photos onto the dashed **Add photos** area, or click **Choose photos**. Sev
 - If an upload fails for another reason (for example the connection dropped), click **Retry**.
 
 The app keeps the original photo privately and makes four smaller copies for viewing, plus a tiny blurred preview shown while a photo loads. Photos taken sideways on a phone are turned upright, and location and camera details are removed from the copies members see.
+
+:::screenshot images/gallery/album-manager.jpg | An album in the manager: the visibility banner, the details (with Category and Feature on the gallery home page), the upload area, and each photo's controls
+:::
 
 ## Publishing: the album and its photos
 
