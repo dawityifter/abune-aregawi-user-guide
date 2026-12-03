@@ -2,7 +2,7 @@
 title: Managing the photo gallery
 order: 9
 audience: Admin, Secretary, Relationship Department, Church Leadership
-summary: Creating albums, adding photos, publishing them for members, captions and order, deleting and restoring, and where the photos are kept.
+summary: What members see, creating albums, adding photos, publishing, categories and featuring, captions and order, deleting and restoring, and where the photos are kept.
 updated: 2026-12-02
 related: administration/other-modules, getting-started/roles-and-permissions, continuity/integrations
 ---
@@ -15,9 +15,26 @@ Until the technical administrator switches the new gallery on (`GALLERY_V2_ENABL
 
 ## What members see
 
-- **Photo Gallery** lists the **published** albums, newest event first, each with a cover photo, the event date and the number of photos.
-- Opening an album shows its photos in a grid. Tapping a photo opens it full screen; move with the arrows, the arrow keys or a swipe, and close with **Close** or Escape.
-- Titles, descriptions and captions show in Tigrigna when the reader has chosen Tigrigna and a Tigrigna text exists; otherwise in English.
+**The gallery's front page**, from the top:
+
+- **A hero photo** across the page, under the heading “Our Community, Our Faith, Our Memories”: the newest **featured** photo, or, if none is featured, the cover of the newest album. **From …** beneath it opens that photo in its album. The woven band runs under it.
+- **Featured** albums, when at least two are featured: the first large beside two smaller ones; on a phone, a row to swipe through.
+- **Filters**: a chip for each category that has albums, a **Year** list when albums span more than one year, and **Search albums**. **Clear filters** appears when nothing matches.
+- **The albums**, under a heading for each year, newest first: cover, category, title in both languages, date and number of photos.
+- **Recent photographs**: the newest photos; each opens in its album.
+
+Sections with nothing to show are left out, so the page reads well with one album or many.
+
+**An album** opens with its cover across the page, then its category and number of photos, the title (with the other language beneath when both exist), the date and the description. The photos follow in rows that fill the page, each whole and at its own shape; a **featured** photo gets a row of its own with its caption. More photos load as the reader scrolls, or with **Load more photos**.
+
+**The viewer**: tapping a photo opens it full screen with its caption and the album's name and date.
+
+- Move with the side arrows, the arrow keys or a swipe; close with **Close**, Escape, the browser's Back button or (on a phone) a swipe down.
+- Zoom with a double click or double tap, the **+** and **−** keys, the zoom buttons or a pinch, then drag to look around.
+- **Full screen** where the browser allows it. On a computer the controls fade while the mouse rests.
+- The address shows the open photo, so a copied link opens straight to it (for signed-in members).
+
+Titles, descriptions and captions show in Tigrigna when the reader has chosen Tigrigna and a Tigrigna text exists; otherwise in English.
 - Members see only **published photos in published albums**. Drafts, unpublished photos and deleted photos are never shown to them.
 
 ## Opening the manager
@@ -34,7 +51,7 @@ While viewing an album, the same roles also see **Manage this album**, which goe
 
 :::steps
 1. In **Manage gallery**, click **New album**.
-2. Enter the **Album title** (required), and if you like the **Album title (Tigrigna)**, the **Event date** and a **Description** in either language.
+2. Enter the **Album title** (required), and if you like the **Album title (Tigrigna)**, the **Event date**, the **Category** and a **Description** in either language.
 3. Click **Create album**. The album opens, as a **Draft**.
 :::
 
@@ -47,7 +64,7 @@ Drag photos onto the dashed **Add photos** area, or click **Choose photos**. Sev
 - **The same photo twice** in one album is refused as **Already in this album**.
 - If an upload fails for another reason (for example the connection dropped), click **Retry**.
 
-The app keeps the original photo privately and makes three smaller copies for viewing. Photos taken sideways on a phone are turned upright, and location and camera details are removed from the copies members see.
+The app keeps the original photo privately and makes four smaller copies for viewing, plus a tiny blurred preview shown while a photo loads. Photos taken sideways on a phone are turned upright, and location and camera details are removed from the copies members see.
 
 ## Publishing: the album and its photos
 
@@ -63,6 +80,14 @@ New photos always start **Not published**, so you can check them first. After an
 :::tip If members see “No albums yet”
 The album is still a draft. Open it and click **Publish album**. A manager in this situation sees “No published albums yet. Albums stay hidden from members until you publish them in Manage gallery.”
 :::
+
+## Categories and featuring
+
+- **Category**: in the album's details (or when creating it), choose one of the church's ten: Divine Liturgy & Worship, Timket, Meskel, Easter & Christmas, Baptisms & Weddings, Church Celebrations, Community Fellowship, Youth & Children, Outreach & Volunteering, Church Milestones. Members can then filter by it. Click **Save details**.
+- **Feature on the gallery home page** (in the album's details, then **Save details**): the album appears in **Featured**, larger, at the top of the gallery.
+- **Feature** on a photo (or tick several and **Feature selected**): the photo gets a row of its own in its album, and the newest featured photo becomes the gallery's **hero** photo. **Unfeature** undoes it. A featured photo still has to be published, in a published album, for members to see it.
+
+Feature sparingly: the hero is the most-seen photo in the gallery.
 
 ## Captions, cover and order
 
@@ -89,6 +114,7 @@ Every change is recorded in the [activity logs](#/administration/activity-logs) 
 | | |
 |---|---|
 | **Where photos are kept** | Cloudflare R2 buckets, private: `abune-aregawi-photos-prod` for the live site, `abune-aregawi-photos-dev` for development. Albums and photo details are in the database (`gallery_albums`, `gallery_photos`). Members only ever get links that expire, signed by the server |
+| **Sizes** | Each photo: the original (private), 300, 800, 1600 and 2400 px WebP copies, a 16 px preview and its main colour. Photos uploaded before the redesign get the 2400 px copy and the preview from `backend/scripts/backfill-gallery-images.js` (dry run first, then `--apply`; safe to run again) |
 | **Settings** | `R2_ACCOUNT_ID`, `R2_ACCESS_KEY_ID`, `R2_SECRET_ACCESS_KEY`, `R2_BUCKET`, `GALLERY_V2_ENABLED` (see [Configuration and secrets](#/technical/configuration-and-secrets)) |
 | **Deleted photos** | Moved to `trash/` in the bucket; a lifecycle rule on each bucket deletes `trash/` after 30 days |
 | **Upload size** | The app allows 20 MB per photo. nginx in front of the API must allow at least that: `client_max_body_size 21m;` |
