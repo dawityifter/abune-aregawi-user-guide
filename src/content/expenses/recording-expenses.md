@@ -3,7 +3,7 @@ title: Recording expenses and checks
 order: 1
 audience: Treasurer, Bookkeeper, AP Team
 summary: Add Expense for checks and cash paid out, check numbers, voided checks, the skipped-check report, and correcting an expense.
-updated: 2026-12-03
+updated: 2026-12-04
 related: expenses/expenses-from-the-bank, expenses/employees-and-vendors, reports/expense-report
 ---
 
@@ -22,7 +22,7 @@ Recording and editing expenses: **Admin, Treasurer, Bookkeeper, AP Team**. Viewi
 1. **Treasurer → Expenses → Add Expense** (or **Add Expense** on the Overview tab).
 2. **Payment Method**: **Cash** or **Check**.
 3. For a check, enter the **Check Number**, digits only, e.g. 1593. Every check number can be used only once.
-4. **Category**: the expense category (GL code), e.g. utilities, salary, supplies.
+4. **Category**: the expense category (GL code), e.g. utilities, salary, supplies. Use **Events & Fundraisers** for the costs of an event or fundraiser (t-shirts, event insurance, venue) and **Bank Fees** for the bank's service charges, such as the cash deposit fee.
 5. **Payee**: choose an **Employee** or **Vendor** from the lists, or type the name of the person or organization being paid.
 6. **Amount** and **Date**. The date can’t be in the future.
 7. Optional: **Receipt Number**, **Invoice Number** (the vendor’s bill number), **Memo**.
