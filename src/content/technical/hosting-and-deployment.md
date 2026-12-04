@@ -3,7 +3,7 @@ title: Hosting and deployment
 order: 2
 audience: Technical administrator
 summary: How a change reaches production, what each GitHub Actions workflow does, how to redeploy, and how to roll back.
-updated: 2026-12-01
+updated: 2026-12-04
 related: technical/configuration-and-secrets, technical/database-and-migrations, continuity/backup-and-recovery
 ---
 
@@ -26,7 +26,7 @@ It deploys **and** changes the production database (migrations). The developer�
 1. GitHub → repository → **Actions**. Both workflows should show a green tick for the latest push.
 2. Open `https://api.abunearegawi.church/api/ready`. It should answer `"status":"ready"` (it checks the database).
 3. Open the website, sign in, open **Treasurer → Overview**, and check the figures load.
-4. If you changed the frontend, phones that installed the app show an **update** notice; tapping **Refresh** loads the new version.
+4. If you changed the frontend, phones that installed the app show an **update** notice; tapping **Refresh** loads the new version. Staff screens (Treasurer, Admin and similar) are not kept in the installed copy, so a device still on the previous version fetches them fresh; if that fails, the application drops its installed copy and reloads from the server by itself, and **Try Again** on the error page does the same. A hard refresh (Cmd+Shift+R or Ctrl+Shift+R) is the manual way to get the same result.
 :::
 
 ## Redeploying without a code change
