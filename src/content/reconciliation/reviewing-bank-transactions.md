@@ -3,7 +3,7 @@ title: Reviewing bank transactions
 order: 3
 audience: Treasurer, Bookkeeper, Admin
 summary: Working through pending bank lines — approving a gift to a member, linking to an existing entry, marking reconciled, recording expenses, bulk actions, and undoing automatic matches.
-updated: 2026-11-11
+updated: 2026-12-03
 status: needs-confirmation
 related: reconciliation/what-reconciliation-means, donations/zelle, expenses/expenses-from-the-bank, reconciliation/finding-duplicates
 ---
@@ -65,7 +65,7 @@ That deposit and payout lines are cleared with **Mark Reconciled** is inferred f
 
 ## A debit (money out)
 
-- **Checks** are matched automatically to the expense recorded when the check was written (same check number **and** amount). A check that stays pending means the expense wasn’t recorded, or its amount differs. Fix the expense, then the match follows on the next **Auto-reconcile pending**.
+- **Checks** are matched automatically to the expense recorded when the check was written (same check number **and** amount). A check that stays pending means the expense wasn’t recorded, or its amount differs. Fix or record the expense; the match happens when you save it. **Auto-reconcile pending** applies the same rule to all pending lines at once.
 - **Other debits** (ACH bills, card purchases): open the line and use **Record as Expense**. Choose the **Category**, **Payee (optional)**, **Memo (optional)** and **Expense Date**, then **Record Expense**. Details: [Expenses from the bank](#/expenses/expenses-from-the-bank).
 
 ## Bulk actions

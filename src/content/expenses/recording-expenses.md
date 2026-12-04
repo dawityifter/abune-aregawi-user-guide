@@ -3,7 +3,7 @@ title: Recording expenses and checks
 order: 1
 audience: Treasurer, Bookkeeper, AP Team
 summary: Add Expense for checks and cash paid out, check numbers, voided checks, the skipped-check report, and correcting an expense.
-updated: 2026-11-23
+updated: 2026-12-03
 related: expenses/expenses-from-the-bank, expenses/employees-and-vendors, reports/expense-report
 ---
 
@@ -38,7 +38,7 @@ Recording and editing expenses: **Admin, Treasurer, Bookkeeper, AP Team**. Viewi
 :::
 
 :::success
-The expense appears in the **Expenses** list. When the check clears, the bank line is matched to it automatically, and the expense shows **Reconciled**.
+The expense appears in the **Expenses** list. When the check clears, the bank line is matched to it automatically, and the expense shows **Reconciled**. If the bank line is already there (the check cleared before you recorded it), the match happens as soon as you save.
 :::
 
 ## Voided checks
@@ -62,13 +62,13 @@ Filter the **Expenses** list by **Start Date**/**End Date**, **Category**, **Pay
 
 Click **Edit** to correct the method, check number, receipt or invoice number, memo, category, amount or date, then **Save Changes**. The **payee cannot be changed** after an expense is recorded (“Payee cannot be changed after an expense is recorded.”). If the payee is wrong, ask the technical administrator.
 
-Deleting an expense is **Admin only**, and there is no delete button on screen. Ask the technical administrator.
+Deleting an expense is **Admin only**, and there is no delete button on screen. Ask the technical administrator. If the expense was matched to a bank line, deleting it puts that bank line back to pending, so it can be matched to the right expense or recorded again.
 
 ## Common mistakes
 
 | Mistake | Effect | Fix |
 |---|---|---|
-| Check amount typed wrong | The bank line stays pending, shown red **NOT RECONCILED** with both amounts | **Edit** the expense amount; then **Auto-reconcile pending** |
+| Check amount typed wrong | The bank line stays pending, shown red **NOT RECONCILED** with both amounts | **Edit** the expense amount; the bank line matches when you save |
 | Check not recorded before it cleared | Pending check debit on the bank; check appears as skipped | Record the expense with **Add Expense**; the bank line then matches |
 | Same check recorded twice | Refused: “This check number has already been used.” | Find the existing one |
 | Expense in the wrong category | Wrong figures in the Expense Report and Board Summary | **Edit → Category** |
