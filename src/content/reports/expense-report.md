@@ -3,7 +3,7 @@ title: Expense Report
 order: 4
 audience: Treasurer, Budget Committee, Auditor
 summary: What the church spent money on by month and category, how it ties to the bank, and exporting it.
-updated: 2026-11-11
+updated: 2026-12-04
 related: expenses/recording-expenses, expenses/expenses-from-the-bank, reports/board-summary
 ---
 
@@ -22,7 +22,7 @@ Set **Start Date** and **End Date** (or **Year**), and optionally filter by **Ca
 | **Monthly Expense Trend** | Every month in the range, including months with no spending |
 | **Monthly Expenses by Category** | Category × month table. **Click any amount** to see the transactions behind it |
 | **YTD Expenses by Category** | GL code, year-to-date total and **% of Total** |
-| **How this ties to the Monthly Summary** | Compares the report total with bank debits: **Recorded but not on a statement** (e.g. cash), **Returned deposited items (excluded)**, **Timing** (written and cleared in different months), and the **Difference** |
+| **How this ties to the Monthly Summary** | Compares the report total with bank debits: **Recorded but not on a statement** (e.g. cash), **Returned deposited items (excluded)**, **Supplier refunds (bank credits)** (refunds lower the report total but arrive as money in, not as a debit), **Timing** (written and cleared in different months), and the **Difference** |
 
 The tie-out only appears without category, payee, method, source or status filters, because bank activity can’t be narrowed the same way.
 
