@@ -60,7 +60,7 @@ On the **Expenses** tab, click **Show Skipped Check Numbers**. **Missing Check N
 
 Filter the **Expenses** list by **Start Date**/**End Date**, **Category**, **Payment Method** and **Payee**. Click **Details** to see the expense, who recorded it, and its **Bank Reconciliation** (the statement line, posting date and bank amount it was matched to).
 
-Click **Edit** to correct the method, check number, receipt or invoice number, memo, category, amount or date, then **Save Changes**. The **payee cannot be changed** after an expense is recorded (“Payee cannot be changed after an expense is recorded.”). If the payee is wrong, ask the technical administrator.
+Click **Edit** to correct the method, check number, receipt or invoice number, memo, category, amount or date, then **Save Changes**. For an expense recorded from the bank (debit card, ACH or other, and refunds) the method, amount and date come from the bank line and can’t be changed (“From the bank, so the method, amount and date can’t be changed”); you can still change its category, memo, receipt and invoice numbers. The **payee cannot be changed** after an expense is recorded (“Payee cannot be changed after an expense is recorded.”). If the payee is wrong, ask the technical administrator.
 
 Deleting an expense is **Admin only**, and there is no delete button on screen. Ask the technical administrator. If the expense was matched to a bank line, deleting it puts that bank line back to pending, so it can be matched to the right expense or recorded again.
 
