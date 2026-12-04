@@ -3,7 +3,7 @@ title: Integration inventory
 order: 2
 audience: Church leadership, technical administrator
 summary: Every outside service the application depends on — what it does, what breaks without it, how to check it, and how to restore it. No secrets.
-updated: 2026-12-01
+updated: 2026-12-03
 status: needs-confirmation
 related: continuity/account-recovery, technical/configuration-and-secrets, continuity/ownership-matrix
 ---
@@ -39,7 +39,7 @@ This list says **where** access is managed. Logins and keys belong in the **chur
 | Service | Used for | If it is unavailable | Restore |
 |---|---|---|---|
 | **Cloudflare R2** | The photo gallery's photos (private buckets `abune-aregawi-photos-prod` and `-dev`) | Albums show but their photos don't load, and uploads fail with “Photo storage is not set up on the server yet” | Cloudflare dashboard → R2: bucket, API tokens and the 30-day `trash/` lifecycle rule; `R2_*` secrets; see [Managing the photo gallery](#/administration/photo-gallery?h=for-the-technical-administrator) |
-| **Google Drive / Sheets** | The old Drive photo gallery (until it is retired); ledger backup spreadsheet; the nightly encrypted database copy | Drive gallery empty; ledger backup stops; the database copy stops updating | New refresh token via `backend/scripts/setup-drive-auth.js` → `GALLERY_DRIVE_*` / `LEDGER_SHEETS_*`. The database copy uses rclone on the API server: `rclone config reconnect churchdrive:` |
+| **Google Drive / Sheets** | Ledger backup spreadsheet; the nightly encrypted database copy; the old gallery folder, kept as an archive (the Drive gallery screen is retired) | Ledger backup stops; the database copy stops updating | New refresh token via `backend/scripts/setup-drive-auth.js` → `GALLERY_DRIVE_*` / `LEDGER_SHEETS_*`. The database copy uses rclone on the API server: `rclone config reconnect churchdrive:` |
 | **Gmail (mailer)** | Sending emails (meeting minutes, statements) | Emails fail | `MAILER_GMAIL_*` secrets |
 | **Twilio** | SMS to members; church phone line voicemail | No SMS or voicemail | Twilio console: balance, phone number, `TWILIO_*` secrets; voice webhook to `/api/twilio/voice` |
 | **YouTube** | Live-stream banner | Banner doesn’t show | `YOUTUBE_*` secrets (API key from Google Cloud) |

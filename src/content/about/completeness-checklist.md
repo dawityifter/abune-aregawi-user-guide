@@ -3,7 +3,7 @@ title: Documentation coverage checklist
 order: 2
 audience: Technical administrator, guide maintainers
 summary: Every capability found in the application, the page that documents it, and how it was verified.
-updated: 2026-12-02
+updated: 2026-12-03
 related: about/open-questions, about/screenshot-checklist, about/maintaining-this-guide
 ---
 
@@ -24,6 +24,7 @@ related: about/open-questions, about/screenshot-checklist, about/maintaining-thi
 | Dependents, self-claim | `/dependents` | [Households](#/members/households-and-dependents) | Verified |
 | Departments, meetings, tasks | `/departments/...` | [Departments](#/administration/departments) | Verified (overview level) |
 | Photo gallery: landing page, albums, viewer, managing, categories and featuring | `/gallery`, `/gallery/albums/…`, `/gallery/manage` | [Managing the photo gallery](#/administration/photo-gallery) | Verified locally 2026-12-02, with screenshots |
+| Photo gallery: likes, comments and comment moderation | `/gallery/albums/…?photo=…` | [Managing the photo gallery](#/administration/photo-gallery?h=likes-and-comments) | From the code and its tests 2026-12-03; screenshots still to capture |
 | Calendar, bylaws, board, survey, merch, privacy, PWA | various | [Other parts](#/administration/other-modules) | Verified (overview level) |
 
 ## Treasurer Dashboard

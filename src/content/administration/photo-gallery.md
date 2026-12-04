@@ -2,15 +2,17 @@
 title: Managing the photo gallery
 order: 9
 audience: Admin, Secretary, Relationship Department, Church Leadership
-summary: What members see, creating albums, adding photos, publishing, categories, featuring and the hero photo, the slideshow for the church screen, captions and order, deleting and restoring, and where the photos are kept.
+summary: What members see, likes and comments, moderating comments, creating albums, adding photos, publishing, categories, featuring and the hero photo, the slideshow for the church screen, captions and order, deleting and restoring, and where the photos are kept.
 updated: 2026-12-03
 related: administration/other-modules, getting-started/roles-and-permissions, continuity/integrations
 ---
 
-The **Photo Gallery** (`/gallery`) shows signed-in members albums of church events. **Admin**, **Secretary**, **Relationship Department** and **Church Leadership** manage it. For Church Leadership this is one of the exceptions to its view-only role, like announcements and events.
+The **Photo Gallery** (`/gallery`) shows church members albums of church events, and lets them like and comment on the photos. **Admin**, **Secretary**, **Relationship Department** and **Church Leadership** manage it. For Church Leadership this is one of the exceptions to its view-only role, like announcements and events.
 
-:::note Two galleries during the move from Google Drive
-Until the technical administrator switches the new gallery on (`GALLERY_V2_ENABLED`, see [For the technical administrator](#/administration/photo-gallery?h=for-the-technical-administrator) below), **Photo Gallery** still shows the old Google Drive gallery. After the switch, the Drive gallery stays at `/gallery/legacy` until the move is approved and it is retired.
+:::note Members only
+The gallery is only for signed-in church members, and always will be. The server checks every request for photos, likes and comments, not just the screens. Accounts with only the **Guest** role are refused. A photo link stops working within eight hours, so a copied link cannot be passed around for long.
+
+The old Google Drive gallery is retired. Old links to it (`/gallery/legacy`) open this gallery instead.
 :::
 
 ## What members see
@@ -52,8 +54,35 @@ Sections with nothing to show are left out, so the page reads well with one albu
 - **Full screen** where the browser allows it. On a computer the controls fade while the mouse rests.
 - The address shows the open photo, so a copied link opens straight to it (for signed-in members).
 
+## Likes and comments
+
+Members can like a photo and comment on it from the viewer, on an album's photos.
+
+- **On a computer**, the likes and comments sit in a panel beside the photo, with the caption and the album at the top.
+- **On a phone or tablet**, a heart and a **comments** button sit under the photo. The button opens the comments in a sheet over the photo; close it with **Close comments** (or Escape on a keyboard).
+- **Like** with the heart; tap again to take the like back. Each member can like a photo once. The count (**2 likes**) opens a list of who liked it.
+- **Comments** show oldest first, 20 at a time; **Show more comments** loads the next ones. Each shows the member's name, their initials (the app has no profile pictures) and when it was written, with **edited** if it was changed.
+- **Write a comment…**, then **Post**. Comments are plain text, up to 1,000 characters; the box says how many are left near the end. **Ctrl+Enter** (or **⌘+Enter**) also posts.
+- **Edit** and **Delete** appear on your own comments. **Delete** asks “Delete this comment?” first.
+- In an album, a photo with likes or comments shows a small badge with the counts. On a phone it is always shown; on a computer it appears when the pointer rests on the photo.
+- Members who comment or like very often in a short time are asked to wait a few minutes.
+
+The slideshow and the front page's **Recent photographs** show photos only, never comments, so nothing from the comments appears on the church screen.
+
 Titles, descriptions and captions show in Tigrigna when the reader has chosen Tigrigna and a Tigrigna text exists; otherwise in English.
 - Members see only **published photos in published albums**. Drafts, unpublished photos and deleted photos are never shown to them.
+
+## Moderating comments
+
+**Admin**, **Secretary**, **Relationship Department** and **Church Leadership** (the same roles that manage the gallery) can remove **any** member's comment:
+
+:::steps
+1. Open the photo in its album.
+2. Under the comment, click **Remove**.
+3. Confirm with **Remove** after “Remove this member’s comment?”.
+:::
+
+Moderators can remove other members' comments but cannot edit them. A removed comment disappears for everyone; the app keeps a record of who removed it, and the removal appears in the [activity logs](#/administration/activity-logs) as `GALLERY_COMMENT_MODERATE`.
 
 ## Opening the manager
 
@@ -127,7 +156,7 @@ Any signed-in member can play the gallery as a full-screen slideshow: **Play sli
 While it plays: **Space** pauses, **←** and **→** move, **Esc** leaves. **Play once** ends with “The slideshow has finished.” and **Play again**. The choices are remembered on that computer for next time. Only published photos in published albums are shown.
 
 :::admin Signing in on the church screen
-Use a **separate account with only the Member role** for the church screen, and tick **Keep me signed in on this computer** when signing in. Staff accounts are signed out after two hours without activity, which would stop a long loop, and a staff account should not be left signed in on a public screen. A looping slideshow fetches fresh photo links every few hours, so it can run for days.
+Use a **separate account with only the Member role** for the church screen, and tick **Keep me signed in on this computer** when signing in. Staff accounts are signed out after two hours without activity, which would stop a long loop, and a staff account should not be left signed in on a public screen. A looping slideshow fetches fresh photo links every three hours, so it can run for days.
 :::
 
 ## Captions, cover and order
@@ -154,23 +183,24 @@ Every change is recorded in the [activity logs](#/administration/activity-logs) 
 
 | | |
 |---|---|
-| **Where photos are kept** | Cloudflare R2 buckets, private: `abune-aregawi-photos-prod` for the live site, `abune-aregawi-photos-dev` for development. Albums and photo details are in the database (`gallery_albums`, `gallery_photos`). Members only ever get links that expire, signed by the server |
+| **Where photos are kept** | Cloudflare R2 buckets, private: `abune-aregawi-photos-prod` for the live site, `abune-aregawi-photos-dev` for development. Albums and photo details are in the database (`gallery_albums`, `gallery_photos`); likes and comments too (`gallery_photo_likes`, `gallery_photo_comments`), never in R2 |
+| **Who may see it** | Every gallery request needs a signed-in, active member who is not only a **Guest**, checked on the server (`backend/src/config/galleryAccess.js`); a later rule could require members the Relationship department has welcomed. Photos are only reached through links the server signs after that check. Each link lasts **eight hours** and the same link is handed out for four, and browsers are told to keep photos privately. The buckets must have **no public r2.dev address and no custom domain**: check both under each bucket's **Settings** in Cloudflare |
+| **Comment limits** | 1,000 characters. Per member: 20 comments or edits every 10 minutes and 120 likes a minute (`GALLERY_COMMENT_RATE_LIMIT_MAX`, `GALLERY_LIKE_RATE_LIMIT_MAX` to change them) |
 | **Sizes** | Each photo: the original (private), 300, 800, 1600 and 2400 px WebP copies, a 16 px preview and its main colour. Photos uploaded before the redesign get the 2400 px copy and the preview from `backend/scripts/backfill-gallery-images.js` (dry run first, then `--apply`; safe to run again) |
-| **Settings** | `R2_ACCOUNT_ID`, `R2_ACCESS_KEY_ID`, `R2_SECRET_ACCESS_KEY`, `R2_BUCKET`, `GALLERY_V2_ENABLED` (see [Configuration and secrets](#/technical/configuration-and-secrets)) |
+| **Settings** | `R2_ACCOUNT_ID`, `R2_ACCESS_KEY_ID`, `R2_SECRET_ACCESS_KEY`, `R2_BUCKET` (see [Configuration and secrets](#/technical/configuration-and-secrets)) |
 | **Deleted photos** | Moved to `trash/` in the bucket; a lifecycle rule on each bucket deletes `trash/` after 30 days |
 | **Upload size** | The app allows 20 MB per photo. nginx in front of the API must allow at least that: `client_max_body_size 21m;` |
 | **Cost** | Within Cloudflare’s free allowance at the church’s size (10 GB stored, 1 million writes and 10 million reads a month). A usage alert is set in Cloudflare → Notifications |
 
 ### Moving the photos from Google Drive
 
-`backend/scripts/migrate-drive-gallery.js` copies the Drive gallery folder into the new gallery: photos in the folder go to one album (“Parish photos (archive)” unless `--album-title` says otherwise), and each subfolder becomes an album of its name. Albums are created as **drafts** for review; the photos are published, as they were on Drive. Drive itself is only read.
+The move is done and the Drive gallery is retired. The script stays for the record, and for a folder found later. `backend/scripts/migrate-drive-gallery.js` copies the Drive gallery folder into the new gallery: photos in the folder go to one album (“Parish photos (archive)” unless `--album-title` says otherwise), and each subfolder becomes an album of its name. Albums are created as **drafts** for review; the photos are published, as they were on Drive. Drive itself is only read.
 
 :::steps
 1. Run it **without** `--apply` first. Nothing is copied; it reports what would be.
 2. Run it with `--apply`. Each photo goes through the normal upload checks. Running it again skips photos already copied.
 3. Read the summary: it should say “Every Drive photo is accounted for”. The CSV report (written to the computer’s temporary folder, because file names can name people) lists each Drive file as copied, already copied, duplicate or failed with the reason.
 4. Review the new albums in **Manage gallery**, then publish them.
-5. Switch the new gallery on by setting `GALLERY_V2_ENABLED` to `true` and redeploying the backend.
 :::
 
 The run against the live database is done by the technical administrator, with the live database and bucket settings, never from a copy of the live data.

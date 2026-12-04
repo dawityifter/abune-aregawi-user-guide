@@ -3,7 +3,7 @@ title: Troubleshooting guide
 order: 2
 audience: Treasurer, administrators, technical administrator
 summary: Symptom-by-symptom diagnosis, from “one number looks wrong” to “the whole site is down”, with copyable steps.
-updated: 2026-12-01
+updated: 2026-12-03
 related: help/faq, technical/logs-and-monitoring, help/incident-history
 ---
 
@@ -67,8 +67,9 @@ See [Sunday Deposit Check](#/dashboard/sunday-deposit-check?h=when-a-sunday-does
 | Gallery uploads fail with “Photo storage is not set up on the server yet” | `R2_*` settings missing on the server | `R2_*` secrets, then redeploy |
 | Large photos fail to upload while small ones work | nginx `client_max_body_size` below 21 MB | nginx configuration on the server |
 | HEIC photos can't be chosen or are refused | HEIC isn't supported yet | Export as JPEG first ([Managing the photo gallery](#/administration/photo-gallery?h=adding-photos)) |
-| Old Drive photo gallery empty | Google Drive token | `GALLERY_DRIVE_*` |
-| Gallery says “This folder is not the church photo gallery” | The frontend and backend gallery folder IDs differ | `REACT_APP_GALLERY_FOLDER_ID` in both deploy workflows |
+| A member is told “The photo gallery is for church members.” | Their account has only the **Guest** role | Give them the Member role if they are a member ([Roles and permissions](#/administration/roles-and-permissions)) |
+| Gallery photos stop loading on a screen left open for many hours | Photo links last eight hours | Reload the page. The slideshow refreshes its own links |
+| “You are doing that too often” on likes or comments | The per-member limit | Wait a few minutes; the limits are in [Managing the photo gallery](#/administration/photo-gallery?h=for-the-technical-administrator) |
 | Ledger backup failing | Google token or export disabled | Ledger Backup → Last Run; `LEDGER_SHEETS_*` |
 | Live-stream banner missing | YouTube key, or the stream isn’t live | `YOUTUBE_*` |
 | Sign-in fails for everyone | Firebase outage, SMS quota, or domain not authorized | Firebase console → Authentication |

@@ -3,7 +3,7 @@ title: Roles — who can do what
 order: 4
 audience: Everyone
 summary: The twelve roles in the application, what each one is for, and how they combine.
-updated: 2026-12-02
+updated: 2026-12-03
 related: administration/roles-and-permissions, getting-started/finding-your-way, continuity/ownership-matrix
 ---
 
@@ -62,7 +62,7 @@ Church Leadership **can still**:
 - **Promote a dependent** to their own member account.
 - **Archive voicemails.**
 - **Publish public announcements and parish events**: add, edit and cancel them, and set the TV rotation, on the **Outreach** page. There it also sees the **Pending Welcomes** and **Already Welcomed** lists, but cannot mark anyone welcomed.
-- **Manage the Photo Gallery**: albums, uploads, publishing and deleting ([Managing the photo gallery](#/administration/photo-gallery)).
+- **Manage the Photo Gallery**: albums, uploads, publishing and deleting, and removing members' comments ([Managing the photo gallery](#/administration/photo-gallery)).
 - Do everything a **Member** can for themselves: their own profile, giving, pledges and household.
 - Manage meetings, tasks and members in a **department they lead or belong to**, with the rights of their role in that department.
 

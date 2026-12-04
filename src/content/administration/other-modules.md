@@ -3,7 +3,7 @@ title: Other parts of the website
 order: 8
 audience: Admin, Secretary
 summary: Public pages and features beyond membership and finance — calendar, live stream, gallery, bylaws, leadership page, survey, chat assistant.
-updated: 2026-12-01
+updated: 2026-12-03
 related: continuity/integrations, administration/outreach-and-announcements
 ---
 
@@ -12,7 +12,7 @@ related: continuity/integrations, administration/outreach-and-announcements
 | **Home page** | `/` | Next service, today’s liturgical day, fasting seasons, announcements, newcomer information | Built-in calendar data; announcements |
 | **Calendar** | `/calendar` | Orthodox (Ethiopian) calendar with feasts and fasts, and the service schedule | Built-in data in the application |
 | **Live stream** | Home page banner | Shows the church’s **YouTube** live stream when it is live | YouTube channel settings on the server |
-| **Photo Gallery** | `/gallery` (signed-in) | Albums of church events. Admin, Secretary, Relationship and Church Leadership create albums, upload and publish photos: see [Managing the photo gallery](#/administration/photo-gallery). Until the new gallery is switched on, this shows the church's **Google Drive** gallery folder instead (afterwards at `/gallery/legacy`) | Cloudflare R2 and `GALLERY_V2_ENABLED`; the Drive gallery needs the Drive token and folder ID |
+| **Photo Gallery** | `/gallery` (members only) | Albums of church events, with likes and comments. Admin, Secretary, Relationship and Church Leadership create albums, upload and publish photos, and moderate comments: see [Managing the photo gallery](#/administration/photo-gallery). The old Google Drive gallery is retired | Cloudflare R2 |
 | **Church Leadership** | `/board-members` | The current board | — |
 | **Church Bylaw** | `/church-bylaw` | The bylaws in English and Tigrigna | Built into the application |
 | **Survey** | `/survey` | The Church Services Survey | — |

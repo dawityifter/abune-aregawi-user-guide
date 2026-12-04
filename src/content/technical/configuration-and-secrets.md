@@ -3,7 +3,7 @@ title: Configuration and secrets
 order: 3
 audience: Technical administrator
 summary: Where configuration lives, every setting by name and purpose (never values), and how to change or rotate one.
-updated: 2026-12-01
+updated: 2026-12-03
 related: technical/hosting-and-deployment, continuity/integrations, continuity/account-recovery
 ---
 
@@ -35,9 +35,11 @@ This guide is published on the internet. Settings are listed here **by name only
 | `GMAIL_CLIENT_ID`, `GMAIL_CLIENT_SECRET`, `GMAIL_REFRESH_TOKEN`, `GMAIL_USER` | Reading Zelle emails from the church Gmail |
 | `ZELLE_SYNC_ENABLED` | Turns the Zelle email reader on |
 | `MAILER_GMAIL_*` | Sending emails (e.g. meeting minutes, statements) |
-| `GALLERY_DRIVE_*`, `REACT_APP_GALLERY_FOLDER_ID` | Photo gallery from Google Drive (also the fallback for the ledger export). The server serves **only** the folder in `REACT_APP_GALLERY_FOLDER_ID` (or `GALLERY_FOLDER_ID`, if set), so the frontend and backend values must match. |
+| `GALLERY_DRIVE_*` | Google Drive sign-in, now used only as the fallback for the ledger export (the Drive photo gallery is retired). |
+| `REACT_APP_GALLERY_FOLDER_ID` | No longer used by the app (the Drive photo gallery is retired); only `backend/scripts/migrate-drive-gallery.js` reads a folder ID, given on its command line. Can be removed from the deploy workflows. |
 | `R2_ACCOUNT_ID`, `R2_ACCESS_KEY_ID`, `R2_SECRET_ACCESS_KEY`, `R2_BUCKET` | The new photo gallery's storage (Cloudflare R2). Use an API token limited to the one bucket, with Object Read & Write; separate buckets and tokens for development and production. Server only — never a `REACT_APP_*` value. |
-| `GALLERY_V2_ENABLED` | `true` serves the new photo gallery (albums and photos in the database, files in R2); anything else keeps the Google Drive gallery. |
+| `GALLERY_V2_ENABLED` | No longer read: the album gallery is always on. Can be removed from the GitHub secrets and the deploy workflow. |
+| `GALLERY_COMMENT_RATE_LIMIT_MAX`, `GALLERY_LIKE_RATE_LIMIT_MAX` | Optional. Comments or edits per member per 10 minutes (default 20) and likes per member per minute (default 120). |
 | `GALLERY_UPLOAD_RATE_LIMIT_MAX` | Optional. Photo uploads allowed per person per hour (default 300). |
 | `LEDGER_SHEETS_*` | The Google Sheets ledger backup (enabled flag, environment, folder, spreadsheet, schedule defaults, Google credentials) |
 | `TWILIO_ACCOUNT_SID`, `TWILIO_AUTH_TOKEN`, `TWILIO_PHONE_NUMBER`, `TWILIO_DRY_RUN` | SMS and voicemail. `TWILIO_DRY_RUN=true` sends nothing |
