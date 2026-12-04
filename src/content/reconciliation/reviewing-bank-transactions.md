@@ -3,7 +3,7 @@ title: Reviewing bank transactions
 order: 3
 audience: Treasurer, Bookkeeper, Admin
 summary: Working through pending bank lines — approving a gift to a member, linking to an existing entry, marking reconciled, recording expenses, bulk actions, and undoing automatic matches.
-updated: 2026-12-03
+updated: 2026-12-04
 status: needs-confirmation
 related: reconciliation/what-reconciliation-means, donations/zelle, expenses/expenses-from-the-bank, reconciliation/finding-duplicates
 ---
@@ -63,6 +63,18 @@ Despite its name, **Mark Reconciled** doesn’t check or link anything. It simpl
 That deposit and payout lines are cleared with **Mark Reconciled** is inferred from how the application works. Confirm it is the agreed practice, and add any exceptions, for example how Stripe or Square fees are booked.
 :::
 
+## A credit that is a refund from a supplier
+
+When a supplier pays money back (a returned purchase, a cancelled renewal), the bank shows a credit from that store or company. It is not a gift. Open the line and use **Record as Refund** (“Money a supplier paid back. It reduces the category you choose.”):
+
+1. **Refund Category**: the category the purchase was filed under. If the supplier’s purchases were classified before, it is chosen for you (“Suggested: …”). Change it if this refund belongs elsewhere.
+2. **Payee (optional)** and **Memo (optional)**.
+3. Click **Record Refund**. The line shows **MATCHED**.
+
+The refund is saved as an expense with a minus sign, so that category’s spending goes down in the Expense Report and the Board Summary. In **Expenses** it shows a **Refund** label. You can change its category or memo there; its amount and method come from the bank and can’t be edited.
+
+Record as Refund never appears on a Zelle credit: Zelle money in is a gift. To undo a refund recorded in error, ask an Admin to delete it in Expenses; the bank line goes back to pending.
+
 ## A debit (money out)
 
 - **Checks** are matched automatically to the expense recorded when the check was written (same check number **and** amount). A check that stays pending means the expense wasn’t recorded, or its amount differs. Fix or record the expense; the match happens when you save it. **Auto-reconcile pending** applies the same rule to all pending lines at once.
@@ -84,6 +96,6 @@ That deposit and payout lines are cleared with **Mark Reconciled** is inferred f
 | Situation | What to do |
 |---|---|
 | You can’t tell who sent an ACH or Zelle credit | Leave it pending. Ask in the church office; check Zelle Review for an email of the same amount and date |
-| A credit looks like a refund *to* the church (vendor refund) | It’s not a member gift. Ask the technical administrator how it should be booked before clearing it |
+| A credit looks like a refund *to* the church (vendor refund) | It’s not a member gift. Use **Record as Refund** (see above) |
 | The same bank line appears twice | See [Finding duplicates](#/reconciliation/finding-duplicates) |
 | A month won’t reach **Reconciled** | Filter that month’s **Pending Review** lines. Each one needs one of the actions above |

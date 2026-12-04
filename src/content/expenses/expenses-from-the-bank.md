@@ -3,7 +3,7 @@ title: Expenses from the bank (ACH bills and card purchases)
 order: 2
 audience: Treasurer, Bookkeeper
 summary: Recording a bank debit as an expense, the “Always file … under this category” rule for recurring ACH bills, recording older charges, and undoing an automatic expense.
-updated: 2026-11-11
+updated: 2026-12-04
 status: needs-confirmation
 related: reconciliation/reviewing-bank-transactions, expenses/recording-expenses, reports/expense-report
 ---
@@ -47,3 +47,7 @@ The ACH rule matching was reworked in November 2026 (rules keyed by the ACH orig
 ## Bulk recording
 
 Tick several pending debits and click **Record {n} Debits as Expenses**. Choose one category and payee for all. If some may be the same charge twice, you’ll see “{count} of these may be the same charge listed twice. Check before recording.”
+
+## Refunds from a supplier
+
+A refund from a supplier is a bank **credit**, so it is recorded from the credit with **Record as Refund**, not as an expense. Choose the category the purchase went to; the refund is saved with a minus sign and reduces that category. See [Reviewing bank transactions](#/reconciliation/reviewing-bank-transactions).

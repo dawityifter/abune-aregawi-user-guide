@@ -3,7 +3,7 @@ title: Screenshot checklist
 order: 3
 audience: Technical administrator, guide maintainers
 summary: Which application screenshots are in the guide, how each was captured, and how to capture them safely with invented data.
-updated: 2026-12-03
+updated: 2026-12-04
 related: about/maintaining-this-guide, about/completeness-checklist
 ---
 
@@ -102,6 +102,7 @@ To retake them, prefer a local environment with only invented data. If you must 
 | **Missing Receipt Numbers** window with Void selected | Receipt audit |
 | **Record older {company} charges?** window | Expense rules |
 | Benevity **Import complete** summary | Confirms the result |
+| Bank line **Record as Refund** panel on a supplier credit | Shows refunds are not gifts |
 | Payment Details → **Edit** form | Corrections |
 | Edit Member window (four tabs) | Member edits |
 | Loans tab, Expense Report, Board Summary | Reports |
