@@ -3,7 +3,7 @@ title: Zelle payments
 order: 5
 audience: Treasurer, Bookkeeper, Admin
 summary: How Zelle emails enter Zelle Review, matching each to a member, creating the payment, payments sent on someone else’s behalf, and how the bank statement confirms them without duplicates.
-updated: 2026-11-23
+updated: 2026-12-05
 related: reconciliation/reviewing-bank-transactions, reconciliation/finding-duplicates, help/incident-history, pledges/payments-and-pledges
 ---
 
@@ -19,6 +19,9 @@ Members send Zelle gifts to the church’s Zelle email address, which is shown o
 - Each Zelle email becomes a row in **Zelle Review**, with amount, date, the sender’s name (the **payer**), the memo, and a **suggested member**.
 - **Nothing is recorded as money at this stage.** A row becomes a payment only when a treasurer creates it, or when the bank line is approved on the Bank Integration tab.
 - **Sync Now** fetches new emails immediately.
+- The **Memo** column shows only what the sender typed, without the sender’s name and the bank’s notice text that follow it in the email. It shows **-** when the sender left no memo. Hover over it to see the full email text.
+- The automatic sync looks back **30 days**. A technical administrator can load older Zelle emails once (see [Loading older Zelle emails](#loading-older-zelle-emails)).
+- An email whose payment was already approved from the bank line is filed as **Posted by bank** when it arrives, so it never appears as new work.
 
 :::screenshot images/zelle/zelle-review.png | Zelle Review: each Zelle email with its payer, memo and matched member
 1 @ 88,58 Filter, status, Refresh and Sync Now
@@ -120,3 +123,15 @@ The date given by the donor (the email date) is kept as the payment date, which 
 :::note Mixed language
 Most of the Zelle Review screen is in English even when the app is set to Tigrigna. This is a known gap.
 :::
+
+## Loading older Zelle emails
+
+:::admin
+For the **technical administrator**. The automatic sync reads only the last 30 days of the mailbox, so Zelle payments from before it started have no email, and no memo, in Zelle Review. To load them, run from `backend/` with the production settings:
+
+1. `node scripts/backfill-zelle-emails.js --from YYYY-MM-DD --to YYYY-MM-DD`: counts the emails month by month and changes nothing. `--to` is the first day *not* included.
+2. The same command with `--apply` loads them.
+
+Nothing is recorded as money. Emails already in Zelle Review are left as they are. An email whose payment was already approved from the bank line is filed as **Posted by bank**. The rest appear as **NEEDS_REVIEW**, with their memo, for the treasurer to work through as usual. Running it twice is harmless.
+:::
+
