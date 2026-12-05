@@ -45,7 +45,7 @@ The list was renamed on 5 December 2026 so each name says what it holds. The cod
 
 Petty cash checks also go under **Other** for now.
 
-Mortgage, Rent Expense, Chase Credit Card Payment and Parts & Fixtures were never used and no longer appear. **Marble Jones (retiring: move entries out)** still appears until its last entries are moved to the right category; don't file anything new under it.
+Mortgage, Rent Expense, Chase Credit Card Payment and Parts & Fixtures were never used and no longer appear. Marble Jones was retired too, once its entries had been moved to **Building renovation** and **Government fees, permits & fines**.
 
 ## Adding an expense
 
