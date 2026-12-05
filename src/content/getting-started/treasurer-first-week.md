@@ -3,7 +3,7 @@ title: A new treasurer’s first week
 order: 6
 audience: Treasurer, Bookkeeper
 summary: A practical routine — what to do every Sunday, every week, every month and every year — with links to each task.
-updated: 2026-11-11
+updated: 2026-12-05
 related: dashboard/financial-overview, donations/how-money-arrives, reconciliation/what-reconciliation-means, reports/weekly-collection-report
 ---
 
@@ -38,7 +38,7 @@ Ask the Admin to give you the **Treasurer** role. See [Roles](#/administration/r
 1. Open **Bank Integration → Monthly Summary** and confirm the month shows **Reconciled** (no pending rows).
 2. On **Overview**, check that the ledger matches the bank. A red “Doesn’t match the bank statement” message means work remains. See [Financial Overview](#/dashboard/financial-overview).
 3. Check **Skipped receipts** (Member Payments) and **Skipped checks** (Expenses). Explain or void each gap. See [Receipt numbers](#/donations/cash-and-check?h=receipt-numbers-and-the-skipped-receipt-check).
-4. Run the **Expense Report** and resolve anything under **Uncategorized / Needs Review**.
+4. Run the **Expense Report** and resolve anything under **Needs a category**.
 5. Confirm the **Ledger Backup** ran recently. See [Ledger backup](#/reports/ledger-backup).
 :::
 

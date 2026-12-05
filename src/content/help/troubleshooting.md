@@ -3,7 +3,7 @@ title: Troubleshooting guide
 order: 2
 audience: Treasurer, administrators, technical administrator
 summary: Symptom-by-symptom diagnosis, from “one number looks wrong” to “the whole site is down”, with copyable steps.
-updated: 2026-12-03
+updated: 2026-12-05
 related: help/faq, technical/logs-and-monitoring, help/incident-history
 ---
 
@@ -29,7 +29,7 @@ See [Sunday Deposit Check](#/dashboard/sunday-deposit-check?h=when-a-sunday-does
 |---|---|
 | A member’s dues look short | Payment under another household member or a duplicate record; wrong Yearly Pledge or join date |
 | A category is too large | Payments recorded with the wrong type; fix with Edit → Payment Type |
-| “Uncategorized / Needs Review” in the Expense Report | Bank debits with no category; click **Review these** |
+| “Needs a category” in the Expense Report | Bank debits with no category; click **Review these** |
 | Salary month at $0 | Two months paid together. Normal |
 | Pledge drive Received lower than expected | Pledge Drive payments not credited to a pledge |
 | Board Summary shows an Unexplained difference | Pending bank lines, duplicates or uncategorized spending. Work the “To resolve” list |
