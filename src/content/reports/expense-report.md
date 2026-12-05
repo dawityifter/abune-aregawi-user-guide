@@ -3,11 +3,15 @@ title: Expense Report
 order: 4
 audience: Treasurer, Budget Committee, Auditor
 summary: What the church spent money on by month and category, how it ties to the bank, and exporting it.
-updated: 2026-12-04
+updated: 2026-12-05
 related: expenses/recording-expenses, expenses/expenses-from-the-bank, reports/board-summary
 ---
 
 **Treasurer → Reports → Expense Report**: “What the church spent the money on, by month and by category”.
+
+:::warning Records before 2026 are incomplete
+Many gifts and expenses from 2025 and earlier were never entered. When you choose one of those years, the year list shows it as **(incomplete)** and the report shows (and prints) a notice: use those figures for reference only. Reports are reliable from January 2026.
+:::
 
 ## Choosing what to see
 

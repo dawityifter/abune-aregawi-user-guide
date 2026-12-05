@@ -10,6 +10,10 @@ related: reports/expense-report, dashboard/financial-overview, pledges/pledge-da
 
 **Treasurer → Reports → Board Summary**: “A printable summary of income, spending and cash for the board”.
 
+:::warning Records before 2026 are incomplete
+Many gifts and expenses from 2025 and earlier were never entered. When you choose one of those years, the year list shows it as **(incomplete)** and the report shows (and prints) a notice: use those figures for reference only. Reports are reliable from January 2026.
+:::
+
 ## Producing it
 
 :::steps

@@ -3,11 +3,15 @@ title: The Financial Overview
 order: 1
 audience: Treasurer, finance team, Church Leadership
 summary: What each number on the Treasurer Dashboard’s Overview tab means, including the bank balance, dues progress, and the ledger-versus-bank check.
-updated: 2026-11-11
+updated: 2026-12-05
 related: dashboard/sunday-deposit-check, reconciliation/what-reconciliation-means, reports/payment-reports, members/member-financial-record
 ---
 
 Open **Dashboard → Treasurer** to arrive on the **Overview** tab. Its heading is **Financial Overview**. It answers three questions:
+
+:::warning Records before 2026 are incomplete
+Many gifts and expenses from 2025 and earlier were never entered. When you choose one of those years, the year list shows it as **(incomplete)** and the report shows (and prints) a notice: use those figures for reference only. Reports are reliable from January 2026.
+:::
 
 1. How much has come in and gone out this year?
 2. Are members up to date with their dues?
