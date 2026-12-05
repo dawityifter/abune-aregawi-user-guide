@@ -41,9 +41,10 @@ The list was renamed on 5 December 2026 so each name says what it holds. The cod
 | EXP112 | Events & fundraisers (incl. catering) | Event and fundraiser costs, including catering, venues, t-shirts, event insurance and security |
 | EXP113 | Bank fees | Bank service charges, such as the monthly and cash deposit fees |
 | EXP114 | Deacons & youth ministry | Gifts, training and vestments for the young deacons |
+| EXP115 | Petty cash (not itemized) | Checks written to petty cash, while what is bought with the cash isn’t recorded item by item |
 | EXP999 | Other | Only what fits nowhere else. Say what it was in the **Memo** |
 
-Petty cash checks also go under **Other** for now.
+From January 2027 the plan is to run petty cash as a cash fund: the check moves money to the cash box, and each purchase is recorded on **Add Expense** with method **Cash** and its receipt.
 
 Mortgage, Rent Expense, Chase Credit Card Payment and Parts & Fixtures were never used and no longer appear. Marble Jones was retired too, once its entries had been moved to **Building renovation** and **Government fees, permits & fines**.
 
