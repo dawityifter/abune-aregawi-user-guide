@@ -3,7 +3,7 @@ title: Board Summary
 order: 5
 audience: Treasurer, Church Leadership
 summary: The printable summary of income, spending and cash for the board, its tie-out to the bank, and the wider-audience version.
-updated: 2026-11-11
+updated: 2026-12-05
 status: needs-confirmation
 related: reports/expense-report, dashboard/financial-overview, pledges/pledge-dashboard
 ---
@@ -26,7 +26,7 @@ related: reports/expense-report, dashboard/financial-overview, pledges/pledge-da
 |---|---|
 | **Summary** | **Income**, **Spending**, **Income minus spending** (“More came in than went out” or the reverse), **Day-to-day** spending per month, **Cash in bank** as of a date with the change, a **Spending by month** chart split into day-to-day and building projects, **Where the money went**, and **What to take away** |
 | **Monthly detail** | Spending by category for each month, and year to date |
-| **Tie-out to the bank** | **Opening bank balance** + **Income** + **Loans received, less repayments** − **Spending** ± timing items = **Expected closing balance**, compared with the **Actual closing balance**. Shows any **Unexplained difference**, and lists checks outstanding over 90 days and repeated charges |
+| **Tie-out to the bank** | **Opening bank balance** + **Income** + **Loans received, less repayments** − **Spending** ± timing items = **Expected closing balance**, compared with the **Actual closing balance**. Shows any **Unexplained difference**, and lists checks outstanding over 90 days and repeated charges. When the uploaded bank statement stops before the period ends, this page counts income and spending only **through the bank’s last day**, and says so under the title, so records entered after that day don’t show up as a difference. The figures on the Summary page still cover the whole period. If the statement ends **more than 7 days** before the period, the page also asks you to upload the latest statement before the board meets |
 
 ## The “To resolve” list
 
