@@ -3,7 +3,7 @@ title: Recording expenses and checks
 order: 1
 audience: Treasurer, Bookkeeper, AP Team
 summary: Add Expense for checks and cash paid out, check numbers, voided checks, the skipped-check report, and correcting an expense.
-updated: 2026-12-04
+updated: 2026-12-05
 related: expenses/expenses-from-the-bank, expenses/employees-and-vendors, reports/expense-report
 ---
 
@@ -16,13 +16,44 @@ Every amount the church pays out must be recorded as an **expense** with a **cat
 Recording and editing expenses: **Admin, Treasurer, Bookkeeper, AP Team**. Viewing: also Church Leadership, Auditor, Budget Committee, AR Team.
 :::
 
+## Which category?
+
+The list was renamed on 5 December 2026 so each name says what it holds. The codes did not change, so earlier reports are unaffected.
+
+| Code | Category | Use it for |
+|---|---|---|
+| EXP001 | Clergy & staff pay | Salaries and allowances |
+| EXP003 | Building loan interest | The monthly interest on the Barnes Bridge building loan |
+| EXP004 | Subscriptions, phone & card machine | Zoom, web hosting, antivirus, phone service, card-terminal fees |
+| EXP005 | Utilities (electric, water, gas) | Electricity, water and gas |
+| EXP006 | Internet & TV | Internet and TV service (one account per building) |
+| EXP007 | Insurance | Property and liability insurance |
+| EXP100 | Building renovation (Barnes Bridge) | Renovation work and materials, including plans and drawings |
+| EXP101 | Security & alarm | Alarm monitoring and security |
+| EXP102 | Repairs & maintenance | Repairs, maintenance, parts and fixtures |
+| EXP103 | Relief & charity | Relief assistance and charitable giving |
+| EXP104 | Equipment & supplies (office, kitchen, media) | Office, kitchen and media equipment and supplies |
+| EXP106 | Religious items & teaching (Newaye Kidusan) | Bibles, candles and other religious items; teaching fees |
+| EXP107 | Sebket Wengel (preaching) services | Preaching services |
+| EXP108 | Government fees, permits & fines | State and city fees and taxes, permits, inspections, licences, title fees and fines |
+| EXP109 | Member loan repayment | Repaying the interest-free loans from members |
+| EXP110 | Visiting priests: allowance, travel & immigration | Visiting priests' allowances and travel; immigration costs for a priest |
+| EXP112 | Events & fundraisers (incl. catering) | Event and fundraiser costs, including catering, venues, t-shirts, event insurance and security |
+| EXP113 | Bank fees | Bank service charges, such as the monthly and cash deposit fees |
+| EXP114 | Deacons & youth ministry | Gifts, training and vestments for the young deacons |
+| EXP999 | Other | Only what fits nowhere else. Say what it was in the **Memo** |
+
+Petty cash checks also go under **Other** for now.
+
+Mortgage, Rent Expense, Chase Credit Card Payment and Parts & Fixtures were never used and no longer appear. **Marble Jones (retiring: move entries out)** still appears until its last entries are moved to the right category; don't file anything new under it.
+
 ## Adding an expense
 
 :::steps
 1. **Treasurer → Expenses → Add Expense** (or **Add Expense** on the Overview tab).
 2. **Payment Method**: **Cash** or **Check**.
 3. For a check, enter the **Check Number**, digits only, e.g. 1593. Every check number can be used only once.
-4. **Category**: the expense category (GL code), e.g. utilities, salary, supplies. Use **Events & Fundraisers** for the costs of an event or fundraiser (t-shirts, event insurance, venue) and **Bank Fees** for the bank's service charges, such as the cash deposit fee.
+4. **Category**: the expense category (GL code). See [Which category?](#which-category) below.
 5. **Payee**: choose an **Employee** or **Vendor** from the lists, or type the name of the person or organization being paid.
 6. **Amount** and **Date**. The date can’t be in the future.
 7. Optional: **Receipt Number**, **Invoice Number** (the vendor’s bill number), **Memo**.
