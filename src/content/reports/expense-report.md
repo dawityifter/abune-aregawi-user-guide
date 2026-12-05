@@ -24,7 +24,7 @@ Set **Start Date** and **End Date** (or **Year**), and optionally filter by **Ca
 | Summary cards | **Current Month**, **Average Monthly**, **Largest Category**, **Number of Expenses** (recorded expenses plus uncategorized bank debits) |
 | **Expenses need categorization** | Bank debits with no category, counted as **Uncategorized / Needs Review**. Click **Review these** and give them a category |
 | **Monthly Expense Trend** | Every month in the range, including months with no spending |
-| **Monthly Expenses by Category** | Category × month table. **Click any amount** to see the transactions behind it |
+| **Monthly Expenses by Category** | Category × month table, grouped under the same headings as the [Board Summary](#/reports/board-summary) (Building renovation, Personnel, Facilities and utilities, Debt payments, Ministry and relief, Office and other, Needs a category), largest group first. Each group's shaded line gives its subtotal for every month; its categories follow. **Click any amount** to see the transactions behind it. **Export CSV** lists the groups the same way |
 | **YTD Expenses by Category** | GL code, year-to-date total and **% of Total** |
 | **How this ties to the Monthly Summary** | Compares the report total with bank debits: **Recorded but not on a statement** (e.g. cash), **Returned deposited items (excluded)**, **Supplier refunds (bank credits)** (refunds lower the report total but arrive as money in, not as a debit), **Timing** (written and cleared in different months), and the **Difference** |
 
