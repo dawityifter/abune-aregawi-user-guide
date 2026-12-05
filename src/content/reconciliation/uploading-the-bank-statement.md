@@ -3,7 +3,7 @@ title: Uploading the Chase bank statement
 order: 2
 audience: Treasurer, Bookkeeper, Admin
 summary: Downloading the activity CSV from Chase, uploading it, reading the upload summary, and why overlapping downloads are safe.
-updated: 2026-11-21
+updated: 2026-12-04
 related: reconciliation/reviewing-bank-transactions, dashboard/sunday-deposit-check, reconciliation/finding-duplicates
 ---
 
@@ -56,7 +56,7 @@ Download a range that **starts a few days before** the last upload. Lines alread
 
 ## Things the upload handles for you
 
-- **Pending versus posted copies.** Chase writes a still-pending transaction differently from the final posted one: Zelle in capitals, short ACH text, no balance. The upload recognizes the posted version of a line it already has and updates it instead of adding a second line. This protection was added in October 2026 after overlapping downloads had created doubles. See [Incident history](#/help/incident-history).
+- **Pending versus posted copies.** Chase writes a still-pending transaction differently from the final posted one: Zelle in capitals, short ACH text, no balance. The upload recognizes the posted version of a line it already has and updates it instead of adding a second line. This protection was added in October 2026 after overlapping downloads had created doubles, and extended in December 2026 to four more forms: a pending **DEPOSIT** that posts as “DEPOSIT ID NUMBER …”, a pending **CHECK** with no number that posts as “CHECK 1737”, a Zelle line that gains its confirmation code, and a card charge that posts a day later under slightly different text. A pending check that is replaced this way is matched to its recorded expense straight away. See [Incident history](#/help/incident-history).
 - **Genuinely repeated charges.** Two identical charges on the same day (same payee, same amount) are both kept. Before this was fixed, the second one silently disappeared.
 - **Bounced checks** are recognized and never matched against the church’s own checks.
 

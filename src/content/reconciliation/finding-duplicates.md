@@ -3,7 +3,7 @@ title: Finding and fixing duplicates
 order: 4
 audience: Treasurer, Bookkeeper, Technical administrator
 summary: The four ways the same money has been recorded twice in this application, how to recognize each, and how each is cleaned up safely.
-updated: 2026-11-11
+updated: 2026-12-04
 related: reconciliation/reviewing-bank-transactions, donations/zelle, help/incident-history, technical/data-corrections
 ---
 
@@ -20,7 +20,7 @@ Most financial problems in this application’s history were **duplicates**: the
 
 | Kind | What happened | Protection now | Clean-up tool (technical administrator) |
 |---|---|---|---|
-| **1. Pending and posted copies of one bank line** | Chase lists a still-pending transaction differently from the posted one. An overlapping download imported both | Upload recognizes the posted copy and updates the existing line (since Oct 2026) | `resolve-pending-posted-duplicates.js` |
+| **1. Pending and posted copies of one bank line** | Chase lists a still-pending transaction differently from the posted one. An overlapping download imported both | Upload recognizes the posted copy and updates the existing line (since Oct 2026; deposits, checks, Zelle codes and card lines posted a day later since Dec 2026) | `resolve-pending-posted-duplicates.js` |
 | **2. Zelle recorded from the email *and* from the bank** | A payment created on Zelle Review, then a separate Approve on the bank line, especially when the email had no payer name | Bank Approve is refused (“LINK_EXISTING”) when an email-created payment of that amount is within the date window, even without a name; **Link to this entry** offered | `resolve-zelle-bank-duplicates.js` |
 | **3. One deposit recorded as several payments** | Older entries from the email era, Add Payment receipts and an automatic pass over an old backlog all recorded the same deposit | Possible-duplicate checks on Add Payment, Zelle and bank screens | `resolve-bank-deposit-duplicates.js` (keeps the entry with a real receipt, else the first one) |
 | **4. A plain duplicate payment** | Entered twice by hand, or by two people | Receipt numbers must be unique; skipped-receipt check | `delete-duplicate-transaction.js` |
