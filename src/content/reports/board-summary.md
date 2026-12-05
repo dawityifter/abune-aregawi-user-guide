@@ -37,6 +37,7 @@ Before the report is final, it lists data problems that make the figures unrelia
 - “{n}% of spending has a category. {n} expenses ({amount}) still need one.”
 - “{n} possible duplicates ({amount}) may be counted twice.”
 - “{n} repeated charges ({amount} extra) to check with the payee.”
+  A repeated charge is the same card or ACH payee charging the same amount more than once within 5 days. When the payee did exactly the same the month before (the same number of charges, within 5% of the amount), it is treated as a regular bill, such as one internet bill per building, and isn’t listed. The first month of a new pattern is listed, so look at it once. A repeat spread over several days shows its first and last day, such as 2026-01-16 – 2026-01-20.
 - “{n} checks outstanding for over 90 days ({amount}).”
 - “Unexplained difference in cash: {amount}.”
 
