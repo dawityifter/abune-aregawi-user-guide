@@ -3,7 +3,7 @@ title: Screenshot checklist
 order: 3
 audience: Technical administrator, guide maintainers
 summary: Which application screenshots are in the guide, how each was captured, and how to capture them safely with invented data.
-updated: 2026-12-04
+updated: 2026-12-05
 related: about/maintaining-this-guide, about/completeness-checklist
 ---
 
@@ -35,6 +35,7 @@ The gallery screens (`images/gallery/*`, `images/mobile/gallery*.jpg`, captured 
 | `members/member-list.png` | Manage Members now shows a head-of-household or household-member badge on each member's initials, and a fifth filter, **Household** (2026-11-20). Its page bar is now the shared compact one with **Rows** (2026-11-21). |
 | `reconciliation/bank-transactions.png` | The Bank Transactions list ends with the shared page bar, with **Rows** and a “Showing … of …” count, instead of Previous / Next (2026-11-21). |
 | `administration/role-management.png` | Role Management ends with the shared page bar (2026-11-21). |
+| `zelle/zelle-review.png` | Zelle Review fills in a known sender's member (with **Use** for a similar name), starts the payment type from the memo, shows the cleaned memo, and has one **Record gift** button with a **Match only** link instead of **Save** and **Create transaction**. The columns are now **Member** and **Record** (2026-12-05). |
 | `gallery/viewer.jpg` | On a computer the viewer now has a likes-and-comments panel on the right; on a phone, a heart and a comments button sit under the photo (2026-12-03). New pictures are also wanted for the comments sheet on a phone and for a comment with **Edit** / **Delete** and a moderator's **Remove**. Use invented comments and names. |
 
 Some Treasurer, Admin and SMS panels still cannot be captured with the demo sign-in: they read the Firebase sign-in directly and show “User not authenticated” or “Access Denied”.

@@ -3,7 +3,7 @@ title: Maintaining this guide
 order: 4
 audience: Technical administrator, guide maintainers
 summary: How the guide is organized, how to edit a page, add a screenshot, publish an update, and keep it accurate.
-updated: 2026-11-11
+updated: 2026-12-05
 related: about/screenshot-checklist, about/completeness-checklist
 ---
 
@@ -32,8 +32,8 @@ Callouts: tip, note, warning, danger, success, admin, example, confirm, copy
 1 @ 88,58 Filter, status, Refresh and Sync Now
 2 @ 29,67 Payer name from the email
 3 @ 49,67 Matched (suggested) member
-4 @ 63,68 Search member, then Save the match
-5 @ 61,83 Payment type, receipt and Create transaction
+4 @ 63,68 Member: known sender filled in, or search
+5 @ 61,83 Payment type, receipt and Record gift
 6 @ 61,91 Payer name (required) when the email had none
 :::
 ```

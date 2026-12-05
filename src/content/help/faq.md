@@ -3,7 +3,7 @@ title: Frequently asked questions
 order: 1
 audience: Everyone
 summary: Answers to the questions treasurers, administrators and members actually ask, each with the cause, how to check, the fix, how to confirm it worked, and when to escalate.
-updated: 2026-11-21
+updated: 2026-12-05
 related: help/troubleshooting, help/incident-history, help/glossary
 ---
 
@@ -17,7 +17,7 @@ Each answer has the same parts: **Likely cause**, **Check**, **Fix**, **Confirm*
 - **Check:** Member Payments → filter by amount and date range. Then Zelle Review or Square Review for an unrecorded row. For online gifts, the Stripe dashboard.
 - **Fix:**
   1. Cash/check with a receipt: record it with **Add Payment**.
-  2. Zelle: match and **Create transaction** in Zelle Review.
+  2. Zelle: check the member and **Record gift** in Zelle Review.
   3. Square: **Confirm** it in Square Review (or **Sync from Square** first).
   4. Found under the wrong member: see the next question.
 - **Confirm:** it appears on the member’s Dues page.
@@ -76,12 +76,12 @@ Each answer has the same parts: **Likely cause**, **Check**, **Fix**, **Confirm*
 
 ### I associated a Zelle payment with the wrong person
 
-- **Fix:** if you only **saved the match** and haven’t created the transaction, search the correct member and **Save** again. If the transaction was created, send a correction request (`rematch-payment-member.js`). Mention whether you chose **Remember**.
+- **Fix:** if you only used **Match only** and haven’t recorded the gift, search the correct member and record it, or choose **Match only** again. If the transaction was created, send a correction request (`rematch-payment-member.js`). Mention whether you chose **Remember**.
 - **Escalate when:** the transaction was already created.
 
 ### How do I avoid recording a Zelle payment twice?
 
-Create it **once**: either from Zelle Review (**Create transaction**) or from the bank line (**Approve**), never both. When the bank line arrives for an email-created payment, it links automatically or shows **Possible Existing Entry → Link to this entry**. **Never** click “create anyway” unless you are sure it is a separate gift.
+Create it **once**: either from Zelle Review (**Record gift**) or from the bank line (**Approve**), never both. When the bank line arrives for an email-created payment, it links automatically or shows **Possible Existing Entry → Link to this entry**. **Never** click “create anyway” unless you are sure it is a separate gift.
 
 ## Square
 

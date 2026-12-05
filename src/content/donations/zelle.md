@@ -27,8 +27,8 @@ Members send Zelle gifts to the church’s Zelle email address, which is shown o
 1 @ 88,58 Filter, status, Refresh and Sync Now
 2 @ 29,67 Payer name from the email
 3 @ 49,67 Matched (suggested) member
-4 @ 63,68 Search member, then Save the match
-5 @ 61,83 Payment type, receipt and Create transaction
+4 @ 63,68 Member: known sender filled in, or search
+5 @ 61,83 Payment type, receipt and Record gift
 6 @ 61,91 Payer name (required) when the email had none
 :::
 
@@ -49,16 +49,23 @@ Members send Zelle gifts to the church’s Zelle email address, which is shown o
 :::steps
 1. **Treasurer → Zelle Review**. Use the status filter **NEEDS_REVIEW** to see what’s new.
 2. Read the **Payer** and **Memo**. The memo often names the member or purpose, for example “dues for my mother” or “building fund”.
-3. Check the suggested member. If it’s wrong or missing, search with *Search member by name or phone…* and select the right person.
+3. Check the **Member** column:
+   - **Known sender**: a treasurer credited this sender to this member before, so the member is already filled in.
+   - **Similar name**: the sender’s name looks like a member’s. Click **Use** if it is the right person.
+   - Nobody, or the wrong person: search with *Search member by name or phone…* and select the right person. Your choice replaces any suggestion.
 4. If the payer name is empty, type it in **Payer name (required)**, **exactly as it appears on the bank statement**. Bank matching depends on it.
 5. Answer **Who is the sender?** if asked. See [Paid on behalf of someone else](#paid-on-behalf-of-someone-else) below.
-6. Click **Save** to save the match.
-7. Choose the **Payment type**, **For year** (for dues) and optionally **Receipt # (optional)**.
-8. Click **Create transaction**. You’ll see “Transaction created.” The row becomes **Created · awaiting bank**.
+6. Check the **Payment type**. It starts from the memo: “member fee”, “monthly payment”, or a month or year with a payment word such as “December payment” or “2026 payment”, gives **Membership Due** (with the **For year** when the memo names a year), “asrat” gives **Tithe**, “fundraising”, “church construction” or “new church” gives **Pledge Drive**, “5K run”, “t-shirt” or “netela” gives **Religious Item Sales**, and Tigray relief gives the **Tigray Hunger Fundraiser**. Anything else starts as **Donation**. Change it whenever the memo says otherwise.
+7. Optionally enter **Receipt # (optional)**.
+8. Click **Record gift**. You’ll see “Transaction created.” The row becomes **Created · awaiting bank**.
 :::
 
-:::tip You may stop after step 6
-If you prefer, match the member (step 6) and leave the rest for bank reconciliation. When the Chase CSV is uploaded, the bank line arrives with the member already suggested. Approving it creates the payment, and the email shows **Posted by bank**. Either way, the payment is recorded once.
+:::tip A suggestion is never recorded by itself
+Nothing is recorded until you click **Record gift**, even for a known sender. Read the memo first: a payment made for someone else (“dues for my mother”) comes from a known sender but belongs to another member.
+:::
+
+:::tip Match only
+Under **Record gift**, **Match only** ties this payment to the member without recording the gift, so the bank line records it later. Unless you chose *this payment only* under **Who is the sender?**, the sender is also remembered for that member. You rarely need it: when the Chase CSV is uploaded, the bank line arrives with the member suggested, approving it records the payment, and the email shows **Posted by bank**. Either way, the payment is recorded once.
 :::
 
 ### Pledge Drive payments
@@ -67,7 +74,7 @@ If the type is **Pledge Drive**, the screen shows the member’s open pledge and
 
 ## “This payment may already be recorded”
 
-When you click Create transaction, the application first checks for the same money recorded another way. If it finds something, it shows **This payment may already be recorded** with the candidates and where each came from: **Bank reconciliation**, **Zelle email** or **Entered manually**.
+When you click **Record gift**, the application first checks for the same money recorded another way. If it finds something, it shows **This payment may already be recorded** with the candidates and where each came from: **Bank reconciliation**, **Zelle email** or **Entered manually**.
 
 | You see | Do this |
 |---|---|
