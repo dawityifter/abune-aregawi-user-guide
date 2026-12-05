@@ -2,8 +2,8 @@
 title: Member loans (not donations)
 order: 8
 audience: Treasurer, Admin
-summary: Recording money a member lends the church, recording repayments, and why loans never count as income or appear on statements.
-updated: 2026-11-23
+summary: Recording money a member lends the church, recording repayments, keeping the church's other debts up to date, and why loans never count as income or appear on statements.
+updated: 2026-12-05
 related: dashboard/financial-overview, donations/how-money-arrives
 ---
 
@@ -34,6 +34,20 @@ Only **Treasurer** and **Admin** can record loans and repayments. The other fina
 :::
 
 The top of the tab shows **Total Outstanding**, **Active Loans**, **Partially Repaid** and **Total Loaned**. Filter by status and dates to find a loan.
+
+## Church debts
+
+At the top of the tab, **Church debts** lists what the church owes apart from loans from members. Today that is the building loan for the new church (seller financing, interest only). Each debt shows the amount owed, the monthly payment, any rate, start and due dates, and the payoff plan.
+
+:::steps
+1. Click **Edit** on the debt.
+2. Change what has changed: **Amount owed** after a principal payment, **Start date** or **Due date** once known, the **Payoff plan**. Tick **Interest only** while no principal is being repaid.
+3. Click **Save**.
+:::
+
+Only **Treasurer** and **Admin** see **Edit**. Everyone who can open this tab can read the debts.
+
+The interest itself is still recorded as an expense under **Building loan interest**. The Board Summary adds up the interest paid in the period from those expenses, so nothing needs entering here each month. Update the amount owed only when the principal changes.
 
 ## How loans affect the numbers
 

@@ -24,9 +24,11 @@ related: reports/expense-report, dashboard/financial-overview, pledges/pledge-da
 
 | Page | Contents |
 |---|---|
-| **Summary** | **Income**, **Spending**, **Income minus spending** (“More came in than went out” or the reverse), **Day-to-day** spending per month, **Cash in bank** as of a date with the change, a **Spending by month** chart split into day-to-day and building projects, **Where the money went**, and **What to take away** |
+| **Summary** | **Income**, **Spending**, **Income minus spending** (“More came in than went out” or the reverse), **Day-to-day** spending per month, **Cash in bank** as of a date with the change, a **Spending by month** chart split into day-to-day and building projects, **Where the money went**, **What the church owes** (each church debt with the interest paid in the period, the loans from members as a count and total, never by name, and the total owed), and **What to take away** |
 | **Monthly detail** | Spending by category for each month, and year to date |
 | **Tie-out to the bank** | **Opening bank balance** + **Income** + **Loans received, less repayments** − **Spending** ± timing items = **Expected closing balance**, compared with the **Actual closing balance**. Shows any **Unexplained difference**, and lists checks outstanding over 90 days and repeated charges. A check whose date can’t be right (a year before 2000, such as 0025 typed for 2025) is listed first as **Date looks wrong** instead of with an age, and appears under **To resolve** until its date is corrected. When the uploaded bank statement stops before the period ends, this page counts income and spending only **through the bank’s last day**, and says so under the title, so records entered after that day don’t show up as a difference. The figures on the Summary page still cover the whole period. If the statement ends **more than 7 days** before the period, the page also asks you to upload the latest statement before the board meets |
+
+The wider-audience version shows **What the church owes** without the payoff plan.
 
 ## The “To resolve” list
 
