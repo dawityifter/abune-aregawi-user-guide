@@ -55,7 +55,7 @@ Mortgage, Rent Expense, Chase Credit Card Payment and Parts & Fixtures were neve
 3. For a check, enter the **Check Number**, digits only, e.g. 1593. Every check number can be used only once.
 4. **Category**: the expense category (GL code). See [Which category?](#which-category) below.
 5. **Payee**: choose an **Employee** or **Vendor** from the lists, or type the name of the person or organization being paid.
-6. **Amount** and **Date**. The date can’t be in the future.
+6. **Amount** and **Date**. The date must be in 2025 or later and can’t be in the future. An older expense can still be corrected as long as its date is left as it is.
 7. Optional: **Receipt Number**, **Invoice Number** (the vendor’s bill number), **Memo**.
 8. Click **Save Expense**.
 :::

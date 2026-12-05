@@ -3,7 +3,7 @@ title: Recording cash and check payments
 order: 2
 audience: Treasurer, Bookkeeper, AR Team
 summary: Using Add Payment for cash and checks, receipt numbers, anonymous gifts, and the skipped-receipt check.
-updated: 2026-11-11
+updated: 2026-12-05
 related: donations/correcting-a-payment, dashboard/sunday-deposit-check, reports/weekly-collection-report, pledges/payments-and-pledges
 ---
 
@@ -19,7 +19,7 @@ Admin, Treasurer, Bookkeeper, AR Team.
 1. Open **Treasurer** and click **Add Payment**. It is on the Overview tab and the Member Payments tab. You can also open a member on **Member Dues** and click **Add Transaction**, which pre-selects the member.
 2. Under **Payment Mode**, keep **Member Payment**.
 3. In **Member**, type part of the name, email or phone in *Search by name, email, or phone*, then pick the person from **Select a member**. Each name shows the member ID in brackets, so you can tell two people with the same name apart.
-4. Set the **Payment Date** to the day the money was given, usually the Sunday, not the day you are typing it in. The date decides which week, month and tax year the gift belongs to.
+4. Set the **Payment Date** to the day the money was given, usually the Sunday, not the day you are typing it in. The date decides which week, month and tax year the gift belongs to. It must be in 2025 or later and can’t be in the future.
 5. Choose the **Payment Type**, for example *Membership Fee* or *Tithe*. See the [type table](#/donations/how-money-arrives?h=payment-types-what-the-money-is-for). **Income Category (GL Code)** fills itself in from the type.
 6. For **Membership Fee**, leave **Year (Optional)** on **Default (Auto)** unless the member is paying a **different** year’s dues, for example in December paying next year. Then choose that year.
 7. Choose the **Payment Method**: **Cash** or **Check**.
