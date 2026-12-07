@@ -3,7 +3,7 @@ title: The Sunday Deposit Check
 order: 2
 audience: Treasurer, Bookkeeper, Admin
 summary: The warning bar that compares each week’s recorded cash and checks with the bank deposit made the following Monday to Wednesday.
-updated: 2026-11-11
+updated: 2026-12-06
 related: donations/cash-and-check, reconciliation/uploading-the-bank-statement, reports/weekly-collection-report
 ---
 
@@ -15,7 +15,8 @@ Cash and checks collected on Sunday are recorded in the application, then carrie
 - The application adds up every **cash** and **check** payment recorded for that week.
 - It then looks for the bank’s **DEPOSIT** lines, plus any **CASH DEPOSIT ADJUSTMENT** lines, posted on the **following Monday, Tuesday or Wednesday**.
 - If the two totals are not **exactly** equal, the bar warns you. There is no tolerance: in normal circumstances the difference is zero.
-- Checking started with the week ending **Sunday 1 November 2026**. Earlier weeks are not checked.
+- Only the **last 4 Sundays** are checked, counting the most recent one. Each new Sunday pushes the oldest one off the bar and the Review window. The Review window says **Showing the last 4 Sundays** at the bottom.
+- Checking started with the week ending **Sunday 1 November 2026**. Earlier weeks are never checked.
 
 The check only appears for roles that can edit financial records. It changes nothing; it only reports.
 
@@ -47,5 +48,5 @@ Click **Review** to see, for each Sunday: **Recorded (cash + check)**, **Bank de
 :::
 
 :::warning A flag cannot be dismissed yet
-There is currently no button to explain or clear a mismatch. The flag stays until the numbers agree. If a mismatch is genuinely correct (for example two Sundays deposited together), note the explanation in the treasurer’s records. This feature was deliberately left for later and is listed in [open questions](#/about/open-questions).
+There is currently no button to explain or clear a mismatch. The flag stays until the numbers agree or the Sunday is more than 4 Sundays old. A Sunday that drops off is **not** resolved: investigate it while it is still listed. If a mismatch is genuinely correct (for example two Sundays deposited together), note the explanation in the treasurer’s records. This feature was deliberately left for later and is listed in [open questions](#/about/open-questions).
 :::
