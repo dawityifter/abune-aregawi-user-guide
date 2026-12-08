@@ -55,4 +55,6 @@ Where this guide says **Needs confirmation**, the item is listed here. Each one 
 | 24 | Several Tigrigna strings written during development await native-speaker review (`tigrigna-translation-review.md` in the app repository), including the photo gallery's |
 | 25 | HTTPS certificate renewal method on the server, and the server’s OS and Node versions, are undocumented |
 | 26 | Department **Request to Join** sends a volunteer request to staff but does not add the person to the department |
-| 27 | The **Budget Committee** role describes budget approval, but the application has no budget screen yet; a budget feature is being planned |
+| 27 | Resolved 2026-12-07: the yearly budget screen exists (Reports → Budget) |
+| 28 | Yearly budget: deactivating a Board member in **Edit Member** does not recount an open vote; unticking **Board member** in Role Management does |
+| 29 | Yearly budget: new Tigrigna strings for withdraw, discard, correction and history await native-speaker review |

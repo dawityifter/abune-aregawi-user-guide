@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 430" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="15">
+  <title>Budget lifecycle: Draft, Board vote, approved by the Board, approved by the General Assembly; withdraw, reject, discard and amend</title>
+  <defs>
+    <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#475569"/>
+    </marker>
+  </defs>
+  <rect width="960" height="430" rx="12" fill="#ffffff"/>
+
+  <!-- states -->
+  <g>
+    <rect x="20" y="150" width="175" height="64" rx="10" fill="#eff6ff" stroke="#3b82f6" stroke-width="2"/>
+    <text x="107" y="178" text-anchor="middle" font-weight="700" fill="#1e3a8a">Draft</text>
+    <text x="107" y="199" text-anchor="middle" fill="#334155" font-size="13">Budget Committee edits</text>
+
+    <rect x="270" y="150" width="160" height="64" rx="10" fill="#fefce8" stroke="#ca8a04" stroke-width="2"/>
+    <text x="350" y="178" text-anchor="middle" font-weight="700" fill="#713f12">Board vote open</text>
+    <text x="350" y="199" text-anchor="middle" fill="#334155" font-size="13">editing locked</text>
+
+    <rect x="520" y="150" width="180" height="64" rx="10" fill="#ecfdf5" stroke="#059669" stroke-width="2"/>
+    <text x="610" y="178" text-anchor="middle" font-weight="700" fill="#064e3b">Approved by the Board</text>
+    <text x="610" y="199" text-anchor="middle" fill="#334155" font-size="13">in force</text>
+
+    <rect x="760" y="150" width="175" height="64" rx="10" fill="#d1fae5" stroke="#047857" stroke-width="2"/>
+    <text x="847" y="172" text-anchor="middle" font-weight="700" fill="#064e3b">Approved by the</text>
+    <text x="847" y="191" text-anchor="middle" font-weight="700" fill="#064e3b">General Assembly</text>
+    <text x="847" y="208" text-anchor="middle" fill="#334155" font-size="13">in force</text>
+
+    <rect x="20" y="330" width="150" height="56" rx="10" fill="#f1f5f9" stroke="#64748b" stroke-width="2" stroke-dasharray="6 4"/>
+    <text x="95" y="356" text-anchor="middle" font-weight="700" fill="#334155">Discarded</text>
+    <text x="95" y="375" text-anchor="middle" fill="#475569" font-size="13">kept, read-only</text>
+
+    <rect x="520" y="330" width="250" height="56" rx="10" fill="#f1f5f9" stroke="#64748b" stroke-width="2" stroke-dasharray="6 4"/>
+    <text x="645" y="356" text-anchor="middle" font-weight="700" fill="#334155">Replaced by an amendment</text>
+    <text x="645" y="375" text-anchor="middle" fill="#475569" font-size="13">kept for the record</text>
+  </g>
+
+  <!-- forward -->
+  <g stroke="#475569" stroke-width="2" fill="none" marker-end="url(#a)">
+    <line x1="195" y1="170" x2="268" y2="170"/>
+    <line x1="430" y1="182" x2="518" y2="182"/>
+    <line x1="700" y1="182" x2="758" y2="182"/>
+    <line x1="55" y1="214" x2="55" y2="328"/>
+    <line x1="645" y1="214" x2="645" y2="328"/>
+  </g>
+  <!-- back to draft -->
+  <path d="M350,214 C350,268 150,268 150,216" stroke="#b91c1c" stroke-width="2" fill="none" marker-end="url(#a)"/>
+  <!-- amendment -->
+  <path d="M610,150 C610,95 107,95 107,148" stroke="#2563eb" stroke-width="2" fill="none" stroke-dasharray="7 5" marker-end="url(#a)"/>
+
+  <!-- labels -->
+  <g font-size="13" fill="#0f172a">
+    <text x="231" y="160" text-anchor="middle">Submit</text>
+    <text x="474" y="172" text-anchor="middle">majority</text>
+    <text x="474" y="205" text-anchor="middle">approves</text>
+    <text x="729" y="172" text-anchor="middle">GA</text>
+    <text x="729" y="205" text-anchor="middle">records</text>
+    <text x="300" y="292" text-anchor="middle" fill="#b91c1c">Reject (Board) or Withdraw (Committee)</text>
+    <text x="64" y="300" fill="#475569">Discard</text>
+    <text x="356" y="62" text-anchor="middle" fill="#2563eb">Start an amendment: a new Draft; when the Board approves it, it replaces the old version</text>
+    <text x="847" y="240" text-anchor="middle" fill="#475569">GA “Not approved”:</text>
+    <text x="847" y="258" text-anchor="middle" fill="#475569">stays in force;</text>
+    <text x="847" y="276" text-anchor="middle" fill="#475569">prepare an amendment</text>
+  </g>
+</svg>
