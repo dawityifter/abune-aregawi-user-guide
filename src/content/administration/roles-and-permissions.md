@@ -3,7 +3,7 @@ title: Assigning roles (Role Management)
 order: 1
 audience: Admin
 summary: Giving and removing roles, combining roles, and handling a staff member’s arrival and departure.
-updated: 2026-11-11
+updated: 2026-12-05
 related: getting-started/roles-and-permissions, continuity/account-recovery, administration/activity-logs
 ---
 
@@ -25,6 +25,26 @@ related: getting-started/roles-and-permissions, continuity/account-recovery, adm
 2 @ 22,90 Search for the person, then Change Role
 :::
 
+## Marking the Board members
+
+The yearly budget is approved by a simple majority of the **Board members**, not of everyone who holds Church Leadership. You mark them:
+
+:::steps
+1. **Admin Panel → Role Management**. Above the list it says **Board members marked: {count} (the bylaws say 9)**.
+2. In the **Board member** column, tick the box on each Board member's row. Untick it when someone leaves the Board.
+3. Check the count matches the Board.
+:::
+
+A Board member votes **Approve** or **Reject** on the budget whatever other roles they hold. Only active members who are ticked count toward the majority. If nobody is ticked, the budget screen says **No Board members are marked** and a vote cannot pass. See [Yearly Budget](#/reports/yearly-budget).
+
+## Roles that act on the budget
+
+| Role | On the yearly budget |
+|---|---|
+| **Budget Committee** | Prepares the budget: starts the draft, edits the grid, submits it to the Board, starts amendments. Give it to the Chief Accountant first. A draft cannot be started until someone holds it |
+| **Secretary**, **Treasurer**, **Admin** | Record the General Assembly's decision after the annual meeting |
+| Church Leadership, Bookkeeper, AR Team, AP Team, Auditor | Read the budget and print it |
+
 ## When someone joins or leaves a role
 
 | Event | Do this |
@@ -32,6 +52,7 @@ related: getting-started/roles-and-permissions, continuity/account-recovery, adm
 | New treasurer | Give **Treasurer** (keep **Member**). Walk them through [A new treasurer’s first week](#/getting-started/treasurer-first-week). |
 | Treasurer steps down | On their last day, untick **Treasurer**. Check the new treasurer has it first. |
 | Volunteer helps with Sunday entry only | **AR Team** |
+| Chief Accountant or helper starts preparing the yearly budget | **Budget Committee** |
 | Auditor reviewing the year | **Auditor/Reviewer** for the review period, then remove it |
 | Admin leaves | Make sure at least **two other** Admins exist before removing theirs |
 

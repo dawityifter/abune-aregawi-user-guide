@@ -37,6 +37,7 @@ The gallery screens (`images/gallery/*`, `images/mobile/gallery*.jpg`, captured 
 | `administration/role-management.png` | Role Management ends with the shared page bar (2026-11-21). |
 | `zelle/zelle-review.png` | Zelle Review fills in a known sender's member (with **Use** for a similar name), starts the payment type from the memo, shows the cleaned memo, and has one **Record gift** button with a **Match only** link instead of **Save** and **Create transaction**. The columns are now **Member** and **Record** (2026-12-05). |
 | `gallery/viewer.jpg` | On a computer the viewer now has a likes-and-comments panel on the right; on a phone, a heart and a comments button sit under the photo (2026-12-03). New pictures are also wanted for the comments sheet on a phone and for a comment with **Edit** / **Delete** and a moderator's **Remove**. Use invented comments and names. |
+| `administration/role-management.png` (budget) | **Role Management** now has a **Board member** tick-box column and a count line (2026-12-05). The **Budget** page itself was captured 2026-12-07 (`reports/budget-*.png`, `scripts/capture-budget.mjs`). |
 
 Some Treasurer, Admin and SMS panels still cannot be captured with the demo sign-in: they read the Firebase sign-in directly and show “User not authenticated” or “Access Denied”.
 

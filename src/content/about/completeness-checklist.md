@@ -3,7 +3,7 @@ title: Documentation coverage checklist
 order: 2
 audience: Technical administrator, guide maintainers
 summary: Every capability found in the application, the page that documents it, and how it was verified.
-updated: 2026-12-03
+updated: 2026-12-05
 related: about/open-questions, about/screenshot-checklist, about/maintaining-this-guide
 ---
 
@@ -40,6 +40,7 @@ related: about/open-questions, about/screenshot-checklist, about/maintaining-thi
 | Loans | [Member loans](#/donations/member-loans) | Verified; bank-line practice to confirm |
 | Bank Integration: upload, Benevity, monthly summary, bank transactions, expense rules | [Reconciliation](#/reconciliation), [Benevity](#/donations/benevity), [Expenses from the bank](#/expenses/expenses-from-the-bank) | Verified; deposit/payout practice to confirm |
 | Reports: Weekly, Payment, Expense, Board Summary | [Reports](#/reports) | Verified |
+| Reports → Budget: draft, Board vote with texts, General Assembly record, amendments, planned against actual, print | [Yearly Budget](#/reports/yearly-budget) | Written from the code 2026-12-05; not yet seen running. Over-budget warnings on expenses and the Board Summary budget column are a later release |
 | Employees, Vendors | [Employees and vendors](#/expenses/employees-and-vendors) | Verified |
 | Zelle Review | [Zelle](#/donations/zelle) | Verified |
 | Square Review | [Square](#/donations/square) | Verified; payout practice to confirm |

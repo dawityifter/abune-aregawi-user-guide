@@ -3,7 +3,7 @@ title: Roles — who can do what
 order: 4
 audience: Everyone
 summary: The twelve roles in the application, what each one is for, and how they combine.
-updated: 2026-12-03
+updated: 2026-12-05
 related: administration/roles-and-permissions, getting-started/finding-your-way, continuity/ownership-matrix
 ---
 
@@ -20,7 +20,7 @@ New members automatically get the **Member** role when they register. Only an **
 | **Bookkeeper** | Day-to-day finance: record payments and expenses, reconcile the bank, work Zelle and Square, run reports; reads members and loans. No budget approval, Benevity import or new pledges for members | Assistant treasurer |
 | **AR Team (Income)** | Income side: record and edit payments, pledges and dues; reads member records and every financial transaction | Finance volunteer for income |
 | **AP Team (Expenses)** | Expense side: record and edit expenses; reads member records and every financial transaction | Finance volunteer for bills |
-| **Budget Committee** | Read-only finance for planning: payments, expenses, bank, pledges, loans, employees, vendors and reports. No member list or Zelle/Square matching. Budget approval is planned, not yet built | Budget committee members |
+| **Budget Committee** | Prepares the yearly budget for the Board to approve. Reads payments, expenses, bank, pledges, loans, employees, vendors and reports; changes none of the church's records. No member list or Zelle/Square matching | Budget committee members |
 | **Auditor/Reviewer** | **View-only** access to the books, member records and activity logs | Internal auditor |
 | **Church Leadership** | **View-only** oversight of members, finances, departments, merchandise and activity logs; sends SMS to the congregation, publishes announcements and events, and manages the photo gallery | Board members, priest |
 | **Secretary** | Member records and households, member reports, welcoming new members, SMS, voicemail and volunteers, departments, announcements and events, the photo gallery, activity logs; sees a member's giving, not the church's books | Church secretary |
@@ -116,7 +116,11 @@ The Budget Committee plans from the church's numbers and changes none of them:
 - **Treasurer Dashboard:** reads payments, pledges, member dues, expenses, the bank and the reports, including the **Board Summary**, plus **Loans**, **Employees** and **Vendors**.
 - **Zelle** and **Square** are not shown: they are day-to-day payment matching.
 - **Admin Panel** opens on **Fundraising** (pledge-drive totals, no donor names). The member list is not part of the role.
-- **Budget approval** is planned but not yet in the application. There is no budget screen today.
+- **Budget** (Treasurer → Reports): the one place the Budget Committee writes. It starts and edits the draft yearly budget, submits it to the Board, and starts amendments. The Board approves it, and the Secretary, Treasurer or Admin records the General Assembly's decision afterwards. See [Yearly Budget](#/reports/yearly-budget). Roles that can open Reports find it at **Treasurer → Reports → Budget**; a Board member without a Treasurer screen opens it from the link in the text message (the page is at `/budget`).
+
+## Board members vote on the budget
+
+An Admin ticks **Board member** beside a person in **Admin Panel → Role Management**. Board members vote **Approve** or **Reject** on the yearly budget, whatever other roles they hold. This is the one write a view-only Church Leadership member can make, and a Board member who is also on the Budget Committee votes too. Holding Church Leadership does not make someone a voter; the tick does. Only active members who are ticked count toward the majority. The **Secretary**, **Treasurer** and **Admin** record the General Assembly's decision after the annual meeting.
 
 ## What each role can do — at a glance
 
@@ -132,6 +136,9 @@ The Budget Committee plans from the church's numbers and changes none of them:
 | View payments, expenses and reports | ✔ | ✔ | ✔ | ◐ | ◐ | ◐ | ◐ | ◐ | ◐ one member's giving | |
 | Bank reconciliation | ✔ | ✔ | ✔ | ◐ | ◐ | ◐ | ◐ | ◐ | | |
 | Zelle, Square, Benevity, Loans | ✔ | ✔ | ✔ Zelle, Square; ◐ Loans | ◐ Zelle, Square, Loans | ◐ Zelle, Square, Loans | ◐ Loans | ◐ Zelle, Square, Loans | ◐ Zelle, Square, Loans | | |
+| Prepare the yearly budget (draft, submit, amend) | | | | | | ✔ | | | | |
+| Vote on the yearly budget | Board members only, whatever their roles | | | | | | | | | |
+| Record the General Assembly's budget decision | ✔ | ✔ | | | | | | | ✔ | |
 | Record and edit expenses | ✔ | ✔ | ✔ | | ✔ | | | | | |
 | Create and edit pledge drives | ✔ | | | | | | | | | |
 | Record pledges | ✔ | ✔ | ✔ | ✔ | | | | | | |

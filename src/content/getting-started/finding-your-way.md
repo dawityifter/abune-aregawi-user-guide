@@ -55,6 +55,7 @@ Below that, on a computer, are two lists of links. On a phone there are four qui
 
 | Link | Who sees it | Opens |
 |---|---|---|
+| **Yearly budget** | Everyone who can read the budget, including every Board member (see [Yearly budget](#/reports/yearly-budget)) | Budget page (`/budget`) |
 | **Communications** | Admin, Church Leadership, Secretary | SMS sending page (`/sms`) |
 | **Relationship Department** | Admin, Relationship, Secretary, Church Leadership | Outreach dashboard (`/outreach`) |
 | **Treasurer** | Every finance role, plus Church Leadership (view) | Treasurer Dashboard (`/treasurer`) |

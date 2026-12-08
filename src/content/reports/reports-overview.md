@@ -3,8 +3,8 @@ title: Which report do I need?
 order: 1
 audience: Treasurer, Church Leadership, Auditor
 summary: Every report in the application, what it answers, who uses it, and where to find it.
-updated: 2026-11-11
-related: reports/weekly-collection-report, reports/payment-reports, reports/expense-report, reports/board-summary
+updated: 2026-12-05
+related: reports/weekly-collection-report, reports/payment-reports, reports/expense-report, reports/board-summary, reports/yearly-budget
 ---
 
 | Question | Report | Where | Main reader |
@@ -13,6 +13,7 @@ related: reports/weekly-collection-report, reports/payment-reports, reports/expe
 | Who is up to date with dues, and who is behind? | [Payment Reports](#/reports/payment-reports) | Treasurer → Reports | Treasurer, Leadership |
 | How much did we take in and spend this year, and does it match the bank? | [Financial Overview](#/dashboard/financial-overview) | Treasurer → Overview | Treasurer, Leadership |
 | What did we spend money on, by month and category? | [Expense Report](#/reports/expense-report) | Treasurer → Reports | Treasurer, Budget Committee |
+| What did we plan for the year, and are we keeping to it? | [Yearly Budget](#/reports/yearly-budget) | Treasurer → Reports → Budget | Budget Committee, Board |
 | One printable financial summary for the board | [Board Summary](#/reports/board-summary) | Treasurer → Reports | Board / Leadership |
 | How is the pledge drive going? | [Pledge Dashboard](#/pledges/pledge-dashboard) | Treasurer → Pledges | Leadership |
 | Monthly income, expense and balance from the bank | Monthly Summary | Treasurer → Bank Integration | Treasurer |
