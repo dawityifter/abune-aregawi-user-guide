@@ -162,7 +162,7 @@ const SCENES = {
     await p.getByRole('textbox').first().fill('4699078229'); await p.waitForTimeout(1500);
     await p.locator('button[type=submit]').first().click();
     await p.locator('input[autocomplete="one-time-code"]').waitFor({ timeout: 10000 });
-    await p.locator('input[autocomplete="one-time-code"]').fill('123456');
+    // Six digits continue by themselves (and sign the demo in), so the box is left empty.
     await rewriteText(p, '8229', '0142');
     await save(p, 'join/code', l); } },
 

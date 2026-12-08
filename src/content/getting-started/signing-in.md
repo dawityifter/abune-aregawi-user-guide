@@ -3,7 +3,7 @@ title: Signing in and registering
 order: 2
 audience: Everyone
 summary: How to sign in with a phone number and text-message code, how newcomers join the parish in three short screens, and what to do when signing in fails.
-updated: 2026-11-21
+updated: 2026-12-08
 related: getting-started/finding-your-way, help/faq, members/managing-members
 ---
 
@@ -40,9 +40,10 @@ ti: images/ti/join/sign-in.png
 
 :::screenshot images/join/code.png | The code screen: type the six digits from the text message
 ti: images/ti/join/code.png
-1 @ 60,55 **Sign-in code**: six digits; many phones fill it in for you
-2 @ 33,69 **Send again**, available after 30 seconds
-3 @ 48,69 **Use a different number** goes back and clears the number
+1 @ 62,58 **Sign-in code**: six digits; many phones fill it in for you. Sign-in continues as soon as all six are in
+2 @ 34,72 **Send again**, available after 30 seconds
+3 @ 48.5,72 **Use a different number** goes back and clears the number
+4 @ 35,46 **Keep me signed in on this computer** (computers and tablets only): tick it before typing the code
 :::
 
 On the code screen:
@@ -53,7 +54,7 @@ On the code screen:
 - On a computer or tablet the screen also shows **Keep me signed in on this computer**, unticked, above the code box. Tick it **before** entering the code, because sign-in continues as soon as the code is complete. Tick it only on a computer that is yours alone; see [How long you stay signed in](#/getting-started/signing-in?h=how-long-you-stay-signed-in). Phones don’t show it, because they already stay signed in for 30 days.
 
 :::success Signed in correctly
-Your first name shows in the top bar, and the Dashboard lists **Your church** links: Profile, Dues, Give, and so on. Staff also see a **Church administration** list with links such as **Treasurer** or **Admin Panel**.
+Your first name shows in the top bar, and the Dashboard lists your links: Profile, Dues, Give, and so on. Staff also see a **Church administration** list with links such as **Treasurer** or **Admin Panel**.
 :::
 
 ## First sign-in: joining the parish

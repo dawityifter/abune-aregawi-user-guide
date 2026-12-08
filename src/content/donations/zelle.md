@@ -3,7 +3,7 @@ title: Zelle payments
 order: 5
 audience: Treasurer, Bookkeeper, Admin
 summary: How Zelle emails enter Zelle Review, matching each to a member, creating the payment, payments sent on someone else’s behalf, and how the bank statement confirms them without duplicates.
-updated: 2026-12-05
+updated: 2026-12-08
 related: reconciliation/reviewing-bank-transactions, reconciliation/finding-duplicates, help/incident-history, pledges/payments-and-pledges
 ---
 
@@ -24,12 +24,12 @@ Members send Zelle gifts to the church’s Zelle email address, which is shown o
 - An email whose payment was already approved from the bank line is filed as **Posted by bank** when it arrives, so it never appears as new work.
 
 :::screenshot images/zelle/zelle-review.png | Zelle Review: each Zelle email with its payer, memo and matched member
-1 @ 88,58 Filter, status, Refresh and Sync Now
-2 @ 29,67 Payer name from the email
-3 @ 49,67 Matched (suggested) member
-4 @ 63,68 Member: known sender filled in, or search
-5 @ 61,83 Payment type, receipt and Record gift
-6 @ 61,91 Payer name (required) when the email had none
+1 @ 46,47 Filter, status, Refresh and Sync Now
+2 @ 27,62 Payer name from the email
+3 @ 44,64 Member: a known sender is filled in
+4 @ 68,57 Or search for a different member
+5 @ 51,69 Payment type, receipt and Record gift (or Match only)
+6 @ 51,80 Payer name (required) when the email had none
 :::
 
 ## Statuses

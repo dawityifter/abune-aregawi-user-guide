@@ -3,7 +3,7 @@ title: Screenshot checklist
 order: 3
 audience: Technical administrator, guide maintainers
 summary: Which application screenshots are in the guide, how each was captured, and how to capture them safely with invented data.
-updated: 2026-12-05
+updated: 2026-12-08
 related: about/maintaining-this-guide, about/completeness-checklist
 ---
 
@@ -16,7 +16,7 @@ Never take a screenshot from the live application or from any copy of real churc
 1. A separate, empty local database (`aa_guide_demo`) was created from the application’s **schema only** (structure, no rows).
 2. It was filled with invented members, payments, pledges, expenses, Zelle and Square items by a seed script. A synthetic Chase CSV and a synthetic Benevity report were then uploaded **through the real screens**.
 3. The application’s own backend and frontend ran locally in **demo mode**, with every outside service (Gmail, Google Sheets, Twilio, Stripe, Square, Sentry, email) switched off.
-4. `scripts/capture-app.mjs` in this repository opened each screen and saved the image to `public/images/`.
+4. `scripts/capture-app.mjs` in this repository opened each screen and saved the image to `public/images/`. For screens listed in its `PINS`, it also prints where the numbered markers go (`n @ x,y`), ready to paste into the page.
 
 Member-facing screens (joining, the Dashboard, Profile, Dues, Give, family, calendar, phone layouts) are captured by `scripts/capture-member.mjs`. It signs in with the application’s built-in demo sign-in, serves the profile of an **invented** household head (or an invented new visitor for the join screens), and saves every screen **twice**: `public/images/<name>.png` in English and `public/images/ti/<name>.png` with the application switched to **Tigrigna**. It also measures where the numbered markers go on each screen. Run it against the local demo environment only; it refuses the real site.
 
@@ -24,19 +24,11 @@ The demo environment files (seed script, synthetic CSVs, settings) are not in th
 
 ## The photo gallery screens
 
-The gallery screens (`images/gallery/*`, `images/mobile/gallery*.jpg`, captured 2026-12-02; JPEG rather than PNG because they are mostly photograph) are the one exception to invented data: the demo gallery shows **five of the parish's own photos of a feast-day gathering**, used with the technical administrator's permission, because made-up pictures cannot show what a photo gallery looks like. They carry no location data. Album titles, captions and the signed-in person are invented, and the app ran in the demo environment as above, with the photos in the development storage bucket. If anyone pictured asks, replace them.
+The gallery screens (`images/gallery/*`, `images/mobile/gallery*.jpg`, captured 2026-12-02; JPEG rather than PNG because they are mostly photograph) are the one exception to invented data: the demo gallery shows **five of the parish's own photos of a feast-day gathering**, used with the technical administrator's permission, because made-up pictures cannot show what a photo gallery looks like. They carry no location data. Album titles, captions, the signed-in person, and every like and comment (`gallery/viewer.jpg` and `mobile/gallery-comments.jpg`, captured 2026-12-08 by `capture-app.mjs`) are invented, and the app ran in the demo environment as above, with the photos in the development storage bucket. The demo backend gets only the storage settings for that bucket, nothing else from the real settings. If anyone pictured asks, replace them.
 
 ## Needs recapturing
 
-| Image | Why |
-|---|---|
-| `getting-started/dashboard.png` | The staff view of the Dashboard. A **Finish your profile** card can now appear under the greeting (2026-11-14). The member view is covered by `member/dashboard-more.png`. |
-| `join/code.png` | On a computer the code screen now shows **Keep me signed in on this computer** with its warning above the code box (2026-11-21). The phone view is unchanged. |
-| `members/member-list.png` | Manage Members now shows a head-of-household or household-member badge on each member's initials, and a fifth filter, **Household** (2026-11-20). Its page bar is now the shared compact one with **Rows** (2026-11-21). |
-| `reconciliation/bank-transactions.png` | The Bank Transactions list ends with the shared page bar, with **Rows** and a “Showing … of …” count, instead of Previous / Next (2026-11-21). |
-| `administration/role-management.png` | Role Management ends with the shared page bar (2026-11-21). |
-| `zelle/zelle-review.png` | Zelle Review fills in a known sender's member (with **Use** for a similar name), starts the payment type from the memo, shows the cleaned memo, and has one **Record gift** button with a **Match only** link instead of **Save** and **Create transaction**. The columns are now **Member** and **Record** (2026-12-05). |
-| `gallery/viewer.jpg` | On a computer the viewer now has a likes-and-comments panel on the right; on a phone, a heart and a comments button sit under the photo (2026-12-03). New pictures are also wanted for the comments sheet on a phone and for a comment with **Edit** / **Delete** and a moderator's **Remove**. Use invented comments and names. |
+Nothing at the moment (checked 2026-12-08). When a screen changes visibly, add a row here: the image, and what changed with its date.
 
 Some Treasurer, Admin and SMS panels still cannot be captured with the demo sign-in: they read the Firebase sign-in directly and show “User not authenticated” or “Access Denied”.
 
@@ -80,6 +72,7 @@ The Apple Pay and Google Pay button does not appear in these pictures: it only s
 | `reports/ledger-backup.png` | [Ledger backup](#/reports/ledger-backup) |
 | `administration/role-management.png` | [Assigning roles](#/administration/roles-and-permissions) |
 | `administration/sms.png` | [SMS](#/administration/sms-communications) |
+| `gallery/viewer.jpg`, `mobile/gallery-comments.jpg` | [Managing the photo gallery](#/administration/photo-gallery) |
 
 ## Captured by hand
 

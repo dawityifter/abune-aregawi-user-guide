@@ -3,7 +3,7 @@ title: Managing the photo gallery
 order: 9
 audience: Admin, Secretary, Relationship Department, Church Leadership
 summary: What members see, likes and comments, moderating comments, creating albums, adding photos, publishing, categories, featuring and the hero photo, the slideshow for the church screen, captions and order, deleting and restoring, and where the photos are kept.
-updated: 2026-12-03
+updated: 2026-12-08
 related: administration/other-modules, getting-started/roles-and-permissions, continuity/integrations
 ---
 
@@ -46,7 +46,7 @@ Sections with nothing to show are left out, so the page reads well with one albu
 
 **The viewer**: tapping a photo opens it full screen with its caption and the album's name and date.
 
-:::screenshot images/gallery/viewer.jpg | The viewer: counter, zoom out and in, full screen and close at the top; arrows at the sides; the album and date beneath
+:::screenshot images/gallery/viewer.jpg | The viewer on a computer: counter, zoom out and in, full screen and close at the top; arrows at the sides; the caption, album, likes and comments in the panel on the right
 :::
 
 - Move with the side arrows, the arrow keys or a swipe; close with **Close**, Escape, the browser's Back button or (on a phone) a swipe down.
@@ -60,6 +60,9 @@ Members can like a photo and comment on it from the viewer, on an album's photos
 
 - **On a computer**, the likes and comments sit in a panel beside the photo, with the caption and the album at the top.
 - **On a phone or tablet**, a heart and a **comments** button sit under the photo. The button opens the comments in a sheet over the photo; close it with **Close comments** (or Escape on a keyboard).
+
+:::screenshot images/mobile/gallery-comments.jpg | On a phone: the comments sheet, as a moderator sees it. Remove under other members' comments; Edit and Delete under your own, marked “(You)”
+:::
 - **Like** with the heart; tap again to take the like back. Each member can like a photo once. The count (**2 likes**) opens a list of who liked it.
 - **Comments** show oldest first, 20 at a time; **Show more comments** loads the next ones. Each shows the member's name, their initials (the app has no profile pictures) and when it was written, with **edited** if it was changed.
 - **Write a comment…**, then **Post**. Comments are plain text, up to 1,000 characters; the box says how many are left near the end. **Ctrl+Enter** (or **⌘+Enter**) also posts.

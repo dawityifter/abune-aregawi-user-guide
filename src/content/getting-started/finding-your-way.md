@@ -3,7 +3,7 @@ title: Finding your way around
 order: 3
 audience: Everyone
 summary: The Dashboard, the top menu, the phone menu at the bottom, the Treasurer and Admin dashboards, and switching language.
-updated: 2026-12-02
+updated: 2026-12-08
 related: getting-started/roles-and-permissions, dashboard/financial-overview, administration/roles-and-permissions
 ---
 
@@ -63,8 +63,8 @@ Below that, on a computer, are two lists of links. On a phone there are four qui
 
 
 :::screenshot images/getting-started/dashboard.png | The Dashboard’s link lists. Staff also see “Church administration”
-1 @ 22,14 Your church: links every member has
-2 @ 22,66 Church administration: depends on your role
+1 @ 22,15 Links every member has: Profile, Dues, Give and more
+2 @ 24,81 Church administration: depends on your role
 :::
 
 ### On a phone

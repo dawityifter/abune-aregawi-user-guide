@@ -3,7 +3,7 @@ title: Finding, adding and editing members
 order: 1
 audience: Secretary, Relationship Department, Admin
 summary: Using Manage Members to search, add a member, edit their details, and deactivate a record.
-updated: 2026-11-23
+updated: 2026-12-08
 related: members/households-and-dependents, members/duplicate-and-incorrect-records, administration/roles-and-permissions
 ---
 
@@ -45,11 +45,11 @@ Filter **Household** to **Heads of household** and search a family name. Two hea
 :::
 
 :::screenshot images/members/member-list.png | Manage Members: totals, filters, and the member table
-1 @ 87,25 Add Member
-2 @ 30,39 Household and congregation totals
-3 @ 22,59 Search and filters, including Address: Missing address
-4 @ 23,84 “No address” warning on a record
-5 @ 87,83 Actions: edit, dependents, finances, deactivate
+1 @ 80,26 Add Member
+2 @ 22,35 Household and congregation totals
+3 @ 8,59 Search and filters, including Address: Missing address and Household
+4 @ 28,76 “No address” warning; the badge on the initials marks a head of household
+5 @ 92,75 Actions: edit, dependents, finances, deactivate
 :::
 
 ## Adding a member
