@@ -3,7 +3,7 @@ title: Documentation coverage checklist
 order: 2
 audience: Technical administrator, guide maintainers
 summary: Every capability found in the application, the page that documents it, and how it was verified.
-updated: 2026-12-12
+updated: 2026-12-13
 related: about/open-questions, about/screenshot-checklist, about/maintaining-this-guide
 ---
 
@@ -25,8 +25,8 @@ related: about/open-questions, about/screenshot-checklist, about/maintaining-thi
 | Departments, meetings, tasks | `/departments/...` | [Departments](#/administration/departments) | Verified (overview level) |
 | Photo gallery: landing page, albums, viewer, managing, categories and featuring | `/gallery`, `/gallery/albums/…`, `/gallery/manage` | [Managing the photo gallery](#/administration/photo-gallery) | Verified locally 2026-12-02, with screenshots |
 | Photo gallery: likes, comments and comment moderation | `/gallery/albums/…?photo=…` | [Managing the photo gallery](#/administration/photo-gallery?h=likes-and-comments) | From the code and its tests 2026-12-03; screenshots still to capture |
-| Multi-day events (Last day) and upcoming events on the home page | [Outreach](#/administration/outreach-and-announcements) | Written from the code (2026-12-12); not yet seen running |
-| Weekly organizer plan (Weekly plan tab, This week’s organizer focus card, yearly import script) | [Outreach](#/administration/outreach-and-announcements), [Data corrections](#/technical/data-corrections) | Written from the code (2026-12-12); not yet seen running |
+| Multi-day events (Last day) and upcoming events on the home page | [Outreach](#/administration/outreach-and-announcements) | From the code 2026-12-12; screenshots from the demo data 2026-12-13 |
+| Weekly organizer plan (Weekly plan tab, This week’s organizer focus card, yearly import script) | [Outreach](#/administration/outreach-and-announcements), [Data corrections](#/technical/data-corrections) | From the code 2026-12-12; screenshots from the demo data 2026-12-13 |
 | Calendar, bylaws, board, survey, merch, privacy, PWA | various | [Other parts](#/administration/other-modules) | Verified (overview level) |
 
 ## Treasurer Dashboard

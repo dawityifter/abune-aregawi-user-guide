@@ -261,6 +261,17 @@ const SCENES = {
     await go(p, '/outreach', 3000); await toLang();
     await p.locator('button[role="switch"]').first().click(); await p.waitForTimeout(2500);
     await save(p, 'outreach/tv', l, { keep: true }); } },
+  // Weekly organizer plan: staff only. The demo weeks hold invented guidance (never the real calendar's).
+  'outreach/plan': { persona: 'relationship', navEn: true, run: async (p, l, toLang) => {
+    await go(p, '/outreach', 3000); await click(p, 'Weekly plan'); await settle(p, 2000);
+    await toLang(); await save(p, 'outreach/plan', l); } },
+  'outreach/organizer-focus': { persona: 'relationship', run: async (p, l) => {
+    await go(p, '/dashboard', 3500);
+    await save(p, 'outreach/organizer-focus', l, { locator: 'section[aria-labelledby="organizer-focus-heading"]' }); } },
+  // Signed out: the public home page's upcoming events (next two weeks, at most three).
+  'outreach/home-events': { persona: 'relationship', ctx: { signedIn: false }, run: async (p, l) => {
+    await go(p, '/', 3500);
+    await save(p, 'outreach/home-events', l, { locator: 'section[aria-labelledby="events-heading-home"]' }); } },
 };
 
 const want = process.argv.slice(2);

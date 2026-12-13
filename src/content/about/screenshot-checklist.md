@@ -3,7 +3,7 @@ title: Screenshot checklist
 order: 3
 audience: Technical administrator, guide maintainers
 summary: Which application screenshots are in the guide, how each was captured, and how to capture them safely with invented data.
-updated: 2026-12-12
+updated: 2026-12-13
 related: about/maintaining-this-guide, about/completeness-checklist
 ---
 
@@ -28,11 +28,7 @@ The gallery screens (`images/gallery/*`, `images/mobile/gallery*.jpg`, captured 
 
 ## Needs recapturing
 
-When a screen changes visibly, add a row here: the image, and what changed with its date.
-
-| Image | What changed |
-|---|---|
-| `outreach/event-form.png` | 2026-12-12: the form has a new **Last day** field below the date |
+Nothing at the moment (checked 2026-12-13). When a screen changes visibly, add a row here: the image, and what changed with its date.
 
 Some Treasurer, Admin and SMS panels still cannot be captured with the demo sign-in: they read the Firebase sign-in directly and show “User not authenticated” or “Access Denied”.
 
@@ -50,7 +46,7 @@ Each pair is the same screen, in English and in Tigrigna. The guide shows an **E
 | `member/profile.png`, `member/profile-complete.png`, `member/dues.png`, `member/pay-dues.png`, `member/giving.png`, `member/pledge.png`, `member/my-service.png`, `member/calendar.png` | [What members can do themselves](#/members/member-self-service) |
 | `member/give.png`, `mobile/give.png` | [Online giving with Stripe](#/donations/online-giving-stripe) |
 | `member/family.png` | [Households and dependents](#/members/households-and-dependents) |
-| `outreach/pending.png`, `outreach/welcome-note.png`, `outreach/welcomed.png`, `outreach/announcements.png`, `outreach/announcement-form.png`, `outreach/events.png`, `outreach/event-form.png`, `outreach/tv.png` | [Outreach, welcomes and announcements](#/administration/outreach-and-announcements) |
+| `outreach/pending.png`, `outreach/welcome-note.png`, `outreach/welcomed.png`, `outreach/announcements.png`, `outreach/announcement-form.png`, `outreach/events.png`, `outreach/event-form.png`, `outreach/tv.png`, `outreach/plan.png`, `outreach/organizer-focus.png`, `outreach/home-events.png` | [Outreach, welcomes and announcements](#/administration/outreach-and-announcements) |
 
 The Apple Pay and Google Pay button does not appear in these pictures: it only shows on a device that has a wallet, once the church’s domain is registered with Stripe.
 
@@ -105,11 +101,5 @@ To retake them, prefer a local environment with only invented data. If you must 
 | Edit Member window (four tabs) | Member edits |
 | Loans tab, Expense Report, Board Summary | Reports |
 | Voicemail inbox (needs the Firebase sign-in emulator, see above) | Administration |
-
-New on 2026-12-12, with invented guidance only:
-
-- `outreach/plan.png`: the **Weekly plan** tab with a year of invented Sundays, for [Outreach](#/administration/outreach-and-announcements).
-- A Dashboard capture with **This week’s organizer focus**, for a Relationship persona.
-- The home page's **Upcoming at the parish**, including a multi-day event.
 
 When you add an image: save it under `public/images/<section>/`, add a `:::screenshot` block to the page (see [Maintaining this guide](#/about/maintaining-this-guide)), run `npm run check:content`, and look at the page to place the numbered markers.
