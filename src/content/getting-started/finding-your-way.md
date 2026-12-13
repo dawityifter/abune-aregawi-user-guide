@@ -3,13 +3,13 @@ title: Finding your way around
 order: 3
 audience: Everyone
 summary: The Dashboard, the top menu, the phone menu at the bottom, the Treasurer and Admin dashboards, and switching language.
-updated: 2026-12-08
+updated: 2026-12-12
 related: getting-started/roles-and-permissions, dashboard/financial-overview, administration/roles-and-permissions
 ---
 
 ## The top menu
 
-The bar at the top of every page shows the church name (a link to the home page), **Dashboard** once you are signed in, **Make a Pledge** while a pledge drive is running, the **EN / ትግ** language switch, **Help**, and **Sign in or join** or **Sign Out**. On the home page, visitors who are not signed in also see **Become a member**, which opens the same sign-in page.
+The bar at the top of every page shows the church name (a link to the home page), **Dashboard** once you are signed in, **Make a Pledge** while a pledge drive is running, the **EN / ትግ** language switch, **Help**, and **Sign in or join** or **Sign Out**. On the home page, visitors who are not signed in also see **Become a member**, which opens the same sign-in page. Further down the home page, **Upcoming at the parish** lists up to three parish events in the next two weeks; it does not appear when none are planned.
 
 **Help** (ሓገዝ in Tigrigna) opens this guide in a new browser tab, so you can read the instructions while the application stays open.
 
@@ -18,7 +18,7 @@ The bar at the top of every page shows the church name (a link to the home page)
 After you sign in you land on the **Dashboard**. From the top it shows:
 
 1. **Your greeting**, then **today in the Church** (the feast, fast or commemoration) and **the next service**.
-2. **This week at the parish**: up to three parish events in the next seven days, each with **Add to my calendar**. It does not appear when no events are planned.
+2. **This week’s organizer focus**, for **Admin**, **Relationship**, **Church Leadership** and the **Secretary** only: the next three Sundays with their feasts, events and the weekly plan’s guidance (see [Weekly plan](#/administration/outreach-and-announcements?h=weekly-plan)). Then **This week at the parish**: up to three parish events in the next seven days, each with **Add to my calendar**. It does not appear when no events are planned.
 3. **Your standing**: membership dues for the year (with **Pay my dues** and **See your dues** when a balance is due) and what you have given this year. A member with a pledge in the running drive also sees **how much of the pledge has been given** and **Pay toward my pledge**, which opens the give page with **Apply to my pledge** already ticked.
 4. **Finish your profile**, if details are still missing, then parish news.
 

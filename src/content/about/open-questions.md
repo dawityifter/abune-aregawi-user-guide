@@ -3,7 +3,7 @@ title: Open questions and known gaps
 order: 1
 audience: Church leadership, technical administrator, treasurer
 summary: Everything this guide could not confirm, the application’s known gaps, and decisions waiting for the church — in priority order.
-updated: 2026-12-01
+updated: 2026-12-12
 status: needs-confirmation
 related: continuity/taking-over, continuity/developer-onboarding, about/completeness-checklist
 ---
@@ -41,6 +41,7 @@ Where this guide says **Needs confirmation**, the item is listed here. Each one 
 | 15 | Is **Texas sales tax** due on merchandise or religious item sales? |
 | 16 | Board Summary: whether one category is a building project; whether personnel monthly figures may appear in the wider version; sign-off on the extra tie-out line; a real-data print check in English and Tigrigna |
 | 17 | Whether this handbook should be **publicly** readable. GitHub Pages sites are public on standard plans. The guide contains no secrets or member data, but it does describe how the church’s systems are set up |
+| 31 | **Calendar dates for clergy** (raised by the 2027 organizer calendar): Great Lent 55 or 62 days before Fasika (the app uses 62); Gena 2028 on Jan 7 or Jan 8 (the app says Jan 8); whether the 2027 Patron Feast is kept on Sunday Oct 24 for Tikimt 14 (Monday Oct 25). The 2027 Patron Feast event is not loaded until answered |
 
 ## Application gaps for a developer
 
@@ -58,3 +59,4 @@ Where this guide says **Needs confirmation**, the item is listed here. Each one 
 | 27 | Resolved 2026-12-07: the yearly budget screen exists (Reports → Budget) |
 | 28 | Yearly budget: deactivating a Board member in **Edit Member** does not recount an open vote; unticking **Board member** in Role Management does |
 | 29 | Yearly budget: new Tigrigna strings for withdraw, discard, correction and history await native-speaker review |
+| 30 | Weekly plan and multi-day events: new Tigrigna strings (the Weekly plan tab, the organizer focus card, **Last day**) await native-speaker review |

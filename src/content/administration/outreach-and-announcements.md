@@ -2,8 +2,8 @@
 title: Outreach, welcomes and announcements
 order: 4
 audience: Relationship Department, Admin
-summary: Welcoming newly registered members, public announcements, parish events, and the Church TV view.
-updated: 2026-12-02
+summary: Welcoming newly registered members, public announcements, parish events, the weekly organizer plan, and the Church TV view.
+updated: 2026-12-12
 related: administration/sms-communications, members/managing-members
 ---
 
@@ -19,7 +19,7 @@ ti: images/ti/outreach/pending.png
 :::
 
 :::admin
-**Admin**, **Relationship** and the **Secretary**: all three welcome new members and publish announcements and events. **Church Leadership** can also open it: it publishes announcements and events, and sees the welcome lists but cannot mark anyone welcomed.
+**Admin**, **Relationship** and the **Secretary**: all three welcome new members and publish announcements and events. **Church Leadership** can also open it: it publishes announcements and events, and sees the welcome lists but cannot mark anyone welcomed. All four keep the **Weekly plan**.
 :::
 
 ## Welcoming new members
@@ -63,6 +63,8 @@ ti: images/ti/outreach/announcement-form.png
 
 The **Events** tab, beside Public Announcements, is where the parish’s dated events are published: a feast-day celebration, a youth night, a memorial. **Add event** asks for a title and a date; the times, place and details are optional, and the Tigrigna title and details are there if you have them. Leave both times empty for an all-day event.
 
+For an event held over several days, such as a three-day conference, fill in **Last day** as well; leave it empty for a one-day event. On such an event, **Starts** is the time on the first day and **Ends** the time on the last day.
+
 :::screenshot images/outreach/events.png | Events: upcoming events with Add event, Edit and Cancel event
 ti: images/ti/outreach/events.png
 1 @ 94,25 Add event
@@ -76,7 +78,8 @@ ti: images/ti/outreach/event-form.png
 2 @ 29,72 Tigrigna title and details, if you have them
 :::
 
-- Members see upcoming events on their Dashboard (the next seven days), on the **Calendar** page, and can add each to their phone’s calendar.
+- Members see upcoming events on their Dashboard (the next seven days), on the **Calendar** page, and can add each to their phone’s calendar. Everyone, signed in or not, sees up to three events in the next two weeks on the **home page**, under Parish Announcements.
+- An event held over several days shows as one entry, “Fri, Jan 8 – Sun, Jan 10”, and stays listed until its last day is over.
 - **Edit** changes an event. **Cancel event** asks first, then removes it from what members see; it stays in the list under **Cancelled**.
 - The filters show **Upcoming**, **Past**, **Cancelled** or **All**.
 - Times are the church’s local times. An event at 6 pm is at 6 pm in every member’s calendar.
@@ -84,6 +87,23 @@ ti: images/ti/outreach/event-form.png
 :::note Who can use it
 The same people who publish announcements: **Admin**, **Relationship**, **Church Leadership** and **Secretary**.
 :::
+
+## Weekly plan
+
+The **Weekly plan** tab holds one or two lines of guidance for each Sunday, for the people who organise the parish’s relationships and events: who to visit, what to prepare, what to announce. It is guidance to read, not a task list: nobody is assigned and nothing is ticked off.
+
+:::warning Staff only
+The weekly plan is never shown on the website or to members. It is served only to **Admin**, **Relationship**, **Church Leadership** and the **Secretary**. Don't write members’ names or anything private in it.
+:::
+
+- Choose the **Year** at the top. Each Sunday shows its date, the Ethiopian date, the guidance (with the Tigrigna below it, when there is one) and where it came from.
+- **Add a week** asks for the **Sunday**, the **Guidance** and, if you have them, the **Guidance in Tigrigna** and a **Source**. Only a Sunday can be chosen, and each Sunday has one entry.
+- **Edit** corrects a week. **Delete** asks first, on the page, then removes it.
+- Guidance is limited to 2000 characters.
+
+The same people see **This week’s organizer focus** on their Dashboard: the next three Sundays, each with its Ethiopian date, the feast and commemoration, any parish events that day, and the week’s guidance. A Sunday with no guidance still shows its date, feast and events.
+
+A whole year’s plan, such as the organizer team’s printed calendar, is loaded once by a technical administrator with a script (see [Data corrections](#/technical/data-corrections?h=loading-a-yearly-organizer-calendar)). After that, corrections are made here.
 
 ## Church TV View
 

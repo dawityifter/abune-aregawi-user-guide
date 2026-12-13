@@ -3,7 +3,7 @@ title: Data corrections (repair scripts)
 order: 6
 audience: Technical administrator
 summary: The prepared scripts for fixing payments, members, pledges and duplicates, and the safe procedure for running them on production.
-updated: 2026-11-11
+updated: 2026-12-12
 related: donations/correcting-a-payment, reconciliation/finding-duplicates, members/duplicate-and-incorrect-records
 ---
 
@@ -47,6 +47,24 @@ The scripts read `backend/.env` but **do not override** a `DATABASE_URL` given i
 | Dues credited to an impossible year | `report-dues-year-mismatches.js [--year <y>]` (read-only) |
 | Old ACH expense rules after the Nov 2026 change | `migrate-ach-expense-rules.js` (dry run), review, then `--apply` |
 | Zelle rows missing the email time | `backfill-zelle-email-received-at.js` |
+
+## Loading a yearly organizer calendar
+
+When the Relationship & Event Organizer team hands in a year’s plan, a technical administrator types it into a JSON file and loads it with `import-parish-plan.js`. The file holds parish events (with an optional last day), announcements, and the weekly plan’s Sunday guidance.
+
+:::warning Keep the file out of the repository
+The weekly guidance is staff-only and the code repository is public. Keep the file on your own computer, outside the repository, and never commit it.
+:::
+
+:::steps
+1. **Have the team check the typed-up copy** against their printed calendar before anything is loaded.
+2. **Dry run locally:** from `backend/`, `node scripts/import-parish-plan.js --file <path>`. It reports what it would create, what already exists, and any row it refuses (a date that is not a Sunday, a last day before the first, a missing title). If any row is refused, nothing is written.
+3. **Dry run on production**, with the production URL as a prefix as described above. Read the counts.
+4. **Apply:** the same command with `--apply`.
+5. **Check** the **Events** and **Weekly plan** tabs on the Outreach page.
+:::
+
+It is safe to run again: weeks are matched by their Sunday, events by title and date, announcements by title and start date, and what already exists is skipped. A week whose guidance was corrected in the app since is reported and **left alone**; `--overwrite-weeks` replaces it with the file’s wording (any Tigrigna added in the app is kept).
 
 The application repository has a fuller procedure for diagnosing reconciliation problems in `.claude/skills/payment-reconciliation/SKILL.md`.
 

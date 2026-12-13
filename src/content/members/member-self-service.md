@@ -3,7 +3,7 @@ title: What members can do themselves
 order: 5
 audience: Members, and staff helping them
 summary: The member’s own Profile, Dues, Give, Pledge and Dependents pages, and the yearly contribution statement.
-updated: 2026-11-15
+updated: 2026-12-12
 related: getting-started/signing-in, donations/online-giving-stripe, reports/tax-statements
 ---
 
@@ -115,7 +115,7 @@ ti: images/ti/member/calendar.png
 :::
 
 
-**This week at the parish** on the Dashboard, and **Upcoming at the parish** on the **Calendar** page, list events staff have published. **Add to my calendar** downloads a file the phone opens in its own calendar app.
+**This week at the parish** on the Dashboard, and **Upcoming at the parish** on the **Calendar** page and the home page (the next two weeks), list events staff have published. An event held over several days, such as a conference, shows its first and last day. **Add to my calendar** downloads a file the phone opens in its own calendar app.
 
 ## Questions members often ask
 

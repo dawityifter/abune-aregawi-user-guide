@@ -3,7 +3,7 @@ title: Roles — who can do what
 order: 4
 audience: Everyone
 summary: The twelve roles in the application, what each one is for, and how they combine.
-updated: 2026-12-05
+updated: 2026-12-12
 related: administration/roles-and-permissions, getting-started/finding-your-way, continuity/ownership-matrix
 ---
 
@@ -145,6 +145,7 @@ An Admin ticks **Board member** beside a person in **Admin Panel → Role Manage
 | Send SMS | ✔ | | | | | | | ✔ | ✔ | |
 | Welcome new members | ✔ | | | | | | | ◐ | | ✔ |
 | Announcements and events | ✔ | | | | | | | ✔ | ✔ | ✔ |
+| Weekly organizer plan (read, add, edit, delete) | ✔ | | | | | | | ✔ | ✔ | ✔ |
 | Activity logs | ✔ | | | | | | ◐ | ◐ | ◐ | |
 | Delete payments or expenses | ✔ (by a technical administrator) | | | | | | | | | |
 
