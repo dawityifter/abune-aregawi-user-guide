@@ -3,7 +3,7 @@ title: Annual contribution (tax) statements
 order: 6
 audience: Treasurer, members
 summary: What goes on a member’s yearly giving statement, what never does, and how members and treasurers print one.
-updated: 2026-11-11
+updated: 2026-12-14
 status: needs-confirmation
 related: members/member-financial-record, donations/benevity, members/member-self-service
 ---
@@ -14,8 +14,10 @@ The **Annual Contribution Statement** lists a household’s tax-deductible gifts
 
 | Who | Where | Which years |
 |---|---|---|
-| The member (head of household) | **Dues** page → **Annual Contribution Statement** → **Print Statement** | Past years only. A year’s statement becomes available after it ends |
-| Treasurer or Admin | **Treasurer → Member Dues** → choose member and year → **Print Statement** | Any year |
+| The member (head of household) | **Dues** page → **Annual Contribution Statement** → **Print Statement** | Past years, and the current year from **December 1** |
+| Treasurer or Admin | **Treasurer → Member Dues** → choose member and year → **Print Statement** (under the **Detailed Transaction Ledger**) | Past years, and the current year from **December 1** |
+
+A statement for the current year, printed in December, says it covers gifts **recorded through** the date it was printed, and that gifts made after that date will appear on an updated statement. For a final statement, print it again after the year ends.
 
 ## What is included
 

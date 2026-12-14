@@ -3,7 +3,7 @@ title: A new treasurer’s first week
 order: 6
 audience: Treasurer, Bookkeeper
 summary: A practical routine — what to do every Sunday, every week, every month and every year — with links to each task.
-updated: 2026-12-05
+updated: 2026-12-14
 related: dashboard/financial-overview, donations/how-money-arrives, reconciliation/what-reconciliation-means, reports/weekly-collection-report
 ---
 
@@ -50,6 +50,7 @@ Ask the Admin to give you the **Treasurer** role. See [Roles](#/administration/r
 ## Every year
 
 :::steps
+1. **December**: from December 1, members can print a statement for the current year so far. It says which date it covers.
 1. **January**: members can download their **Annual Contribution Statement** for the year just ended from their Dues page. Be ready to print statements for members who ask. See [Tax statements](#/reports/tax-statements).
 2. **Import Benevity** reports as they arrive during the year, and certainly before statements are issued. See [Benevity](#/donations/benevity).
 3. **Board report**: print the **Board Summary** for the year. See [Board Summary](#/reports/board-summary).

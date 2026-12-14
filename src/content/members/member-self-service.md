@@ -3,7 +3,7 @@ title: What members can do themselves
 order: 5
 audience: Members, and staff helping them
 summary: The member’s own Profile, Dues, Give, Pledge and Dependents pages, and the yearly contribution statement.
-updated: 2026-12-12
+updated: 2026-12-14
 related: getting-started/signing-in, donations/online-giving-stripe, reports/tax-statements
 ---
 
@@ -63,7 +63,7 @@ ti: images/ti/member/pay-dues.png
 
 ## Annual Contribution Statement
 
-On the Dues page, at the bottom: **Annual Contribution Statement** with **Print Statement**. It produces the tax-deductible giving statement for the household for a **past** year. The current year’s statement becomes available after the year ends.
+On the Dues page, at the bottom: **Annual Contribution Statement** with **Print Statement**. It produces the tax-deductible giving statement for the household for a **past** year, or for the current year from **December 1**. A current-year statement covers gifts recorded up to the day it is printed; print it again in January for the full year.
 
 ## Give
 

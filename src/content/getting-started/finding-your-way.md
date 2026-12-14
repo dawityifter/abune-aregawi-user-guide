@@ -3,7 +3,7 @@ title: Finding your way around
 order: 3
 audience: Everyone
 summary: The Dashboard, the top menu, the phone menu at the bottom, the Treasurer and Admin dashboards, and switching language.
-updated: 2026-12-12
+updated: 2026-12-14
 related: getting-started/roles-and-permissions, dashboard/financial-overview, administration/roles-and-permissions
 ---
 
@@ -152,7 +152,7 @@ On a phone the bar shrinks to **‹ Page 6 of 49 ›**. To find one person or pa
 
 On a small screen, a bar at the bottom of the screen has four buttons: **Today** (your Dashboard), **Calendar**, **Giving**, and **More**. The top bar has no menu button of its own; **More** is the one phone menu. It holds your Profile, Family, Ministries, Gallery, leadership and bylaws, **Make a Pledge** (while a drive is running), the language choice, **Help** (this guide) and **Sign Out**.
 
-**Giving** (when you are signed in) opens a short page with **Give**, **My dues**, **Statements** (last year’s contribution statement) and **Make a Pledge** while a drive is running. Visitors who are not signed in go straight to the give page.
+**Giving** (when you are signed in) opens a short page with **Give**, **My dues**, **Statements** (last year’s contribution statement, or this year’s from December 1) and **Make a Pledge** while a drive is running. Visitors who are not signed in go straight to the give page.
 
 The **Calendar** tab shows **Upcoming at the parish** (events) above the feasts-and-fasts calendar.
 

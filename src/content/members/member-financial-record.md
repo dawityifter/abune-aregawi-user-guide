@@ -3,7 +3,7 @@ title: A member’s financial record (Member Dues tab)
 order: 4
 audience: Treasurer, finance team
 summary: Viewing one household’s dues, contributions, ledger and statement from the Treasurer Dashboard.
-updated: 2026-11-11
+updated: 2026-12-14
 related: reports/tax-statements, members/households-and-dependents, donations/benevity
 ---
 
@@ -52,4 +52,4 @@ Click **Add Transaction**. The Add Payment form opens with this member already c
 
 ## Printing a statement
 
-Click **Print Statement** (it shows “Generating...”). A PDF **Annual Contribution Statement** for the household and selected year is produced. Treasurers can print one for any member and any year. See [Tax statements](#/reports/tax-statements).
+Click **Print Statement** (it shows “Generating...”). A PDF **Annual Contribution Statement** for the household and selected year is produced. Treasurers can print one for any member, for any past year and, from **December 1**, for the current year. The button appears below the **Detailed Transaction Ledger**. See [Tax statements](#/reports/tax-statements).
