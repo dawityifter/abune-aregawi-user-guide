@@ -3,7 +3,7 @@ title: Finding, adding and editing members
 order: 1
 audience: Secretary, Relationship Department, Admin
 summary: Using Manage Members to search, add a member, edit their details, and deactivate a record.
-updated: 2026-12-08
+updated: 2026-12-14
 related: members/households-and-dependents, members/duplicate-and-incorrect-records, administration/roles-and-permissions
 ---
 
@@ -38,7 +38,7 @@ A small badge on the corner of each member's initials shows where they sit in th
 
 Hover over the badge to see the label. For a household member it also names the head of household and their member number. If the head is not on the list, the badge just says **Household member**.
 
-Children and other dependents without their own record are not rows in this list. They are counted under **Total Dependents** and the "dependents" count under each head's name. See [Households and dependents](#/members/households-and-dependents).
+Children and other dependents without their own record are not rows in this list. They are counted under **Total Dependents** and the "dependents" count under each name. Children are kept on the head of household's record, so a spouse or other household member shows the **household's** dependents, the same number as their head, not 0. See [Households and dependents](#/members/households-and-dependents).
 
 :::tip Checking for a misplaced spouse
 Filter **Household** to **Heads of household** and search a family name. Two heads with the same surname at the same address are often a spouse who registered separately. See [Duplicate and incorrect records](#/members/duplicate-and-incorrect-records).

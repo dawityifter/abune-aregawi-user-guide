@@ -3,7 +3,7 @@ title: Households and dependents
 order: 2
 audience: Secretary, Admin, Members
 summary: How heads of household, spouses and children are linked, how dues and statements are shared, and promoting a grown child to their own account.
-updated: 2026-11-20
+updated: 2026-12-14
 related: members/managing-members, members/member-self-service, reports/tax-statements
 ---
 
@@ -29,7 +29,7 @@ There are two ways.
 
 :::steps
 1. **Admin Panel → Manage Members**, find the head of household.
-2. Click **Add Dependent** on their row, or **Edit → Family Info → Add Dependent**.
+2. Click **Add Dependent** on their row, or **Edit → Family Info → Add Dependent**. Starting from a spouse's row works too: the child is always filed under the head of household, so the household's children stay together in one place.
 3. Enter **First Name**, **Last Name**, **Gender** and **Relationship** (required), and optionally date of birth, phone, email, baptism name, and **Is Baptized**.
 4. Save. The dependent appears under the head of household.
 :::
