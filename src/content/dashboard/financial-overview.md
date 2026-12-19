@@ -3,7 +3,7 @@ title: The Financial Overview
 order: 1
 audience: Treasurer, finance team, Church Leadership
 summary: What each number on the Treasurer Dashboard’s Overview tab means, including the bank balance, dues progress, and the ledger-versus-bank check.
-updated: 2026-12-05
+updated: 2026-12-19
 related: dashboard/sunday-deposit-check, reconciliation/what-reconciliation-means, reports/payment-reports, members/member-financial-record
 ---
 
@@ -55,6 +55,10 @@ Use **Year** at the top right. All figures follow the selected year, **except th
 
 :::note Dues paid for another year
 A member may pay next year’s dues in December, or this year’s dues may have arrived last year. The Overview shows notes such as “$X of dues received this year pays 2027 dues”. Up-to-date and behind counts credit each payment to the year it pays for. Dollar totals stay on a cash basis: money is counted in the year it arrived.
+:::
+
+:::note Cancelled and failed payments
+A payment marked cancelled, or a card or bank payment that failed, counts nowhere on this tab: not in dues, other income, loans, or the ledger side of the bank check. A pending payment still counts, because bank (ACH) gifts are recorded as pending and settle later.
 :::
 
 ## “Doesn’t match the bank statement — reconciliation required”
