@@ -3,7 +3,7 @@ title: Configuration and secrets
 order: 3
 audience: Technical administrator
 summary: Where configuration lives, every setting by name and purpose (never values), and how to change or rotate one.
-updated: 2026-12-03
+updated: 2026-12-23
 related: technical/hosting-and-deployment, continuity/integrations, continuity/account-recovery
 ---
 
@@ -66,6 +66,26 @@ These values are visible to anyone using the website (they are in the app’s co
 4. Test the feature it controls.
 5. Revoke the old value in the outside service.
 6. Record in the password manager when it was rotated and by whom.
+:::
+
+### Rotating the Firebase Admin key
+
+The backend signs in to Firebase with a service-account key, stored base64-encoded in `FIREBASE_SERVICE_ACCOUNT_BASE64`. Rotate it if a copy may have leaked, when someone with a copy leaves, or about once a year. It takes about 15 minutes, and members are not signed out.
+
+:::steps
+1. Google Cloud console, project `abune-aregawi-church-app` → **IAM & Admin → Service Accounts → firebase-adminsdk-fbsvc → Keys → Add key → Create new key → JSON**. Create a separate key for each laptop that runs the backend, so one can be cancelled without touching production. Note each key ID's first 8 characters and where it went.
+2. Put the production key in the secret without printing it: `base64 -i key.json | tr -d '\n' | gh secret set FIREBASE_SERVICE_ACCOUNT_BASE64`.
+3. **Actions → Deploy Backend → Run workflow** on `main`. The deploy rewrites the server's `.env` from the secrets.
+4. Test the key itself. Sign-in keeps working even with a broken key, because checking a sign-in doesn't use it, so test it directly. On the server, in the backend folder:
+   `sudo node -e 'require("dotenv").config();const a=require("firebase-admin");a.initializeApp({credential:a.credential.cert(JSON.parse(Buffer.from(process.env.FIREBASE_SERVICE_ACCOUNT_BASE64,"base64").toString()))});a.auth().listUsers(1).then(()=>console.log("OK"),e=>console.log("FAILED",e.code))'`
+   It must print `OK`. Then sign in on the website and open your Profile.
+5. On each laptop, replace the `FIREBASE_SERVICE_ACCOUNT_BASE64` line in `backend/.env` with that laptop's new key, base64-encoded the same way.
+6. In the console, **disable** (don't delete) every old key. If something breaks, enabling the key again takes seconds.
+7. About a week later, if nothing broke, delete the disabled keys and every downloaded `.json` key file. Record the rotation date and the new key IDs in the password manager.
+:::
+
+:::warning Never keep key files lying around
+A key file is a full administrator password to member sign-ins. Don't leave it in Downloads, email it, or commit it. After step 7, the only copies are in the GitHub secret, on the server, and in each laptop's `backend/.env`.
 :::
 
 :::warning Demo mode must never reach production
