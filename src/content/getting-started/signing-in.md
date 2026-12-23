@@ -3,7 +3,7 @@ title: Signing in and registering
 order: 2
 audience: Everyone
 summary: How to sign in with a phone number and text-message code, how newcomers join the parish in three short screens, and what to do when signing in fails.
-updated: 2026-12-08
+updated: 2026-12-22
 related: getting-started/finding-your-way, help/faq, members/managing-members
 ---
 
@@ -25,7 +25,7 @@ Members and newcomers start in the same place. If your phone number is already o
 
 :::steps
 1. Open the application and click **Sign in or join** in the top bar. On a phone, tap **More** at the bottom, or the menu button (☰) at the top. On the home page, newcomers can also tap **Become a member**.
-2. Type your **ten-digit phone number**. You don’t need dashes; the site formats it for you.
+2. Type your **ten-digit phone number**. You don’t need dashes; the site formats it for you. Codes are sent **only to United States phone numbers**; a number from another country, Canada included, gets no text.
 3. Complete the **“I’m not a robot” check** (reCAPTCHA) when it appears.
 4. Click **Text me a code**. A text message with a six-digit code arrives within a minute.
 5. Type the code under **Sign-in code**. Sign-in continues by itself as soon as the sixth digit is in; **Continue** is there if you prefer to click. Many phones and computers offer to fill the code in for you from the message.

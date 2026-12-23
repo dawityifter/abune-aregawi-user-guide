@@ -3,7 +3,7 @@ title: Logs, monitoring and common errors
 order: 4
 audience: Technical administrator
 summary: Checking whether the system is up, where the logs are, and how to read the errors that have actually happened.
-updated: 2026-11-11
+updated: 2026-12-22
 related: technical/hosting-and-deployment, help/troubleshooting, help/incident-history
 ---
 
@@ -53,6 +53,8 @@ No uptime monitoring is configured in the repository. A free external monitor po
 ### Sign-in fails for everyone
 
 Check the Firebase console (Authentication) and its status page. Firebase phone sign-in has SMS quotas and a list of authorized domains. If the site moved to a new domain, add it under **Authentication → Settings → Authorized domains**.
+
+If only one person gets no code, check that the number is a United States number. Since 2026-12-22, **Authentication → Settings → SMS region policy** is set to **Allow** with **United States** only, to stop paid text messages being sent to other countries (SMS fraud on the church’s bill). To let a member with another country’s number sign in, tick that country in the same list and save.
 
 ### Zelle emails stopped arriving in Zelle Review
 
