@@ -3,7 +3,7 @@ title: Configuration and secrets
 order: 3
 audience: Technical administrator
 summary: Where configuration lives, every setting by name and purpose (never values), and how to change or rotate one.
-updated: 2026-12-23
+updated: 2026-12-24
 related: technical/hosting-and-deployment, continuity/integrations, continuity/account-recovery
 ---
 
@@ -28,7 +28,7 @@ This guide is published on the internet. Settings are listed here **by name only
 | `FIREBASE_SERVICE_ACCOUNT_BASE64` | Lets the server verify sign-ins (Firebase Admin) |
 | `FRONTEND_URL` | Allowed website address (CORS) |
 | `NODE_ENV`, `PORT` | Must be `production` and the port nginx forwards to |
-| `JWT_SECRET` | Legacy token signing |
+| `JWT_SECRET` | Signs the short-lived (10-minute) token used when a dependent claims their own profile. Not used for signing in |
 | `STRIPE_SECRET_KEY`, `STRIPE_WEBHOOK_SECRET` | Stripe payments and the donation webhook signature |
 | `STRIPE_MERCH_WEBHOOK_SECRET`, `MERCH_TAX_MODE`, `MERCH_TAX_RATE_BPS`, `MERCH_FALLBACK_EMAIL` | Merchandise checkout |
 | `SQUARE_ENV`, `SQUARE_ACCESS_TOKEN`, `SQUARE_WEBHOOK_SIGNATURE_KEY`, `SQUARE_WEBHOOK_URL` | Square reader payments |
