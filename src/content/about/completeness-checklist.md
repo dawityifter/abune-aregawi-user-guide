@@ -72,7 +72,7 @@ related: about/open-questions, about/screenshot-checklist, about/maintaining-thi
 |---|---|---|
 | Architecture, hosting, deployment, configuration, logs, database, repair scripts, maintenance | [Technical Administration](#/technical) | Verified from repository; server specifics to record privately |
 | Taking over, integrations, account recovery, backups, onboarding, ownership | [Operational Continuity](#/continuity) | Owners and registrar to confirm |
-| Recovery and reliability targets (RPO, RTO, SLO) | [Recovery and reliability targets](#/continuity/recovery-and-reliability-targets) | Targets set 2026-12-26; monitoring in place, recovery times unproven |
+| Recovery and reliability targets (RPO, RTO, SLO) | [Recovery and reliability targets](#/continuity/recovery-and-reliability-targets) | Targets set 2026-12-26; monitoring in place, data restore proven, full recovery times unproven |
 | FAQ, troubleshooting, incident history, glossary | [FAQ & Troubleshooting](#/help) | From code, repository docs and the developer’s working notes |
 
 ## Not documented, and why

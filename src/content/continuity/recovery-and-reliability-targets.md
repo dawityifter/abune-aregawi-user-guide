@@ -11,7 +11,7 @@ related: continuity/backup-and-recovery, technical/logs-and-monitoring, continui
 ## Summary for church leadership
 
 :::warning These are targets, not guarantees
-They were set on December 26, 2026. Backups and availability are now watched automatically, but **the recovery times are unproven**: a full restore has not been rehearsed.
+They were set on December 26, 2026. Backups and availability are watched automatically, and a backup was restored in full on December 26, 2026. **The full recovery times are still unproven**: moving the application to a new database or server has not been rehearsed.
 :::
 
 - **What is protected.** The whole database (members, payments, pledges, expenses and bank records) is copied every 6 hours, and an encrypted copy is kept in the church’s Google Drive.
@@ -43,10 +43,10 @@ Status as of December 26, 2026.
 
 | Measure | Target | Status | Gap |
 |---|---|---|---|
-| **RPO: database** | 6 hours | Dumps on schedule since December 26; restore unproven | A full restore has never been tested |
+| **RPO: database** | 6 hours | On schedule since December 26, and one dump restored in full | Only just started; review after a month |
 | **RPO: gallery photos** | None set | No protection | No second copy of the photo files |
 | **RTO: application crash or bad deploy** | 4 hours | Not measured | Recovery times are not recorded |
-| **RTO: database restore** | 1 day, including the required approvals | Unproven | A full restore has never been tested |
+| **RTO: database restore** | 1 day, including the required approvals | Partly proven December 26: the data was restored in about 1 minute | Approval, a new Supabase project and switching the application over have not been rehearsed |
 | **RTO: server lost** | 2 days | Unproven | The rebuild has never been rehearsed |
 | **SLO: availability** | 99% of each calendar month (about 7 hours down) | Measured since December 26 | No full month yet; January 2027 will be the first |
 | **SLO: backup freshness** | A good off-server copy never more than 8 hours old | Watched automatically since December 26 | Alerts depend on one person reading them |
@@ -90,13 +90,14 @@ The procedures are on other pages: [recovering from an outage](#/continuity/back
 - An **uptime monitor** (UptimeRobot) checks `/api/ready` every 5 minutes and emails when it goes down.
 - A **backup failure alert** (Healthchecks.io) emails when a backup fails or doesn’t run.
 - The **database dump runs every 6 hours** instead of once a day, and the server keeps 14 days instead of about 4.
+- A **restore rehearsal** passed: the Google Drive copy was decrypted and restored in full. See [The restore rehearsal](#/continuity/backup-and-recovery?h=the-restore-rehearsal).
 
 **Still to do:**
 
 :::steps
-1. **A timed restore rehearsal** into a scratch database, to prove the 1-day target or correct it.
-2. **A second trained operator**, who also receives both alerts.
-3. **A second copy of the gallery photos.**
+1. **A second trained operator**, who also receives both alerts and can repeat the restore rehearsal.
+2. **A second copy of the gallery photos.**
+3. **A rehearsal of the switch-over**: the application running on a new database, and the API on a new server.
 :::
 
 ## Keeping this page true

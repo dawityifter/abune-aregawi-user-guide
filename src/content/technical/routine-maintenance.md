@@ -32,7 +32,7 @@ related: technical/logs-and-monitoring, continuity/backup-and-recovery, continui
 
 ## Yearly
 
-- **Restore test**: restore the latest dump into a scratch database and open it. A backup that has never been restored isn’t proven.
+- **Restore rehearsal**: repeat it and record the result. See [The restore rehearsal](#/continuity/backup-and-recovery?h=the-restore-rehearsal). Last passed 2026-12-26.
 - Review **roles** in the application (Admin Panel → Role Management).
 - Review **account owners** for every outside service. At least two church administrators each. See [Integrations](#/continuity/integrations).
 - Renew the **domain** `abunearegawi.church` (confirm the registrar and renewal date).

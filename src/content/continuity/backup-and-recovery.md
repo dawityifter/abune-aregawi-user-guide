@@ -82,7 +82,7 @@ Before a data correction or a risky deploy, sign in to the server as the user wh
 :::danger What the database backup does not cover
 - **Only about two weeks of history.** The server keeps about 14 days and Drive keeps one file (plus whatever earlier versions Drive holds, usually a few weeks). A mistake noticed later than that can’t be undone from these files.
 - **Losing the passphrase makes the Drive copy useless.** Keep it with the church’s records, and check that two people know where.
-- **A full restore has not been tested.** The Drive copy has been decrypted and opened, but not yet restored into a database. A backup that has never been restored isn’t proven.
+- **Moving the application to a new database has not been tested.** The backup itself has been restored in full ([The restore rehearsal](#/continuity/backup-and-recovery?h=the-restore-rehearsal)), but not into a new Supabase project with the application running on it.
 - **Gallery photos are not in it.** The dump holds the albums and photo details, but the photo files themselves are in Cloudflare R2. R2 keeps them durably, and deleted photos stay in `trash/` for 30 days, but nothing yet copies them anywhere else. Until a copy is set up, keep the old Google Drive gallery folder as the archive of the photos it held.
 :::
 
@@ -93,8 +93,27 @@ Before a data correction or a risky deploy, sign in to the server as the user wh
 2. **Monthly**, open the Drive copy on a trusted computer to prove it decrypts (below), then delete the downloaded file.
 3. **Keep the passphrase** with the church’s records, and review at each annual meeting who can find it.
 4. **Consider a paid Supabase plan** with daily backups and point-in-time recovery, as a second, independent backup.
-5. **Once a year**, test a restore (below).
+5. **Once a year**, repeat the [restore rehearsal](#/continuity/backup-and-recovery?h=the-restore-rehearsal).
 :::
+
+## The restore rehearsal
+
+A rehearsal proves that the backup can be opened and restored. It runs on a trusted computer, in a temporary database of its own, and never touches production. The script is `scripts/server/restore_rehearsal.sh` in the application repository. It needs PostgreSQL 17 or newer, `gpg` and Python 3.
+
+:::steps
+1. Run `scripts/server/restore_rehearsal.sh start` to start the clock.
+2. Download `abune_aregawi_db_latest.sql.gz.gpg` from the **Database Backups** folder in Google Drive.
+3. Find the passphrase in the church’s records, not on the server. Then run `scripts/server/restore_rehearsal.sh run <downloaded file>` and type it.
+4. The script restores the backup, compares every table’s row count with the file, and ends with **PASSED** or **FAILED**. Check that the member count and latest payment look right. A few errors in “Supabase’s internal parts” are expected; errors in the church’s own tables are not.
+5. Run `scripts/server/restore_rehearsal.sh cleanup`, then delete the downloaded file. **The restored data is real member data**: don’t leave it on the computer.
+6. Record the date, result and time below.
+:::
+
+| Date | Result | Time |
+|---|---|---|
+| 2026-12-26 | **Passed.** The Google Drive copy was decrypted and restored: all 52 application tables, every row count matching, no errors in the church’s tables | Just over 1 minute, including the download |
+
+The time covers getting the data back, not a whole recovery. A real one also needs approval, a new database, and the application pointed at it (below).
 
 ## Restoring the database
 

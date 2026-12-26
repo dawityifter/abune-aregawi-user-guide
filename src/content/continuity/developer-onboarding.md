@@ -61,7 +61,7 @@ npm start                   # http://localhost:3000 (the Firebase key only allow
 - No recurring online giving. The option was hidden on the Give page (`DonatePage.tsx`) because no Stripe subscription was ever created; the backend still accepts `donation_type`/`frequency`. See [Online giving](#/donations/online-giving-stripe)
 - Stripe and Square **refunds and disputes** are not processed
 - No UI for deleting or re-pointing payments; scripts only
-- The database dump runs every 6 hours and keeps about 14 days on the server and one encrypted copy in Google Drive. A full restore has not been tested. See [Backup and recovery](#/continuity/backup-and-recovery)
+- The database dump runs every 6 hours and keeps about 14 days on the server and one encrypted copy in Google Drive. A full restore of the data passed on 2026-12-26. See [Backup and recovery](#/continuity/backup-and-recovery)
 - Bounced checks are flagged but not reversed; the accounting policy is undecided
 - Sunday Deposit Check flags can’t be explained or cleared
 - Zelle Review is largely untranslated; several Tigrigna strings await native review (`tigrigna-translation-review.md`)
