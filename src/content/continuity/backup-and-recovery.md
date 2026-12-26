@@ -40,7 +40,7 @@ The part after the script reports the result to Healthchecks.io ([The failure al
 | **Deploys** | Deploying the backend only touches `/var/www/repo`, so the backups are not affected |
 | **Who can reach it** | Anyone who can sign in to the API server. The files on the server are not encrypted |
 
-The script itself lives only on the server, not in the code repository. It holds no passwords. Four private files, readable only by the server user that runs the job, hold what it needs: `~/.pgpass` (the database password), `~/.backup-passphrase` (the encryption passphrase), `~/.config/rclone/rclone.conf` (the Google Drive sign-in) and `~/.backup-ping-url` (the private address that reports to Healthchecks.io). Treat them like the `.env` file: never copy them into GitHub or this guide.
+The live script is on the server. The code repository keeps a reference copy, `scripts/server/backup_script.sh`, which deploys do not install: if you change one, change both. It holds no passwords. Four private files, readable only by the server user that runs the job, hold what it needs: `~/.pgpass` (the database password), `~/.backup-passphrase` (the encryption passphrase), `~/.config/rclone/rclone.conf` (the Google Drive sign-in) and `~/.backup-ping-url` (the private address that reports to Healthchecks.io). Treat them like the `.env` file: never copy them into GitHub or this guide.
 
 ### The Google Drive copy
 
@@ -133,7 +133,7 @@ Before a data correction or a risky deploy, sign in to the server as the user wh
 5. Point the DNS `A` record for `api.abunearegawi.church` at the new IP, then obtain the certificate.
 6. Update the GitHub secrets `OCI_HOST`, `OCI_USERNAME`, `OCI_SSH_KEY`, and run **Deploy Backend**. It writes `.env`, installs, migrates and starts pm2.
 7. Update the **Stripe**, **Square** and **Twilio** webhook settings if the hostname changed.
-8. Set up the **backup job** again: the script, its private files and the crontab line ([The database dump](#/continuity/backup-and-recovery?h=the-database-dump)). They are not in the code repository.
+8. Set up the **backup job** again: the script, its private files and the crontab line ([The database dump](#/continuity/backup-and-recovery?h=the-database-dump)). The code repository has a copy of the script (`scripts/server/backup_script.sh`), with the database user and host left blank. The private files are not in it.
 9. Validate.
 :::
 
