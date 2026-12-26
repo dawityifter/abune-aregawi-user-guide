@@ -39,6 +39,9 @@ related: getting-started/welcome, help/faq
 | **Receipt number** | The number from the paper receipt book. Required and unique for cash and checks (`000` = no receipt) |
 | **Reconciliation** | Checking the books against the bank, line by line |
 | **Role** | What a person may see and do in the application |
+| **RPO** | Recovery point objective: how much recent work the church can afford to lose. See [the targets](#/continuity/recovery-and-reliability-targets) |
+| **RTO** | Recovery time objective: how long it should take to be working again after a failure |
+| **SLO** | Service level objective: how reliable the application should be in an ordinary month |
 | **Square** | The company behind the church’s in-person card reader |
 | **Stripe** | The company that processes online card and ACH payments |
 | **Supabase** | The company hosting the database |

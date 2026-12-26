@@ -8,6 +8,8 @@ status: needs-confirmation
 related: reports/ledger-backup, technical/database-and-migrations, continuity/taking-over
 ---
 
+How much could be lost, and how long recovery should take, is set out in [Recovery and reliability targets](#/continuity/recovery-and-reliability-targets).
+
 ## What exists today
 
 | Backup | What it covers | Status |

@@ -14,13 +14,14 @@ Where this guide says **Needs confirmation**, the item is listed here. Each one 
 
 | # | Item | Why it matters | Who should answer |
 |---|---|---|---|
-| 1 | **The nightly database backup** (on the server, plus one encrypted copy in the church’s Google Drive) keeps only a few days, alerts no one when it fails, and has no tested full restore. Supabase’s own backups unverified. See [Backup and recovery](#/continuity/backup-and-recovery) | A failure or a mistake noticed late may leave no good copy; without the passphrase the Drive copy can’t be opened | Technical administrator (off-server copy, alert, restore test); leadership (cost of a paid Supabase plan) |
+| 1 | **The nightly database backup** (on the server, plus one encrypted copy in the church’s Google Drive) keeps only a few days, alerts no one when it fails, and has no tested full restore. Supabase’s own backups unverified. See [Backup and recovery](#/continuity/backup-and-recovery) and the [recovery targets](#/continuity/recovery-and-reliability-targets) | A failure or a mistake noticed late may leave no good copy; without the passphrase the Drive copy can’t be opened | Technical administrator (off-server copy, alert, restore test); leadership (cost of a paid Supabase plan) |
 | 2 | **Members who chose “Recurring” before November 2026** were charged once only. The option is now removed from the Give page; real recurring giving (Stripe subscriptions) is not built | Some members may still believe they give monthly | Treasurer: tell members whose past gifts show recurring; leadership: decide whether real recurring giving is worth building |
 | 3 | **The code repository belongs to a personal GitHub account** | The church can’t control the code or deployments without that person | Leadership + developer: create a church organization and transfer |
 | 4 | **Account owners for every outside service** (Supabase, Oracle Cloud, Firebase/Google, Stripe, Square, Twilio, Gmail, Cloudflare (photo storage and its payment method), domain registrar, Chatbase, Sentry) | Recovery is hard or impossible without them | Leadership; fill in the [ownership matrix](#/continuity/ownership-matrix) |
 | 5 | **Domain registrar and renewal date** for `abunearegawi.church` | A lapsed domain stops the API | Leadership |
 | 6 | **Production clean-ups handed over but not confirmed as run**: pending/posted bank duplicates (two type decisions open); multi-payment deposits (type decisions open); undoing one wrongly learned Zelle sender; one duplicate-member merge; the dues-year mismatch report; the ACH expense-rule migration | Double-counted money may still be in the books | Developer/technical administrator with the treasurer |
 | 7 | **Refunds and disputes** (Stripe and Square) are not recorded automatically | Refunded gifts stay on statements and in income | Developer (feature); treasurer (manual process meanwhile) |
+| 32 | **A second trained operator** who has access and can start a recovery | The [recovery times](#/continuity/recovery-and-reliability-targets) hold only when the technical administrator can be reached | Leadership |
 
 ## Practices to confirm with the treasurer
 
@@ -52,7 +53,7 @@ Where this guide says **Needs confirmation**, the item is listed here. Each one 
 | 20 | Zelle Review: no **Ignore** button (the server supports it); much of the screen is untranslated |
 | 21 | Sunday Deposit Check: no way to explain or clear a flag |
 | 22 | No screen to email a statement (the server can) |
-| 23 | No uptime monitoring; `/api/health` reports “connected” without checking the database |
+| 23 | No uptime monitoring, so the [availability target](#/continuity/recovery-and-reliability-targets) can’t be measured; `/api/health` reports “connected” without checking the database |
 | 24 | Several Tigrigna strings written during development await native-speaker review (`tigrigna-translation-review.md` in the app repository), including the photo gallery's |
 | 25 | HTTPS certificate renewal method on the server, and the server’s OS and Node versions, are undocumented |
 | 26 | Department **Request to Join** sends a volunteer request to staff but does not add the person to the department |

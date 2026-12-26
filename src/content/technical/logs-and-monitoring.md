@@ -17,7 +17,7 @@ related: technical/hosting-and-deployment, help/troubleshooting, help/incident-h
 | Status pages | Firebase, Supabase, Oracle Cloud, Stripe, Square and Twilio each publish a status page. Check them during an outage |
 
 :::tip Set up an uptime monitor
-No uptime monitoring is configured in the repository. A free external monitor polling `/api/ready` every few minutes, emailing two people, would catch outages early. See [open questions](#/about/open-questions).
+No uptime monitoring is configured in the repository. A free external monitor polling `/api/ready` every few minutes, emailing two people, would catch outages early. It would also measure the [availability target](#/continuity/recovery-and-reliability-targets).
 :::
 
 ## Where the logs are
