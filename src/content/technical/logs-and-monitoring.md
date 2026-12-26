@@ -16,9 +16,14 @@ related: technical/hosting-and-deployment, help/troubleshooting, help/incident-h
 | `https://api.abunearegawi.church/api/health` | `"status":"OK"`. This only shows that the Node process answers; its `"database":"connected"` is **not** a real check |
 | Status pages | Firebase, Supabase, Oracle Cloud, Stripe, Square and Twilio each publish a status page. Check them during an outage |
 
-:::tip Set up an uptime monitor
-No uptime monitoring is configured in the repository. A free external monitor polling `/api/ready` every few minutes, emailing two people, would catch outages early. It would also measure the [availability target](#/continuity/recovery-and-reliability-targets).
-:::
+## Automatic alerts
+
+| Service | Watches | Emails when |
+|---|---|---|
+| **UptimeRobot** (free plan) | `/api/ready`, every 5 minutes from outside the server | The API or database stops answering, and again when it recovers |
+| **Healthchecks.io** (free plan) | The database backup, every 6 hours | A backup fails or doesn’t report in, and again when one succeeds. See [The failure alert](#/continuity/backup-and-recovery?h=the-failure-alert) |
+
+Both have run since 2026-12-26. Neither sends anything while all is well. UptimeRobot also measures the [availability target](#/continuity/recovery-and-reliability-targets): write down each month’s figure, because the free plan keeps only 3 months. It doesn’t watch the website or sign-in texts.
 
 ## Where the logs are
 

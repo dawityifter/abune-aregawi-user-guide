@@ -11,11 +11,11 @@ related: continuity/backup-and-recovery, technical/logs-and-monitoring, continui
 ## Summary for church leadership
 
 :::warning These are targets, not guarantees
-They were set on December 26, 2026. None has been proven yet: recovery has not been rehearsed, and nothing measures the application’s availability.
+They were set on December 26, 2026. Backups and availability are now watched automatically, but **the recovery times are unproven**: a full restore has not been rehearsed.
 :::
 
-- **What is protected.** The whole database (members, payments, pledges, expenses and bank records) is copied every day, and an encrypted copy is kept in the church’s Google Drive.
-- **What could be lost.** Up to one day of entries. It could be more if a backup had failed without anyone noticing. Gallery photos have no second copy.
+- **What is protected.** The whole database (members, payments, pledges, expenses and bank records) is copied every 6 hours, and an encrypted copy is kept in the church’s Google Drive.
+- **What could be lost.** Up to 6 hours of entries, or more if a backup fails and the alert isn’t acted on. Gallery photos have no second copy.
 - **How long recovery should take.** About 4 hours for an ordinary fault, 1 day to restore the database, and 2 days if the server is lost. These times apply only when the technical administrator can be reached.
 - **What to do meanwhile.** Keep working on paper: write receipts as usual and enter them when the application is back.
 
@@ -43,13 +43,13 @@ Status as of December 26, 2026.
 
 | Measure | Target | Status | Gap |
 |---|---|---|---|
-| **RPO: database** | 24 hours, then 6 hours once dumps run every 6 hours | Unproven | One dump a day, at 3:45 p.m. Central. A failure alerts no one |
+| **RPO: database** | 6 hours | Dumps on schedule since December 26; restore unproven | A full restore has never been tested |
 | **RPO: gallery photos** | None set | No protection | No second copy of the photo files |
 | **RTO: application crash or bad deploy** | 4 hours | Not measured | Recovery times are not recorded |
 | **RTO: database restore** | 1 day, including the required approvals | Unproven | A full restore has never been tested |
 | **RTO: server lost** | 2 days | Unproven | The rebuild has never been rehearsed |
-| **SLO: availability** | 99% of each calendar month (about 7 hours down) | Not measured | No uptime monitor |
-| **SLO: backup freshness** | A good off-server copy never more than 26 hours old, then 8 hours once dumps run every 6 hours | Checked by hand | No automatic check or alert |
+| **SLO: availability** | 99% of each calendar month (about 7 hours down) | Measured since December 26 | No full month yet; January 2027 will be the first |
+| **SLO: backup freshness** | A good off-server copy never more than 8 hours old | Watched automatically since December 26 | Alerts depend on one person reading them |
 
 How to count:
 
@@ -76,24 +76,28 @@ Restoring a backup loses whatever was entered after it was taken. How hard that 
 
 | Target | How to check it | If it is missed |
 |---|---|---|
-| **RPO and backup freshness** | Weekly for now: [Checking that it ran](#/continuity/backup-and-recovery?h=checking-that-it-ran) | Read the log, fix the cause, and take a backup by hand the same day |
+| **RPO and backup freshness** | Healthchecks.io emails when a run fails or is missing: [The failure alert](#/continuity/backup-and-recovery?h=the-failure-alert) | Read the log, fix the cause, and take a backup by hand the same day |
 | **RTO: crash or bad deploy** | Note when you were alerted and when `/api/ready` answered again | Write down what slowed the recovery, and correct the procedure |
 | **RTO: restore or server lost** | Time a rehearsal, using a scratch database or a spare server, never production | Shorten the slow steps, or change the target to what is realistic |
-| **Availability** | The uptime monitor’s monthly figure, once there is one | Find the longest outage and fix its cause before starting other changes |
+| **Availability** | UptimeRobot’s figure for the month. Write it down each month: the free plan keeps only 3 months | Find the longest outage and fix its cause before starting other changes |
 
 The procedures are on other pages: [recovering from an outage](#/continuity/backup-and-recovery?h=recovering-from-an-outage), [restoring the database](#/continuity/backup-and-recovery?h=restoring-the-database) and [rolling back a deploy](#/technical/hosting-and-deployment).
 
 ## Closing the gaps
 
-In this order:
+**Done on December 26, 2026:**
+
+- An **uptime monitor** (UptimeRobot) checks `/api/ready` every 5 minutes and emails when it goes down.
+- A **backup failure alert** (Healthchecks.io) emails when a backup fails or doesn’t run.
+- The **database dump runs every 6 hours** instead of once a day, and the server keeps 14 days instead of about 4.
+
+**Still to do:**
 
 :::steps
-1. **Uptime monitor and backup failure alert.** An outside service checks `/api/ready` every few minutes, and a failed backup sends a message. Both should reach two people once there is a second operator.
-2. **A database dump every 6 hours**, each replacing the Google Drive copy. The RPO then becomes 6 hours and the freshness limit 8 hours.
-3. **A timed restore rehearsal** into a scratch database, to prove the 1-day target or correct it.
+1. **A timed restore rehearsal** into a scratch database, to prove the 1-day target or correct it.
+2. **A second trained operator**, who also receives both alerts.
+3. **A second copy of the gallery photos.**
 :::
-
-Training the second operator doesn’t depend on these steps and can start now.
 
 ## Keeping this page true
 

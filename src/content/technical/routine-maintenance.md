@@ -12,11 +12,12 @@ related: technical/logs-and-monitoring, continuity/backup-and-recovery, continui
 - `/api/ready` answers “ready”; the website loads; sign-in works.
 - Zelle Review is receiving new emails (if there were Zelle gifts).
 - No failed GitHub Actions runs.
-- The **nightly database dump** ran: a new file in `/var/www/backup/` on the API server, a normal size, and a log ending “completed successfully”, and the Google Drive copy dated today. Nothing alerts anyone if it fails. See [Checking that it ran](#/continuity/backup-and-recovery?h=checking-that-it-ran).
+- The **database dump** is running every 6 hours: Healthchecks.io is green, the newest files in `/var/www/backup/` on the API server are a normal size, and the Google Drive copy is dated today. See [Checking that it ran](#/continuity/backup-and-recovery?h=checking-that-it-ran).
 
 ## Monthly
 
 - **Ledger Backup → Last Run** succeeded recently.
+- Write down last month’s **availability** from UptimeRobot, and compare it with the [99% target](#/continuity/recovery-and-reliability-targets).
 - Download the **Google Drive copy** of the database to a trusted computer, check it decrypts, then delete the download. See [Backup and recovery](#/continuity/backup-and-recovery).
 - Stripe and Square dashboards: no failing webhooks.
 - Twilio balance is sufficient.
@@ -31,7 +32,7 @@ related: technical/logs-and-monitoring, continuity/backup-and-recovery, continui
 
 ## Yearly
 
-- **Restore test**: restore the latest nightly dump into a scratch database and open it. A backup that has never been restored isn’t proven.
+- **Restore test**: restore the latest dump into a scratch database and open it. A backup that has never been restored isn’t proven.
 - Review **roles** in the application (Admin Panel → Role Management).
 - Review **account owners** for every outside service. At least two church administrators each. See [Integrations](#/continuity/integrations).
 - Renew the **domain** `abunearegawi.church` (confirm the registrar and renewal date).
