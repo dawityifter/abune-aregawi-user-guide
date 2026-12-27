@@ -3,7 +3,7 @@ title: Taking over — if the original developer is unavailable
 order: 1
 audience: Church leadership, replacement technical administrator
 summary: What to do, in order, if the person who built and runs the application can no longer help — starting tomorrow.
-updated: 2026-11-11
+updated: 2026-12-26
 status: needs-confirmation
 related: continuity/integrations, continuity/account-recovery, continuity/backup-and-recovery, continuity/developer-onboarding, continuity/ownership-matrix
 ---
@@ -29,7 +29,7 @@ This page assumes the original developer and technical administrator is **unavai
 
 :::steps
 1. **Recover or transfer ownership** of every critical account, in this order: **GitHub** (the code and the deployment), **Supabase** (the database: all records), **Oracle Cloud** (the server running the API), **Firebase / Google Cloud** (website hosting and sign-in), the **domain registrar** for `abunearegawi.church`, then **Stripe**, **Square** and **Twilio**, and the **Google / Gmail** account that receives Zelle emails and holds Drive and Sheets.
-2. **Secure a database backup off the server.** A dump is taken every 6 hours on the API server (`/var/www/backup/`), and an encrypted copy is placed in the church Google account’s **Database Backups** folder. Find the encryption passphrase in the church’s records and check it opens that copy. See [Backup and recovery](#/continuity/backup-and-recovery).
+2. **Secure a database backup off the server.** A dump is taken every 6 hours on the API server (`/var/www/backup/`), and an encrypted copy is placed in the **Database Backups** folder of the church’s Google Workspace systems account. Find the encryption passphrase in the church’s records and check it opens that copy. See [Backup and recovery](#/continuity/backup-and-recovery).
 3. **Give the new technical administrator access** through each service’s own user management, never by sharing one login.
 4. **Make two church people administrators** of every service. See the [ownership matrix](#/continuity/ownership-matrix).
 5. **Record everything** in the password manager and update this guide’s [open questions](#/about/open-questions).

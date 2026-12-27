@@ -15,7 +15,7 @@ How much could be lost, and how long recovery should take, is set out in [Recove
 | Backup | What it covers | Status |
 |---|---|---|
 | **Database dump on the API server, every 6 hours** | The **whole database**: every member, payment, pledge, expense and reconciliation record | **Running.** A cron job on the Oracle Cloud API server, at 3 a.m., 9 a.m., 3 p.m. and 9 p.m. Central. Keeps about the **last 14 days**, and emails an alert if it fails. See [The database dump](#/continuity/backup-and-recovery?h=the-database-dump) |
-| **Encrypted copy in the church’s Google Drive** | The same dump, encrypted | **Running** since 2026-11-11. The same job replaces **one file** in the church Google account’s **Database Backups** folder on every run. See [The Google Drive copy](#/continuity/backup-and-recovery?h=the-google-drive-copy) |
+| **Encrypted copy in the church’s Google Drive** | The same dump, encrypted | **Running** since 2026-11-11. The same job replaces **one file** in the **Database Backups** folder of the church’s Google Workspace systems account on every run. See [The Google Drive copy](#/continuity/backup-and-recovery?h=the-google-drive-copy) |
 | **Ledger backup in Google Sheets** | The **ledger only** (income and expense entries), one tab per year, weekly by default | Built into the application. See [Ledger backup](#/reports/ledger-backup). Not enough to restore the application, but it is kept off the server and goes back years |
 | **Supabase’s own backups** | Depends on the Supabase plan; free-tier projects get little or no restorable backup | **Unverified.** Check the Supabase dashboard → Database → Backups |
 | **Manual dumps** | Everything | Before a data correction or a risky deploy, run the backup script by hand (below), or `pg_dump` from a trusted machine |
@@ -46,15 +46,16 @@ The live script is on the server. The code repository keeps a reference copy, `s
 
 | | |
 |---|---|
-| **Where** | The church Google account’s Drive, folder **Database Backups**, file `abune_aregawi_db_latest.sql.gz.gpg` |
+| **Where** | The Drive of the church’s Google Workspace **systems account** (used only by automated jobs, not by a person), folder **Database Backups**, file `abune_aregawi_db_latest.sql.gz.gpg` |
 | **How many** | **One.** Each run’s upload replaces it. Drive usually keeps earlier versions for a few weeks under the file’s **Manage versions** |
 | **Encryption** | `gpg`, with a passphrase. **The passphrase must be kept with the church’s records**, outside the server: without it the file can’t be opened, and if the server is lost its copy of the passphrase goes too |
-| **How it gets there** | `rclone`, signed in to the church Google account with access to the files it created only, not the rest of the Drive |
+| **How it gets there** | `rclone`, signed in to the systems account through the church’s own Google Cloud project (`church-integrations`), with access to the files it created only, not the rest of the Drive |
+| **Moved** | On 2026-12-26, from the church’s older personal-type Google account. That account keeps its last copy, dated 2026-12-26, for 60 days as a fallback. It no longer updates |
 | **Who can open it** | Share the folder with no more than two church administrators |
 | **Checked** | On 2026-11-11 the Drive copy was downloaded and decrypted on another computer, and it opened as a valid database dump (only its start was read) |
 | **Safety check** | The script won’t upload a dump that is damaged or under half the size of a recent one, so a bad run can’t overwrite the last good copy. The Drive file then stays as it was, and the log shows an `ERROR:` line |
 
-If the church’s Google password changes, or rclone’s access is removed in the Google account’s security settings, uploads stop with an error in the log. Reconnect on the server with `rclone config reconnect churchdrive:`.
+If the systems account’s password changes, or rclone’s access is removed in the Google account’s security settings, uploads stop with an error in the log. Reconnect on the server with `rclone config reconnect systemsdrive:`.
 
 ### The failure alert
 
