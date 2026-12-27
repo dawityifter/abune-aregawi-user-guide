@@ -35,13 +35,13 @@ This guide is published on the internet. Settings are listed here **by name only
 | `GMAIL_CLIENT_ID`, `GMAIL_CLIENT_SECRET`, `GMAIL_REFRESH_TOKEN`, `GMAIL_USER` | Reading Zelle emails from the church Gmail |
 | `ZELLE_SYNC_ENABLED` | Turns the Zelle email reader on |
 | `MAILER_GMAIL_*` | Sending emails (e.g. meeting minutes, statements) |
-| `GALLERY_DRIVE_*` | Google Drive sign-in, now used only as the fallback for the ledger export (the Drive photo gallery is retired). |
+| `GALLERY_DRIVE_*` | The retired Drive gallery’s Google sign-in, from the church’s older Google account. Since 2026-12-26 it is only a fallback: the ledger export uses it if its own sign-in below is empty. To be removed once the old account is closed. |
 | `REACT_APP_GALLERY_FOLDER_ID` | No longer used by the app (the Drive photo gallery is retired); only `backend/scripts/migrate-drive-gallery.js` reads a folder ID, given on its command line. Can be removed from the deploy workflows. |
 | `R2_ACCOUNT_ID`, `R2_ACCESS_KEY_ID`, `R2_SECRET_ACCESS_KEY`, `R2_BUCKET` | The new photo gallery's storage (Cloudflare R2). Use an API token limited to the one bucket, with Object Read & Write; separate buckets and tokens for development and production. Server only — never a `REACT_APP_*` value. The weekly photo backup uses its own read-only key, kept in rclone’s settings on the server, not here. |
 | `GALLERY_V2_ENABLED` | No longer read: the album gallery is always on. Can be removed from the GitHub secrets and the deploy workflow. |
 | `GALLERY_COMMENT_RATE_LIMIT_MAX`, `GALLERY_LIKE_RATE_LIMIT_MAX` | Optional. Comments or edits per member per 10 minutes (default 20) and likes per member per minute (default 120). |
 | `GALLERY_UPLOAD_RATE_LIMIT_MAX` | Optional. Photo uploads allowed per person per hour (default 300). |
-| `LEDGER_SHEETS_*` | The Google Sheets ledger backup (enabled flag, environment, folder, spreadsheet, schedule defaults, Google credentials) |
+| `LEDGER_SHEETS_*` | The Google Sheets ledger backup (enabled flag, environment, folder, spreadsheet, schedule defaults), and its own Google sign-in: `LEDGER_SHEETS_CLIENT_ID`, `_CLIENT_SECRET` and `_REFRESH_TOKEN`, for the church’s Google Workspace systems account. Its access is limited to the files it created, so **the setup script must create the spreadsheet**: the app can’t open one made by hand. |
 | `TWILIO_ACCOUNT_SID`, `TWILIO_AUTH_TOKEN`, `TWILIO_PHONE_NUMBER`, `TWILIO_DRY_RUN` | SMS and voicemail. `TWILIO_DRY_RUN=true` sends nothing |
 | `YOUTUBE_API_KEY`, `YOUTUBE_CHANNEL_ID`, `YOUTUBE_SPIRITUAL_CHANNEL_ID`, `OVERRIDE_YOUTUBE_LIVE_FLAG` | Live-stream banner |
 | `START_RECEIPT_NUMBER` | Where the skipped-receipt check starts counting |

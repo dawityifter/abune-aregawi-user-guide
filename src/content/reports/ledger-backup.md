@@ -3,7 +3,7 @@ title: Ledger backup (Google Sheets)
 order: 8
 audience: Treasurer, Admin, Technical administrator
 summary: The automatic copy of the ledger in Google Sheets — what it contains, its schedule, running it by hand, and what it is not.
-updated: 2026-11-11
+updated: 2026-12-26
 related: continuity/backup-and-recovery, technical/logs-and-monitoring
 ---
 
@@ -15,7 +15,8 @@ related: continuity/backup-and-recovery, technical/logs-and-monitoring
 
 ## What it contains
 
-- One spreadsheet for production, normally named **Abune Aregawi Ledger Backup - Prod**, in a church Google Drive folder.
+- One spreadsheet for production, normally named **Abune Aregawi Ledger Backup - Prod**, in the **Ledger Backup** folder of the church’s Google Workspace systems account (since December 26, 2026). The spreadsheet used before then stays in the church’s older Google account and no longer updates.
+- To open it, you must be given access: ask the technical administrator to share it with you as a **Viewer**. Changes typed into it are lost at the next export.
 - **One tab per year.** Each export **clears the year’s tab and rewrites it completely**.
 - Every **ledger entry**: income and expenses, with member names and phone numbers. **Treat the spreadsheet as confidential.**
 

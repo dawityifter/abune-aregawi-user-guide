@@ -3,7 +3,7 @@ title: Other parts of the website
 order: 8
 audience: Admin, Secretary
 summary: Public pages and features beyond membership and finance — calendar, live stream, gallery, bylaws, leadership page, survey, chat assistant.
-updated: 2026-12-03
+updated: 2026-12-26
 related: continuity/integrations, administration/outreach-and-announcements
 ---
 
@@ -26,5 +26,5 @@ The service schedule, calendar rules, bylaws and some page text are part of the 
 :::
 
 :::confirm Content ownership
-Confirm who maintains the **YouTube channel**, the **Google Drive photo folder** and the **Chatbase** assistant’s content and account. List them in the [ownership matrix](#/continuity/ownership-matrix).
+Confirm who maintains the **YouTube channel**, the **Media Archive** shared drive (it holds the old gallery’s photos) and the **Chatbase** assistant’s content and account. List them in the [ownership matrix](#/continuity/ownership-matrix).
 :::
