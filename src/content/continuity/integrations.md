@@ -3,7 +3,7 @@ title: Integration inventory
 order: 2
 audience: Church leadership, technical administrator
 summary: Every outside service the application depends on — what it does, what breaks without it, how to check it, and how to restore it. No secrets.
-updated: 2026-12-26
+updated: 2026-12-27
 status: needs-confirmation
 related: continuity/account-recovery, technical/configuration-and-secrets, continuity/ownership-matrix
 ---
@@ -40,7 +40,7 @@ This list says **where** access is managed. Logins and keys belong in the **chur
 |---|---|---|---|
 | **Cloudflare R2** | The photo gallery's photos (private buckets `abune-aregawi-photos-prod` and `-dev`) | Albums show but their photos don't load, and uploads fail with “Photo storage is not set up on the server yet” | Cloudflare dashboard → R2: bucket, API tokens and the 30-day `trash/` lifecycle rule; `R2_*` secrets; see [Managing the photo gallery](#/administration/photo-gallery?h=for-the-technical-administrator). A weekly copy is kept in Google Drive: [The gallery photo copy](#/continuity/backup-and-recovery?h=the-gallery-photo-copy) |
 | **Google Drive / Sheets** | Ledger backup spreadsheet; the encrypted database copy, replaced every 6 hours; the weekly gallery photo copy; the **Media Archive** shared drive, which holds a copy of the old gallery folder (the Drive gallery screen is retired) | Ledger backup stops; the database and photo copies stop updating | Ledger: from `backend/`, run `node scripts/setup-ledger-sheets-auth.js --account <the systems account>`, approve as that account, then deploy the backend. It finds the existing spreadsheet and saves the `LEDGER_SHEETS_*` secrets. The database copy uses rclone on the API server: `rclone config reconnect systemsdrive:` (the photo copy: `gallerydrive:`), signed in as the Google Workspace systems account |
-| **Gmail (mailer)** | Sending emails (meeting minutes, statements) | Emails fail | `MAILER_GMAIL_*` secrets |
+| **Gmail (mailer)** | Sending emails (meeting minutes, statements) from the church’s no-reply address; replies go to the church office | Emails fail; nothing else stops | From `backend/`, run `node scripts/setup-mailer-auth.js --account <the no-reply account> --test-to <your email>` and approve as that account. It sends a test email and saves the `MAILER_GMAIL_*` secrets; then deploy the backend |
 | **Twilio** | SMS to members; church phone line voicemail | No SMS or voicemail | Twilio console: balance, phone number, `TWILIO_*` secrets; voice webhook to `/api/twilio/voice` |
 | **YouTube** | Live-stream banner | Banner doesn’t show | `YOUTUBE_*` secrets (API key from Google Cloud) |
 | **Umami** (self-hosted) | Website analytics | Analytics stop; the app is unaffected | Runs on the church’s server (`analytics.abunearegawi.church`); see `docs/ANALYTICS_SETUP.md` in the app repository |

@@ -3,7 +3,7 @@ title: Configuration and secrets
 order: 3
 audience: Technical administrator
 summary: Where configuration lives, every setting by name and purpose (never values), and how to change or rotate one.
-updated: 2026-12-26
+updated: 2026-12-27
 related: technical/hosting-and-deployment, continuity/integrations, continuity/account-recovery
 ---
 
@@ -34,7 +34,7 @@ This guide is published on the internet. Settings are listed here **by name only
 | `SQUARE_ENV`, `SQUARE_ACCESS_TOKEN`, `SQUARE_WEBHOOK_SIGNATURE_KEY`, `SQUARE_WEBHOOK_URL` | Square reader payments |
 | `GMAIL_CLIENT_ID`, `GMAIL_CLIENT_SECRET`, `GMAIL_REFRESH_TOKEN`, `GMAIL_USER` | Reading Zelle emails from the church Gmail |
 | `ZELLE_SYNC_ENABLED` | Turns the Zelle email reader on |
-| `MAILER_GMAIL_*` | Sending emails (e.g. meeting minutes, statements) |
+| `MAILER_GMAIL_*` | Sending emails (e.g. meeting minutes, statements) from the church’s no-reply account: `_CLIENT_ID`, `_CLIENT_SECRET`, `_REFRESH_TOKEN` and `_USER`. The access is for sending only and can’t read any mail. All four are needed: the app never falls back to the Zelle mailbox. Set them with `backend/scripts/setup-mailer-auth.js` |
 | `GALLERY_DRIVE_*` | The retired Drive gallery’s Google sign-in, from the church’s older Google account. Since 2026-12-26 it is only a fallback: the ledger export uses it if its own sign-in below is empty. To be removed once the old account is closed. |
 | `REACT_APP_GALLERY_FOLDER_ID` | No longer used by the app (the Drive photo gallery is retired); only `backend/scripts/migrate-drive-gallery.js` reads a folder ID, given on its command line. Can be removed from the deploy workflows. |
 | `R2_ACCOUNT_ID`, `R2_ACCESS_KEY_ID`, `R2_SECRET_ACCESS_KEY`, `R2_BUCKET` | The new photo gallery's storage (Cloudflare R2). Use an API token limited to the one bucket, with Object Read & Write; separate buckets and tokens for development and production. Server only — never a `REACT_APP_*` value. The weekly photo backup uses its own read-only key, kept in rclone’s settings on the server, not here. |

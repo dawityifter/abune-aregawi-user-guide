@@ -3,7 +3,7 @@ title: Departments and ministries
 order: 2
 audience: Admin, Secretary, Church Leadership, department leaders
 summary: Creating departments, managing members, and running meetings and tasks.
-updated: 2026-11-20
+updated: 2026-12-27
 related: administration/sms-communications, members/member-self-service
 ---
 
@@ -36,7 +36,7 @@ Open a department and use **Manage Members** to add or remove people. Only **act
 
 Members of a department see it under **Dashboard → My Service** (“Departments & Service”). On the department’s page, leaders can:
 
-- **Add Meeting**: date, agenda, attendance and minutes. Open a meeting for its details, edit it, and **email** the minutes to members.
+- **Add Meeting**: date, agenda, attendance and minutes. Open a meeting for its details, edit it, and **email** the minutes to members. The email comes from the church’s no-reply address, and replies go to the church office, not to the leader who sent it.
 - **Add Task**: a task with a status and priority, assigned to someone.
 
 :::note Joining a department

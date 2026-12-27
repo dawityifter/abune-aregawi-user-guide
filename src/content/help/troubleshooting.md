@@ -3,7 +3,7 @@ title: Troubleshooting guide
 order: 2
 audience: Treasurer, administrators, technical administrator
 summary: Symptom-by-symptom diagnosis, from “one number looks wrong” to “the whole site is down”, with copyable steps.
-updated: 2026-12-05
+updated: 2026-12-27
 related: help/faq, technical/logs-and-monitoring, help/incident-history
 ---
 
@@ -70,6 +70,7 @@ See [Sunday Deposit Check](#/dashboard/sunday-deposit-check?h=when-a-sunday-does
 | A member is told “The photo gallery is for church members.” | Their account has only the **Guest** role | Give them the Member role if they are a member ([Roles and permissions](#/administration/roles-and-permissions)) |
 | Gallery photos stop loading on a screen left open for many hours | Photo links last eight hours | Reload the page. The slideshow refreshes its own links |
 | “You are doing that too often” on likes or comments | The per-member limit | Wait a few minutes; the limits are in [Managing the photo gallery](#/administration/photo-gallery?h=for-the-technical-administrator) |
+| Meeting minutes can’t be emailed | The mailer’s Google sign-in expired or is missing | pm2 logs; run `setup-mailer-auth.js` again, then deploy ([Integration inventory](#/continuity/integrations)) |
 | Ledger backup failing | Google token or export disabled | Ledger Backup → Last Run; `LEDGER_SHEETS_*` |
 | Live-stream banner missing | YouTube key, or the stream isn’t live | `YOUTUBE_*` |
 | Sign-in fails for everyone | Firebase outage, SMS quota, or domain not authorized | Firebase console → Authentication |
