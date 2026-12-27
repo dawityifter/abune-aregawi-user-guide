@@ -78,6 +78,6 @@ See [Sunday Deposit Check](#/dashboard/sunday-deposit-check?h=when-a-sunday-does
 
 ## Escalation
 
-For problems with this guide itself, such as a wrong instruction or an out-of-date screenshot, write to **[abune.aregawi.dev@gmail.com](mailto:abune.aregawi.dev@gmail.com)**.
+For problems with this guide itself, such as a wrong instruction or an out-of-date screenshot, write to **[info@abunearegawi.church](mailto:info@abunearegawi.church)**.
 
 When you escalate, always include: **what you were doing**, **the screen**, **the exact message** (a screenshot is best), **the time**, and for money **the member, amount, date and receipt/reference**. Never include card numbers or bank account numbers.

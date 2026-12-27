@@ -6,7 +6,7 @@ technical administrator keeps it running, including what to do if the original
 developer is unavailable.
 
 - The church application: https://abunearegawi.church
-- Feedback and corrections to this guide: abune.aregawi.dev@gmail.com
+- Feedback and corrections to this guide: info@abunearegawi.church
   (both are set in `src/navigation/site.ts` and shown in the site footer)
 
 It is a small React + TypeScript site (Vite), published with GitHub Pages. **All content

@@ -2,7 +2,7 @@
 // Change them here; nothing else needs editing.
 export const SITE = {
   appUrl: 'https://abunearegawi.church',
-  feedbackEmail: 'abune.aregawi.dev@gmail.com',
+  feedbackEmail: 'info@abunearegawi.church',
 };
 
 export const feedbackMailto = (pageTitle?: string) =>

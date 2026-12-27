@@ -3,7 +3,7 @@ title: Maintaining this guide
 order: 4
 audience: Technical administrator, guide maintainers
 summary: How the guide is organized, how to edit a page, add a screenshot, publish an update, and keep it accurate.
-updated: 2026-12-08
+updated: 2026-12-27
 related: about/screenshot-checklist, about/completeness-checklist
 ---
 
@@ -66,7 +66,7 @@ npm run dev               # preview at http://localhost:5173/abune-aregawi-user-
 
 ## Feedback
 
-Readers send feedback and corrections to **[abune.aregawi.dev@gmail.com](mailto:abune.aregawi.dev@gmail.com)**, which is linked in the footer of every page. Check that mailbox regularly, and fix confirmed errors in the guide the same week. The address and the main site link are set in `src/navigation/site.ts`.
+Readers send feedback and corrections to **[info@abunearegawi.church](mailto:info@abunearegawi.church)**, which is linked in the footer of every page. Check that mailbox regularly, and fix confirmed errors in the guide the same week. The address and the main site link are set in `src/navigation/site.ts`.
 
 ## Updating the architecture diagram
 

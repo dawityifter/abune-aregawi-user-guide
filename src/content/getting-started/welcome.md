@@ -3,7 +3,7 @@ title: Welcome — what the application does
 order: 1
 audience: Everyone
 summary: A plain-English tour of the church application, who uses it, and how this guide is organized.
-updated: 2026-11-11
+updated: 2026-12-27
 related: getting-started/signing-in, getting-started/finding-your-way, getting-started/roles-and-permissions, continuity/taking-over
 ---
 
@@ -67,7 +67,7 @@ There is a longer [glossary](#/help/glossary) in the help section.
 
 :::tip Where to find things
 - The church application: **[https://abunearegawi.church](https://abunearegawi.church)**
-- Questions, corrections or suggestions about this guide: **[abune.aregawi.dev@gmail.com](mailto:abune.aregawi.dev@gmail.com)**
+- Questions, corrections or suggestions about this guide: **[info@abunearegawi.church](mailto:info@abunearegawi.church)**
 :::
 
 :::note About the examples in this guide
