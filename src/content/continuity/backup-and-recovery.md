@@ -2,7 +2,7 @@
 title: Backup and disaster recovery
 order: 4
 audience: Church leadership, technical administrator
-summary: The database dump taken every 6 hours and its encrypted copy in the church’s Google Drive, what they do not cover, the recommended routine, and how to recover from data loss or an outage.
+summary: The database dump taken every 6 hours and its encrypted copy in the church’s Google Drive, the weekly copy of the gallery photos, what they do not cover, the recommended routine, and how to recover from data loss or an outage.
 updated: 2026-12-26
 status: needs-confirmation
 related: reports/ledger-backup, technical/database-and-migrations, continuity/taking-over
@@ -16,6 +16,7 @@ How much could be lost, and how long recovery should take, is set out in [Recove
 |---|---|---|
 | **Database dump on the API server, every 6 hours** | The **whole database**: every member, payment, pledge, expense and reconciliation record | **Running.** A cron job on the Oracle Cloud API server, at 3 a.m., 9 a.m., 3 p.m. and 9 p.m. Central. Keeps about the **last 14 days**, and emails an alert if it fails. See [The database dump](#/continuity/backup-and-recovery?h=the-database-dump) |
 | **Encrypted copy in the church’s Google Drive** | The same dump, encrypted | **Running** since 2026-11-11. The same job replaces **one file** in the **Database Backups** folder of the church’s Google Workspace systems account on every run. See [The Google Drive copy](#/continuity/backup-and-recovery?h=the-google-drive-copy) |
+| **Gallery photos in the church’s Google Drive** | The photo files: originals and display sizes | **Running** since 2026-12-26. Weekly, on Mondays at 4:30 a.m. Central, and emails an alert if it fails. See [The gallery photo copy](#/continuity/backup-and-recovery?h=the-gallery-photo-copy) |
 | **Ledger backup in Google Sheets** | The **ledger only** (income and expense entries), one tab per year, weekly by default | Built into the application. See [Ledger backup](#/reports/ledger-backup). Not enough to restore the application, but it is kept off the server and goes back years |
 | **Supabase’s own backups** | Depends on the Supabase plan; free-tier projects get little or no restorable backup | **Unverified.** Check the Supabase dashboard → Database → Backups |
 | **Manual dumps** | Everything | Before a data correction or a risky deploy, run the backup script by hand (below), or `pg_dump` from a trusted machine |
@@ -65,6 +66,30 @@ If the systems account’s password changes, or rclone’s access is removed in 
 - Only scheduled runs report. After you fix a problem and run the script by hand, the check stays red until the next scheduled run.
 - If the backup times change, change the schedule in Healthchecks.io too (time zone `America/Chicago`). Otherwise it raises false alarms or misses a run.
 
+### The gallery photo copy
+
+A second job on the API server copies the gallery’s photos from Cloudflare R2 to Google Drive every **Monday at 4:30 a.m. Central**:
+
+```
+30 4 * * 1 /bin/bash /var/www/scripts/gallery_backup.sh; rc=$?; curl -fsS -m 10 --retry 5 -o /dev/null "$(cat $HOME/.gallery-ping-url)/$rc"
+```
+
+| | |
+|---|---|
+| **What it copies** | Every photo’s original and display sizes, but not the bucket’s `trash/`. It then checks every file’s size and checksum against the gallery |
+| **Where** | The Drive of the church’s Google Workspace systems account, folder **Gallery Photo Backup**. `current/` matches the gallery; `removed/` holds photos deleted or replaced since |
+| **Deleted photos** | Kept in `removed/` for 30 days, then deleted for good by the next weekly run. A photo deleted from the gallery can therefore stay in the copy for about 5 to 6 weeks. If one must go sooner, delete it from the Drive folder by hand |
+| **Encryption** | None: anyone who can open the folder can see the photos. Share it with no more than two church administrators |
+| **Safety check** | It stops, leaves the copy alone and reports a failure if the gallery looks empty, or if more than 5 photos and more than 20% of them have disappeared. If they were deleted on purpose, run the script by hand with `--allow-removals` |
+| **Access** | `rclone`, with a Cloudflare key that can only read the live bucket, and a Google sign-in that reaches only the files it created. Neither is shared with the application or the database backup |
+| **Log** | `~/gallery-backup-logs/` for the server user that runs the job, kept 90 days. A good run ends with “copy checked” |
+
+To check the copy at any time without changing it, run `/bin/bash /var/www/scripts/gallery_backup.sh --check` on the server. Without `--check`, it makes a fresh copy. The code repository keeps a reference copy, `scripts/server/gallery_backup.sh`: if you change one, change both.
+
+It has its own check in Healthchecks.io, which also alerts when nothing has reported within 2 hours of the scheduled time. The failure email was tested on 2026-12-26.
+
+If the Google sign-in stops working, reconnect on the server with `rclone config reconnect gallerydrive:`, signed in as the systems account.
+
 ### Checking that it ran
 
 Sign in to the API server and run:
@@ -84,7 +109,8 @@ Before a data correction or a risky deploy, sign in to the server as the user wh
 - **Only about two weeks of history.** The server keeps about 14 days and Drive keeps one file (plus whatever earlier versions Drive holds, usually a few weeks). A mistake noticed later than that can’t be undone from these files.
 - **Losing the passphrase makes the Drive copy useless.** Keep it with the church’s records, and check that two people know where.
 - **Moving the application to a new database has not been tested.** The backup itself has been restored in full ([The restore rehearsal](#/continuity/backup-and-recovery?h=the-restore-rehearsal)), but not into a new Supabase project with the application running on it.
-- **Gallery photos are not in it.** The dump holds the albums and photo details, but the photo files themselves are in Cloudflare R2. R2 keeps them durably, and deleted photos stay in `trash/` for 30 days, but nothing yet copies them anywhere else. Until a copy is set up, keep the old Google Drive gallery folder as the archive of the photos it held.
+- **Gallery photos are not in it.** The dump holds the albums and photo details; the photo files are in Cloudflare R2 and in the weekly Drive copy ([The gallery photo copy](#/continuity/backup-and-recovery?h=the-gallery-photo-copy)). Recovering the gallery needs both.
+- **Photos added since Monday’s copy** exist only in Cloudflare R2.
 :::
 
 ## Recommended backup routine
@@ -129,6 +155,15 @@ The time covers getting the data back, not a whole recovery. A real one also nee
 8. Everything recorded **after** the backup date is missing. The treasurer re-enters it from receipts, Zelle Review (**Sync Now**), Square (**Sync from Square**) and the bank statement (re-upload; already-known lines are skipped).
 :::
 
+## Restoring gallery photos
+
+:::confirm Not rehearsed yet
+The copy has been checked against the gallery file by file, but putting photos back from it has not been tried.
+:::
+
+- **One photo deleted by mistake**: restore it in the gallery itself within 30 days. See [Managing the photo gallery](#/administration/photo-gallery).
+- **Many photos, or the whole bucket, lost**: first **pause the weekly job**, by putting `#` in front of its crontab line, so it can’t act on the damaged gallery. Then create a temporary Cloudflare key that can write to the bucket (the backup’s own key can’t), add it to rclone under a new name, and copy `Gallery Photo Backup/current` into the bucket with `rclone copy`. Try it with `--dry-run` first. The folder already has the names the application expects (`originals/` and `variants/`), and the albums and captions come from the database. Afterwards, delete the temporary key and turn the weekly job back on.
+
 ## Accidental deletion of data
 
 - **A member deleted**: deleting only deactivates. Edit the member and set **Active**.
@@ -153,7 +188,7 @@ The time covers getting the data back, not a whole recovery. A real one also nee
 5. Point the DNS `A` record for `api.abunearegawi.church` at the new IP, then obtain the certificate.
 6. Update the GitHub secrets `OCI_HOST`, `OCI_USERNAME`, `OCI_SSH_KEY`, and run **Deploy Backend**. It writes `.env`, installs, migrates and starts pm2.
 7. Update the **Stripe**, **Square** and **Twilio** webhook settings if the hostname changed.
-8. Set up the **backup job** again: the script, its private files and the crontab line ([The database dump](#/continuity/backup-and-recovery?h=the-database-dump)). The code repository has a copy of the script (`scripts/server/backup_script.sh`), with the database user and host left blank. The private files are not in it.
+8. Set up the **database and gallery backup jobs** again: the script, its private files and the crontab line ([The database dump](#/continuity/backup-and-recovery?h=the-database-dump)). The code repository has copies of both scripts in `scripts/server/`, with the database user and host left blank. The private files are not in it.
 9. Validate.
 :::
 

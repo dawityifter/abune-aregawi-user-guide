@@ -3,7 +3,7 @@ title: Routine maintenance calendar
 order: 7
 audience: Technical administrator
 summary: What to check weekly, monthly, quarterly and yearly to keep the system healthy.
-updated: 2026-11-11
+updated: 2026-12-26
 related: technical/logs-and-monitoring, continuity/backup-and-recovery, continuity/account-recovery
 ---
 
@@ -13,6 +13,7 @@ related: technical/logs-and-monitoring, continuity/backup-and-recovery, continui
 - Zelle Review is receiving new emails (if there were Zelle gifts).
 - No failed GitHub Actions runs.
 - The **database dump** is running every 6 hours: Healthchecks.io is green, the newest files in `/var/www/backup/` on the API server are a normal size, and the Google Drive copy is dated today. See [Checking that it ran](#/continuity/backup-and-recovery?h=checking-that-it-ran).
+- The **gallery photo copy** ran on Monday: its check in Healthchecks.io is green. See [The gallery photo copy](#/continuity/backup-and-recovery?h=the-gallery-photo-copy).
 
 ## Monthly
 

@@ -3,7 +3,7 @@ title: Configuration and secrets
 order: 3
 audience: Technical administrator
 summary: Where configuration lives, every setting by name and purpose (never values), and how to change or rotate one.
-updated: 2026-12-24
+updated: 2026-12-26
 related: technical/hosting-and-deployment, continuity/integrations, continuity/account-recovery
 ---
 
@@ -37,7 +37,7 @@ This guide is published on the internet. Settings are listed here **by name only
 | `MAILER_GMAIL_*` | Sending emails (e.g. meeting minutes, statements) |
 | `GALLERY_DRIVE_*` | Google Drive sign-in, now used only as the fallback for the ledger export (the Drive photo gallery is retired). |
 | `REACT_APP_GALLERY_FOLDER_ID` | No longer used by the app (the Drive photo gallery is retired); only `backend/scripts/migrate-drive-gallery.js` reads a folder ID, given on its command line. Can be removed from the deploy workflows. |
-| `R2_ACCOUNT_ID`, `R2_ACCESS_KEY_ID`, `R2_SECRET_ACCESS_KEY`, `R2_BUCKET` | The new photo gallery's storage (Cloudflare R2). Use an API token limited to the one bucket, with Object Read & Write; separate buckets and tokens for development and production. Server only — never a `REACT_APP_*` value. |
+| `R2_ACCOUNT_ID`, `R2_ACCESS_KEY_ID`, `R2_SECRET_ACCESS_KEY`, `R2_BUCKET` | The new photo gallery's storage (Cloudflare R2). Use an API token limited to the one bucket, with Object Read & Write; separate buckets and tokens for development and production. Server only — never a `REACT_APP_*` value. The weekly photo backup uses its own read-only key, kept in rclone’s settings on the server, not here. |
 | `GALLERY_V2_ENABLED` | No longer read: the album gallery is always on. Can be removed from the GitHub secrets and the deploy workflow. |
 | `GALLERY_COMMENT_RATE_LIMIT_MAX`, `GALLERY_LIKE_RATE_LIMIT_MAX` | Optional. Comments or edits per member per 10 minutes (default 20) and likes per member per minute (default 120). |
 | `GALLERY_UPLOAD_RATE_LIMIT_MAX` | Optional. Photo uploads allowed per person per hour (default 300). |

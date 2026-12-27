@@ -14,8 +14,8 @@ related: continuity/backup-and-recovery, technical/logs-and-monitoring, continui
 They were set on December 26, 2026. Backups and availability are watched automatically, and a backup was restored in full on December 26, 2026. **The full recovery times are still unproven**: moving the application to a new database or server has not been rehearsed.
 :::
 
-- **What is protected.** The whole database (members, payments, pledges, expenses and bank records) is copied every 6 hours, and an encrypted copy is kept in the church’s Google Drive.
-- **What could be lost.** Up to 6 hours of entries, or more if a backup fails and the alert isn’t acted on. Gallery photos have no second copy.
+- **What is protected.** The whole database (members, payments, pledges, expenses and bank records) is copied every 6 hours, and an encrypted copy is kept in the church’s Google Drive. The gallery’s photos are copied there once a week.
+- **What could be lost.** Up to 6 hours of entries, or more if a backup fails and the alert isn’t acted on. For the gallery, up to a week of new photos.
 - **How long recovery should take.** About 4 hours for an ordinary fault, 1 day to restore the database, and 2 days if the server is lost. These times apply only when the technical administrator can be reached.
 - **What to do meanwhile.** Keep working on paper: write receipts as usual and enter them when the application is back.
 
@@ -44,7 +44,7 @@ Status as of December 26, 2026.
 | Measure | Target | Status | Gap |
 |---|---|---|---|
 | **RPO: database** | 6 hours | On schedule since December 26, and one dump restored in full | Only just started; review after a month |
-| **RPO: gallery photos** | None set | No protection | No second copy of the photo files |
+| **RPO: gallery photos** | 1 week | First copy made and checked December 26; weekly from December 28 | Putting photos back from the copy has not been rehearsed |
 | **RTO: application crash or bad deploy** | 4 hours | Not measured | Recovery times are not recorded |
 | **RTO: database restore** | 1 day, including the required approvals | Partly proven December 26: the data was restored in about 1 minute | Approval, a new Supabase project and switching the application over have not been rehearsed |
 | **RTO: server lost** | 2 days | Unproven | The rebuild has never been rehearsed |
@@ -76,7 +76,7 @@ Restoring a backup loses whatever was entered after it was taken. How hard that 
 
 | Target | How to check it | If it is missed |
 |---|---|---|
-| **RPO and backup freshness** | Healthchecks.io emails when a run fails or is missing: [The failure alert](#/continuity/backup-and-recovery?h=the-failure-alert) | Read the log, fix the cause, and take a backup by hand the same day |
+| **RPO and backup freshness** | Healthchecks.io emails when a database or photo run fails or is missing: [The failure alert](#/continuity/backup-and-recovery?h=the-failure-alert) | Read the log, fix the cause, and take a backup by hand the same day |
 | **RTO: crash or bad deploy** | Note when you were alerted and when `/api/ready` answered again | Write down what slowed the recovery, and correct the procedure |
 | **RTO: restore or server lost** | Time a rehearsal, using a scratch database or a spare server, never production | Shorten the slow steps, or change the target to what is realistic |
 | **Availability** | UptimeRobot’s figure for the month. Write it down each month: the free plan keeps only 3 months | Find the longest outage and fix its cause before starting other changes |
@@ -91,13 +91,14 @@ The procedures are on other pages: [recovering from an outage](#/continuity/back
 - A **backup failure alert** (Healthchecks.io) emails when a backup fails or doesn’t run.
 - The **database dump runs every 6 hours** instead of once a day, and the server keeps 14 days instead of about 4.
 - A **restore rehearsal** passed: the Google Drive copy was decrypted and restored in full. See [The restore rehearsal](#/continuity/backup-and-recovery?h=the-restore-rehearsal).
+- A **second copy of the gallery photos** is made in Google Drive every week, with its own failure alert. See [The gallery photo copy](#/continuity/backup-and-recovery?h=the-gallery-photo-copy).
 
 **Still to do:**
 
 :::steps
-1. **A second trained operator**, who also receives both alerts and can repeat the restore rehearsal.
-2. **A second copy of the gallery photos.**
-3. **A rehearsal of the switch-over**: the application running on a new database, and the API on a new server.
+1. **A second trained operator**, who also receives all the alerts and can repeat the restore rehearsal.
+2. **A rehearsal of the switch-over**: the application running on a new database, and the API on a new server.
+3. **A rehearsal of putting gallery photos back** from the copy, into a test bucket.
 :::
 
 ## Keeping this page true

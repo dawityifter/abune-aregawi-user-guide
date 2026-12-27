@@ -3,7 +3,7 @@ title: Managing the photo gallery
 order: 9
 audience: Admin, Secretary, Relationship Department, Church Leadership
 summary: What members see, likes and comments, moderating comments, creating albums, adding photos, publishing, categories, featuring and the hero photo, the slideshow for the church screen, captions and order, deleting and restoring, and where the photos are kept.
-updated: 2026-12-08
+updated: 2026-12-26
 related: administration/other-modules, getting-started/roles-and-permissions, continuity/integrations
 ---
 
@@ -192,6 +192,7 @@ Every change is recorded in the [activity logs](#/administration/activity-logs) 
 | **Sizes** | Each photo: the original (private), 300, 800, 1600 and 2400 px WebP copies, a 16 px preview and its main colour. Photos uploaded before the redesign get the 2400 px copy and the preview from `backend/scripts/backfill-gallery-images.js` (dry run first, then `--apply`; safe to run again) |
 | **Settings** | `R2_ACCOUNT_ID`, `R2_ACCESS_KEY_ID`, `R2_SECRET_ACCESS_KEY`, `R2_BUCKET` (see [Configuration and secrets](#/technical/configuration-and-secrets)) |
 | **Deleted photos** | Moved to `trash/` in the bucket; a lifecycle rule on each bucket deletes `trash/` after 30 days |
+| **Backup** | The live bucket’s photos are copied to the church’s Google Drive every Monday. A deleted photo can stay in that copy for about 5 to 6 weeks: [The gallery photo copy](#/continuity/backup-and-recovery?h=the-gallery-photo-copy) |
 | **Upload size** | The app allows 20 MB per photo. nginx in front of the API must allow at least that: `client_max_body_size 21m;` |
 | **Cost** | Within Cloudflare’s free allowance at the church’s size (10 GB stored, 1 million writes and 10 million reads a month). A usage alert is set in Cloudflare → Notifications |
 

@@ -3,7 +3,7 @@ title: Open questions and known gaps
 order: 1
 audience: Church leadership, technical administrator, treasurer
 summary: Everything this guide could not confirm, the application’s known gaps, and decisions waiting for the church — in priority order.
-updated: 2026-12-12
+updated: 2026-12-26
 status: needs-confirmation
 related: continuity/taking-over, continuity/developer-onboarding, about/completeness-checklist
 ---
@@ -61,3 +61,4 @@ Where this guide says **Needs confirmation**, the item is listed here. Each one 
 | 28 | Yearly budget: deactivating a Board member in **Edit Member** does not recount an open vote; unticking **Board member** in Role Management does |
 | 29 | Yearly budget: new Tigrigna strings for withdraw, discard, correction and history await native-speaker review |
 | 30 | Weekly plan and multi-day events: new Tigrigna strings (the Weekly plan tab, the organizer focus card, **Last day**) await native-speaker review |
+| 33 | Restoring gallery photos from the weekly Drive copy has not been rehearsed. See [Restoring gallery photos](#/continuity/backup-and-recovery?h=restoring-gallery-photos) |

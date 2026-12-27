@@ -3,7 +3,7 @@ title: Logs, monitoring and common errors
 order: 4
 audience: Technical administrator
 summary: Checking whether the system is up, where the logs are, and how to read the errors that have actually happened.
-updated: 2026-12-22
+updated: 2026-12-26
 related: technical/hosting-and-deployment, help/troubleshooting, help/incident-history
 ---
 
@@ -21,7 +21,7 @@ related: technical/hosting-and-deployment, help/troubleshooting, help/incident-h
 | Service | Watches | Emails when |
 |---|---|---|
 | **UptimeRobot** (free plan) | `/api/ready`, every 5 minutes from outside the server | The API or database stops answering, and again when it recovers |
-| **Healthchecks.io** (free plan) | The database backup, every 6 hours | A backup fails or doesn’t report in, and again when one succeeds. See [The failure alert](#/continuity/backup-and-recovery?h=the-failure-alert) |
+| **Healthchecks.io** (free plan) | The database backup, every 6 hours, and the gallery photo copy, weekly | A backup fails or doesn’t report in, and again when one succeeds. See [The failure alert](#/continuity/backup-and-recovery?h=the-failure-alert) |
 
 Both have run since 2026-12-26. Neither sends anything while all is well. UptimeRobot also measures the [availability target](#/continuity/recovery-and-reliability-targets): write down each month’s figure, because the free plan keeps only 3 months. It doesn’t watch the website or sign-in texts.
 
