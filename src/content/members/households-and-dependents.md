@@ -3,7 +3,7 @@ title: Households and dependents
 order: 2
 audience: Secretary, Admin, Members
 summary: How heads of household, spouses and children are linked, how dues and statements are shared, and promoting a grown child to their own account.
-updated: 2026-12-14
+updated: 2026-12-30
 related: members/managing-members, members/member-self-service, reports/tax-statements
 ---
 
@@ -49,11 +49,13 @@ If a dependent has their own phone number on file, they can sign in. If their pr
 When a child grows up and should have their own membership, for example to pay their own dues or join departments:
 
 :::steps
-1. Make sure the dependent record has a **phone number**.
+1. Make sure the dependent record has **their own** complete 10-digit **phone number**. It can be typed with or without `+1`.
 2. **Manage Members → Edit** the head of household → **Family Info**.
 3. Click **Promote** next to the dependent and confirm: “Promote … to have their own member account?”
 4. The person can now sign in independently.
 :::
+
+If someone with that phone number is **already a member**, the application names them and asks whether it is the same person. Click **OK** to link the dependent to that record; no second record is created. The existing member’s household and pledge do not change. If the number is the head of household’s own, promoting is refused until the dependent has their own number.
 
 :::admin
 Promoting needs **Admin**, **Church Leadership** or **Secretary**.

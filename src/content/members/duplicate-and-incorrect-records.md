@@ -3,7 +3,7 @@ title: Duplicate and incorrect member records
 order: 3
 audience: Secretary, Treasurer, Technical administrator
 summary: How to recognize a member registered twice, why it matters for the books, and how it is merged safely.
-updated: 2026-11-11
+updated: 2026-12-30
 related: members/managing-members, technical/data-corrections, help/incident-history
 ---
 
@@ -12,6 +12,7 @@ related: members/managing-members, technical/data-corrections, help/incident-his
 - Someone registers again with a **new phone number** after changing phones.
 - A spouse registers as their own **head of household** instead of joining the existing household.
 - Staff use **Add Member** for someone who already registered themselves.
+- Before the December 2026 fix, a **promoted dependent** whose phone was saved without `+1` was not recognized at sign-in and was asked to register again. The application now treats a phone number as the same number however it is typed, and refuses a second registration.
 - A name is spelled two ways, for example with and without a family name.
 
 ## Why it matters
@@ -37,14 +38,17 @@ Deactivating hides the record but leaves its payments and pledges attached to it
 Merging is a **technical administrator** task. The application has no merge button. It is done with a prepared script, `merge-duplicate-member.js`, which:
 
 - moves **all** of the duplicate’s payments, pledges and learned Zelle/bank sender links onto the correct record;
+- moves department memberships, outreach notes and history, and the person’s sign-in;
+- fills in details the correct record is missing, and lists any that differ so a person can check them;
 - then removes the duplicate;
-- refuses to run if the duplicate has dependents, heads another household, has a member loan, or is recorded as the collector of a payment, because those need a person to decide.
+- refuses to run if one person is listed as the other’s spouse or child: a couple sharing one phone number are two people, not a duplicate;
+- refuses to run if the duplicate has dependents, heads another household, has a member loan, holds a staff role or Board seat, or is recorded as the collector of a payment, or if the merge would lose a household link, because those need a person to decide.
 
 **What the Secretary or Treasurer does:**
 
 :::steps
 1. Identify both records: names, member IDs (shown in the member search and in brackets in Add Payment’s member list), and phone numbers.
-2. Decide which record is correct. Usually it’s the one with the right phone and the family attached.
+2. Decide which record is correct. Usually it’s the one with the right phone and the family attached. If a promoted dependent registered again, keep the **promoted** record: it is the one linked to the household. If the two have different yearly pledges, say which one to keep.
 3. Send the two IDs to the technical administrator with a short explanation.
 4. After the merge, open the correct member on **Member Dues** and check for **doubled payments or pledges**. Report any you find.
 :::

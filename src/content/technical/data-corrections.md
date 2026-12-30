@@ -3,7 +3,7 @@ title: Data corrections (repair scripts)
 order: 6
 audience: Technical administrator
 summary: The prepared scripts for fixing payments, members, pledges and duplicates, and the safe procedure for running them on production.
-updated: 2026-12-12
+updated: 2026-12-30
 related: donations/correcting-a-payment, reconciliation/finding-duplicates, members/duplicate-and-incorrect-records
 ---
 
@@ -38,7 +38,8 @@ The scripts read `backend/.env` but **do not override** a `DATABASE_URL` given i
 | Payment under the wrong member | `rematch-payment-member.js --transaction <id> --to <member> --by <id> [--remember-sender]` |
 | One payment held two members’ money | `split-payment.js --transaction <id> --amount <n> --to-member <id> --to-pledge <id> --by <id>` |
 | Pledge credit on the wrong pledge | `move-pledge-credit.js --transaction <id> --from-pledge <id> --to-pledge <id> --amount <n> --by <id>` |
-| Same person registered twice | `merge-duplicate-member.js --from <duplicate id> --to <correct id> --by <id>`. Refuses if the duplicate has dependents, heads a household, holds a loan, or collected payments |
+| Same person registered twice | `merge-duplicate-member.js --from <duplicate id> --to <correct id> --by <id> [--yearly-pledge <amount>]`. Refuses if the duplicate has dependents, heads a household, holds a loan, a staff role or a Board seat, or collected payments, or if a household link would be lost. Needs `--yearly-pledge` when the two pledges differ |
+| Phone numbers saved without `+1` | `normalize-phones.js` (report), then `--apply`. Lists possible duplicates (merge after checking they are the same person), relatives sharing one number (**never merge**; each needs their own number) and incomplete numbers |
 | A plain duplicate payment | `delete-duplicate-transaction.js --transaction <id> --reason "…"` |
 | Bank line stored as pending **and** posted | `resolve-pending-posted-duplicates.js` (report), `--all`, or `--bank <id> --type <type>` |
 | Zelle recorded from email **and** bank | `resolve-zelle-bank-duplicates.js` (report), `--bank <id>`, `--apply` |
