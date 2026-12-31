@@ -3,7 +3,7 @@ title: Finding, adding and editing members
 order: 1
 audience: Secretary, Relationship Department, Admin
 summary: Using Manage Members to search, add a member, edit their details, and deactivate a record.
-updated: 2026-12-14
+updated: 2026-12-30
 related: members/households-and-dependents, members/duplicate-and-incorrect-records, administration/roles-and-permissions
 ---
 
@@ -91,12 +91,15 @@ The member will sign in with exactly the phone number you enter. Use their **own
 | **Spiritual Info** | Date Joined Parish, Baptism Name, Repentance Father, Interested in Serving |
 | **Family Info** | Household ID and the household’s dependents, with Add / Edit / Delete and **Promote** |
 
-:::warning Changing a phone number changes how that person signs in
 :::note New members may have blanks
 A member who joined through the site gave only a name, a household and an address. **Gender**, **marital status** and the **emergency contact** stay empty until the member fills in their Profile, or until staff enter them here, for example during the welcome call.
 :::
 
-After you change a member’s phone number, they must sign in with the **new** number. If they sign in with the old one, the application will not find them and will offer to register them again, creating a duplicate.
+:::warning Changing a phone number changes how that person signs in
+Correct the number under **Contact Info**, click **Save Changes** and confirm. The member must then sign in with the **new** number. If they sign in with the old one, the application will not find them and will offer to register them again, creating a duplicate.
+
+- The number must be complete, and no other member can already have it.
+- If the person holds a staff role, only an **Admin** can change their number. For anyone else the box is locked.
 :::
 
 :::warning Roles are changed in Role Management, not here
@@ -114,6 +117,6 @@ Use this when a member has left the parish or passed away. Do **not** use it to 
 | Mistake | What happens | Fix |
 |---|---|---|
 | Registering someone who already exists | Two records; their payments split between them; dues look short on both | See [Duplicate records](#/members/duplicate-and-incorrect-records) |
-| Using a spouse’s phone for both spouses | Only one of them can sign in; the second registration fails or duplicates | Give each adult their own number. A spouse without a phone can be a dependent of the head of household. |
+| Using a spouse’s phone for both spouses | Only one of them can sign in; the second registration fails or duplicates | Give each adult their own number, under **Edit Member → Contact Info**. A spouse without a phone can be a dependent of the head of household. |
 | Missing **Date Joined Parish** | Dues are calculated from the wrong start | Set it under **Spiritual Info** |
 | Missing address | Statements and directory are incomplete | Use the **Missing address** filter regularly |

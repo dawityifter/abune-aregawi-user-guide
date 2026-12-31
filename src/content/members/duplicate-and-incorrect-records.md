@@ -60,6 +60,6 @@ The technical steps are in [Data corrections](#/technical/data-corrections).
 | Problem | Who fixes it | How |
 |---|---|---|
 | Wrong name, address, email | Secretary/Admin | **Edit Member** |
-| Wrong phone (person can’t sign in) | Secretary/Admin | **Edit Member → Contact Info**. Tell the person to sign in with the corrected number. |
+| Wrong phone (person can’t sign in) | Secretary/Relationship/Admin; only an Admin if the person holds a staff role | **Edit Member → Contact Info**. Tell the person to sign in with the corrected number. |
 | Wrong Date Joined Parish or Yearly Pledge | Secretary/Admin | **Edit Member**. Dues recalculate automatically. |
 | Payment recorded under the wrong person | Treasurer + technical administrator | See [Correcting a payment](#/donations/correcting-a-payment) |
